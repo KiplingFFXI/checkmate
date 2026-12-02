@@ -13,7 +13,7 @@ ERA_TIMERS = 'modules/era/lua/globals/old_nm_respawn_timers.lua'
 PERSISTENCE = 'modules/phoenix/lua/custom/pxi_timed_nm_respawn_persistence.lua'
 NM_MODULES = {
     ERA_TIMERS: '50755bb619490bbd74fc70e4ea60229f98574456ee53d50210d79913e7809906',
-    PERSISTENCE: '99e833335da377afaa831c4ac5caa1ea5c92f450476852a58491e0dad3429334',
+    PERSISTENCE: '110eb6ff8ede3640977e04d4256e3183674d5395459c9e07a9011f992261e7f0',
 }
 NM_SCRIPTS = {
     ('Attohwa_Chasm', 'Citipati'): '216b4142232194ea310ec282cab218c349e01a07bb8f19513590aa16a990f825',

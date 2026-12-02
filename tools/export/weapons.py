@@ -11,7 +11,7 @@ GUARDS = {
     'PhysicalDmgTaken': '6d490bb46fe4ead7df44c222d7fd7249581f55188bc529cd7aafc03b90fb0f8b',
     'RangedDmgTaken': 'dac4a6f53bcfef4f331bcc9892cc4723771058e17ae7b2a8d44970a25f24a645',
 }
-MODULE_GUARD = 'd1ba61152cd67dfe3b04fd8a79765936c39c4dc7563f53df80c09b68f43e6b7e'
+MODULE_GUARD = 'bc042c48559a51e11c6b4f2d31c3d64b5aa0fe80b9286a949aafa4d94e7eee50'
 
 
 def module_digest(tree):

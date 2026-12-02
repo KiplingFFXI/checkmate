@@ -4,8 +4,9 @@ from pathlib import Path
 import re
 
 from . import aggro, lua_source, modifiers, overlays, tables
+from . import tree as source_tree
 
-SOURCE_GUARD = 'e347b7420e411dec79d39c2883646d88c0f5abfe5822b8b8116de09d6267996d'
+SOURCE_GUARD = '342c5f5c5ea08f16c313f7306426c09dcf3728a68322b4b07cb80a088007e7a0'
 PATHS = (('src/map/utils/battleutils.cpp', 'auto GetScaledItemModifier('),)
 
 
@@ -32,6 +33,10 @@ def source_digest(tree):
     direct = re.compile(r'\bTREASURE_HUNTER\b|(?:addMod|setMod|delMod)\(\s*303\b|\bGetScaledItemModifier\b')
     chunks = [relative + '\n' + function_body((root / relative).read_text(encoding='utf8'), signature)
               for relative, signature in PATHS]
+    if (root / 'data/traits.yaml').is_file():
+        for relative in source_tree.TRAIT_PATHS:
+            text = re.sub(r'/\*.*?\*/|//[^\n]*', '', (root / relative).read_text(encoding='utf8'), flags=re.S)
+            chunks.append(relative + '\n' + ' '.join(text.split()))
     for relative in aggro.lua_files_loaded(str(tree)):
         text = lua_source.strip_comments((root / relative).read_text(encoding='utf8'))
         if direct.search(text):

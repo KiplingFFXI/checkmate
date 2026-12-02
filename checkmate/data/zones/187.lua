@@ -1,5 +1,5 @@
 -- Dynamis-Windurst (zone 187).
--- Built by tools\export_data.py from phoenix/live 9785020970.
+-- Built by tools\export_data.py from phoenix/live bad97fd681.
 -- It assumes RESTRICT_CONTENT on, rotz cop toau on, the rest off.
 -- Don't edit this file by hand.
 -- Identical tables are shared within this file.
@@ -9,7 +9,7 @@ danger[2] = { 'The fight can replace this monster\'s TP-move list. That replacem
 danger[3] = { 'These are possible moves from the source. They do not predict the next move.', 'Effects can miss, be resisted or be blocked by immunity. Range, targets, TP, recasts and skill checks still apply.' };
 danger[4] = { value = 'Move list unresolved', notes = danger[1], entries = {  }, coverage = 'unresolved', incomplete = true, reasons = danger[2], general_notes = danger[3] };
 return {
-    built   = 'phoenix/live 9785020970',
+    built   = 'phoenix/live bad97fd681',
     content = 'RESTRICT_CONTENT on, rotz cop toau on, the rest off',
     -- Each list of link names by how they link, written once. A row's links is the number of its list.
     link_lists = {
@@ -124,7 +124,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [65] = { acc = 272, eva = 238, agi = 90, int = 102, mnd = 80, chr = 84, dex = 90, def = 259,
+                [65] = { acc = 272, eva = 238, agi = 90, int = 102, mnd = 80, chr = 84, dex = 90, def = 896,
                          attack_skill = 214 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -164,11 +164,11 @@ return {
             nm     = true,
             job    = 'pld/pld',
             levels = {
-                [75] = { acc = 320, eva = 300, agi = 76, int = 76, mnd = 101, chr = 101, dex = 89, def = 375,
+                [75] = { acc = 320, eva = 300, agi = 76, int = 76, mnd = 101, chr = 101, dex = 89, def = 390,
                          attack_skill = 256 },
-                [76] = { acc = 325, eva = 304, agi = 77, int = 77, mnd = 103, chr = 103, dex = 89, def = 379,
+                [76] = { acc = 325, eva = 304, agi = 77, int = 77, mnd = 103, chr = 103, dex = 89, def = 394,
                          attack_skill = 261 },
-                [77] = { acc = 331, eva = 310, agi = 78, int = 78, mnd = 104, chr = 104, dex = 90, def = 385,
+                [77] = { acc = 331, eva = 310, agi = 78, int = 78, mnd = 104, chr = 104, dex = 90, def = 400,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -188,7 +188,7 @@ return {
                     { 18272, 1 },  -- relic sword
                     { 18320, 1 },  -- relic maul
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15077, 1 },  -- assassins bonnet
                     { 15080, 1 },  -- monster helm
@@ -229,11 +229,11 @@ return {
             nm     = true,
             job    = 'drk/drk',
             levels = {
-                [75] = { acc = 326, eva = 309, agi = 94, int = 101, mnd = 76, chr = 76, dex = 101, def = 320,
+                [75] = { acc = 326, eva = 309, agi = 94, int = 101, mnd = 76, chr = 76, dex = 101, def = 332,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 313, agi = 95, int = 103, mnd = 77, chr = 77, dex = 103, def = 325,
+                [76] = { acc = 332, eva = 313, agi = 95, int = 103, mnd = 77, chr = 77, dex = 103, def = 338,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 319, agi = 96, int = 104, mnd = 78, chr = 78, dex = 104, def = 331,
+                [77] = { acc = 338, eva = 319, agi = 96, int = 104, mnd = 78, chr = 78, dex = 104, def = 344,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -253,7 +253,7 @@ return {
                     { 18272, 1 },  -- relic sword
                     { 18320, 1 },  -- relic maul
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15077, 1 },  -- assassins bonnet
                     { 15080, 1 },  -- monster helm
@@ -293,11 +293,11 @@ return {
             nm     = true,
             job    = 'whm/whm',
             levels = {
-                [75] = { acc = 317, eva = 282, agi = 89, int = 89, mnd = 115, chr = 101, dex = 82, def = 317,
+                [75] = { acc = 317, eva = 282, agi = 89, int = 89, mnd = 115, chr = 101, dex = 82, def = 329,
                          attack_skill = 256 },
-                [76] = { acc = 322, eva = 287, agi = 89, int = 89, mnd = 115, chr = 103, dex = 82, def = 321,
+                [76] = { acc = 322, eva = 287, agi = 89, int = 89, mnd = 115, chr = 103, dex = 82, def = 333,
                          attack_skill = 261 },
-                [77] = { acc = 328, eva = 292, agi = 90, int = 90, mnd = 117, chr = 104, dex = 84, def = 327,
+                [77] = { acc = 328, eva = 292, agi = 90, int = 90, mnd = 117, chr = 104, dex = 84, def = 340,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -316,7 +316,7 @@ return {
                     { 18272, 1 },  -- relic sword
                     { 18320, 1 },  -- relic maul
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15077, 1 },  -- assassins bonnet
                     { 15080, 1 },  -- monster helm
@@ -357,11 +357,11 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [75] = { acc = 326, eva = 288, agi = 101, int = 115, mnd = 89, chr = 94, dex = 101, def = 311,
+                [75] = { acc = 326, eva = 288, agi = 101, int = 115, mnd = 89, chr = 94, dex = 101, def = 323,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 294, agi = 103, int = 115, mnd = 89, chr = 95, dex = 103, def = 315,
+                [76] = { acc = 332, eva = 294, agi = 103, int = 115, mnd = 89, chr = 95, dex = 103, def = 327,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 299, agi = 104, int = 117, mnd = 90, chr = 96, dex = 104, def = 321,
+                [77] = { acc = 338, eva = 299, agi = 104, int = 117, mnd = 90, chr = 96, dex = 104, def = 333,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -380,7 +380,7 @@ return {
                     { 18272, 1 },  -- relic sword
                     { 18320, 1 },  -- relic maul
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15077, 1 },  -- assassins bonnet
                     { 15080, 1 },  -- monster helm
@@ -421,11 +421,11 @@ return {
             nm     = true,
             job    = 'rdm/rdm',
             levels = {
-                [75] = { acc = 323, eva = 297, agi = 89, int = 101, mnd = 101, chr = 94, dex = 94, def = 314,
+                [75] = { acc = 323, eva = 297, agi = 89, int = 101, mnd = 101, chr = 94, dex = 94, def = 326,
                          attack_skill = 256 },
-                [76] = { acc = 328, eva = 302, agi = 89, int = 103, mnd = 103, chr = 95, dex = 95, def = 318,
+                [76] = { acc = 328, eva = 302, agi = 89, int = 103, mnd = 103, chr = 95, dex = 95, def = 330,
                          attack_skill = 261 },
-                [77] = { acc = 334, eva = 307, agi = 90, int = 104, mnd = 104, chr = 96, dex = 96, def = 324,
+                [77] = { acc = 334, eva = 307, agi = 90, int = 104, mnd = 104, chr = 96, dex = 96, def = 336,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -445,7 +445,7 @@ return {
                     { 18272, 1 },  -- relic sword
                     { 18320, 1 },  -- relic maul
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15077, 1 },  -- assassins bonnet
                     { 15080, 1 },  -- monster helm
@@ -485,11 +485,11 @@ return {
             nm     = true,
             job    = 'brd/brd',
             levels = {
-                [75] = { acc = 323, eva = 294, agi = 82, int = 94, mnd = 94, chr = 107, dex = 94, def = 317,
+                [75] = { acc = 323, eva = 294, agi = 82, int = 94, mnd = 94, chr = 107, dex = 94, def = 329,
                          attack_skill = 256 },
-                [76] = { acc = 328, eva = 299, agi = 82, int = 95, mnd = 95, chr = 107, dex = 95, def = 321,
+                [76] = { acc = 328, eva = 299, agi = 82, int = 95, mnd = 95, chr = 107, dex = 95, def = 333,
                          attack_skill = 261 },
-                [77] = { acc = 334, eva = 304, agi = 84, int = 96, mnd = 96, chr = 110, dex = 96, def = 327,
+                [77] = { acc = 334, eva = 304, agi = 84, int = 96, mnd = 96, chr = 110, dex = 96, def = 340,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -509,7 +509,7 @@ return {
                     { 18272, 1 },  -- relic sword
                     { 18320, 1 },  -- relic maul
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15077, 1 },  -- assassins bonnet
                     { 15080, 1 },  -- monster helm
@@ -552,7 +552,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [65] = { acc = 272, eva = 238, agi = 90, int = 102, mnd = 80, chr = 84, dex = 90, def = 259,
+                [65] = { acc = 272, eva = 238, agi = 90, int = 102, mnd = 80, chr = 84, dex = 90, def = 896,
                          attack_skill = 214 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -588,11 +588,11 @@ return {
             nm     = true,
             job    = 'sam/sam',
             levels = {
-                [75] = { acc = 326, eva = 316, agi = 94, int = 89, mnd = 89, chr = 94, dex = 101, def = 320,
+                [75] = { acc = 326, eva = 316, agi = 94, int = 89, mnd = 89, chr = 94, dex = 101, def = 332,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 321, agi = 95, int = 89, mnd = 89, chr = 95, dex = 103, def = 325,
+                [76] = { acc = 332, eva = 321, agi = 95, int = 89, mnd = 89, chr = 95, dex = 103, def = 338,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 327, agi = 96, int = 90, mnd = 90, chr = 96, dex = 104, def = 331,
+                [77] = { acc = 338, eva = 327, agi = 96, int = 90, mnd = 90, chr = 96, dex = 104, def = 344,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -612,7 +612,7 @@ return {
                     { 18272, 1 },  -- relic sword
                     { 18320, 1 },  -- relic maul
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15077, 1 },  -- assassins bonnet
                     { 15080, 1 },  -- monster helm
@@ -653,11 +653,11 @@ return {
             nm     = true,
             job    = 'nin/war',
             levels = {
-                [75] = { acc = 328, eva = 330, agi = 105, int = 90, mnd = 78, chr = 84, dex = 105, def = 329,
+                [75] = { acc = 328, eva = 330, agi = 105, int = 90, mnd = 78, chr = 84, dex = 105, def = 342,
                          attack_skill = 256 },
-                [76] = { acc = 334, eva = 336, agi = 106, int = 91, mnd = 79, chr = 84, dex = 106, def = 334,
+                [76] = { acc = 334, eva = 336, agi = 106, int = 91, mnd = 79, chr = 84, dex = 106, def = 347,
                          attack_skill = 261 },
-                [77] = { acc = 340, eva = 342, agi = 108, int = 92, mnd = 80, chr = 86, dex = 108, def = 339,
+                [77] = { acc = 340, eva = 342, agi = 108, int = 92, mnd = 80, chr = 86, dex = 108, def = 352,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -677,7 +677,7 @@ return {
                     { 18272, 1 },  -- relic sword
                     { 18320, 1 },  -- relic maul
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15077, 1 },  -- assassins bonnet
                     { 15080, 1 },  -- monster helm
@@ -717,11 +717,11 @@ return {
             nm     = true,
             job    = 'rng/rng',
             levels = {
-                [75] = { acc = 371, eva = 295, agi = 115, int = 89, mnd = 94, chr = 89, dex = 94, def = 317,
+                [75] = { acc = 371, eva = 295, agi = 115, int = 89, mnd = 94, chr = 89, dex = 94, def = 329,
                          attack_skill = 256 },
-                [76] = { acc = 376, eva = 300, agi = 115, int = 89, mnd = 95, chr = 89, dex = 95, def = 321,
+                [76] = { acc = 376, eva = 300, agi = 115, int = 89, mnd = 95, chr = 89, dex = 95, def = 333,
                          attack_skill = 261 },
-                [77] = { acc = 382, eva = 305, agi = 117, int = 90, mnd = 96, chr = 90, dex = 96, def = 327,
+                [77] = { acc = 382, eva = 305, agi = 117, int = 90, mnd = 96, chr = 90, dex = 96, def = 340,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -741,7 +741,7 @@ return {
                     { 18272, 1 },  -- relic sword
                     { 18320, 1 },  -- relic maul
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15077, 1 },  -- assassins bonnet
                     { 15080, 1 },  -- monster helm
@@ -781,11 +781,11 @@ return {
             nm     = true,
             job    = 'mnk/mnk',
             levels = {
-                [75] = { acc = 329, eva = 310, agi = 82, int = 76, mnd = 94, chr = 89, dex = 107, def = 327,
+                [75] = { acc = 329, eva = 310, agi = 82, int = 76, mnd = 94, chr = 89, dex = 107, def = 340,
                          attack_skill = 256 },
-                [76] = { acc = 334, eva = 315, agi = 82, int = 77, mnd = 95, chr = 89, dex = 107, def = 331,
+                [76] = { acc = 334, eva = 315, agi = 82, int = 77, mnd = 95, chr = 89, dex = 107, def = 344,
                          attack_skill = 261 },
-                [77] = { acc = 341, eva = 321, agi = 84, int = 78, mnd = 96, chr = 90, dex = 110, def = 337,
+                [77] = { acc = 341, eva = 321, agi = 84, int = 78, mnd = 96, chr = 90, dex = 110, def = 350,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -804,7 +804,7 @@ return {
                     { 18272, 1 },  -- relic sword
                     { 18320, 1 },  -- relic maul
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15077, 1 },  -- assassins bonnet
                     { 15080, 1 },  -- monster helm
@@ -844,11 +844,11 @@ return {
             nm     = true,
             job    = 'drg/drg',
             levels = {
-                [75] = { acc = 345, eva = 316, agi = 94, int = 82, mnd = 89, chr = 101, dex = 94, def = 320,
+                [75] = { acc = 345, eva = 316, agi = 94, int = 82, mnd = 89, chr = 101, dex = 94, def = 332,
                          attack_skill = 256 },
-                [76] = { acc = 350, eva = 321, agi = 95, int = 82, mnd = 89, chr = 103, dex = 95, def = 325,
+                [76] = { acc = 350, eva = 321, agi = 95, int = 82, mnd = 89, chr = 103, dex = 95, def = 338,
                          attack_skill = 261 },
-                [77] = { acc = 356, eva = 327, agi = 96, int = 84, mnd = 90, chr = 104, dex = 96, def = 331,
+                [77] = { acc = 356, eva = 327, agi = 96, int = 84, mnd = 90, chr = 104, dex = 96, def = 344,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -867,7 +867,7 @@ return {
                     { 18272, 1 },  -- relic sword
                     { 18320, 1 },  -- relic maul
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15077, 1 },  -- assassins bonnet
                     { 15080, 1 },  -- monster helm
@@ -941,11 +941,11 @@ return {
                        429, 437, 462, 479, 494 },
             nm     = true,
             levels = {
-                [75] = { acc = 326, eva = 312, agi = 101, int = 82, mnd = 82, chr = 89, dex = 101, def = 327,
+                [75] = { acc = 326, eva = 312, agi = 101, int = 82, mnd = 82, chr = 89, dex = 101, def = 340,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 317, agi = 103, int = 82, mnd = 82, chr = 89, dex = 103, def = 331,
+                [76] = { acc = 332, eva = 317, agi = 103, int = 82, mnd = 82, chr = 89, dex = 103, def = 344,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 323, agi = 104, int = 84, mnd = 84, chr = 90, dex = 104, def = 337,
+                [77] = { acc = 338, eva = 323, agi = 104, int = 84, mnd = 84, chr = 90, dex = 104, def = 350,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -965,7 +965,7 @@ return {
                     { 18272, 1 },  -- relic sword
                     { 18320, 1 },  -- relic maul
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15077, 1 },  -- assassins bonnet
                     { 15080, 1 },  -- monster helm
@@ -1006,11 +1006,11 @@ return {
             nm     = true,
             job    = 'thf/thf',
             levels = {
-                [75] = { acc = 333, eva = 379, agi = 107, int = 101, mnd = 76, chr = 76, dex = 115, def = 317,
+                [75] = { acc = 333, eva = 379, agi = 107, int = 101, mnd = 76, chr = 76, dex = 115, def = 329,
                          attack_skill = 256 },
-                [76] = { acc = 338, eva = 384, agi = 107, int = 103, mnd = 77, chr = 77, dex = 115, def = 321,
+                [76] = { acc = 338, eva = 384, agi = 107, int = 103, mnd = 77, chr = 77, dex = 115, def = 333,
                          attack_skill = 261 },
-                [77] = { acc = 344, eva = 391, agi = 110, int = 104, mnd = 78, chr = 78, dex = 117, def = 327,
+                [77] = { acc = 344, eva = 391, agi = 110, int = 104, mnd = 78, chr = 78, dex = 117, def = 340,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -1030,7 +1030,7 @@ return {
                     { 18272, 1 },  -- relic sword
                     { 18320, 1 },  -- relic maul
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15077, 1 },  -- assassins bonnet
                     { 15080, 1 },  -- monster helm
@@ -1070,11 +1070,11 @@ return {
             nm     = true,
             job    = 'bst/bst',
             levels = {
-                [75] = { acc = 326, eva = 303, agi = 82, int = 89, mnd = 89, chr = 115, dex = 101, def = 317,
+                [75] = { acc = 326, eva = 303, agi = 82, int = 89, mnd = 89, chr = 115, dex = 101, def = 329,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 307, agi = 82, int = 89, mnd = 89, chr = 115, dex = 103, def = 321,
+                [76] = { acc = 332, eva = 307, agi = 82, int = 89, mnd = 89, chr = 115, dex = 103, def = 333,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 313, agi = 84, int = 90, mnd = 90, chr = 117, dex = 104, def = 327,
+                [77] = { acc = 338, eva = 313, agi = 84, int = 90, mnd = 90, chr = 117, dex = 104, def = 340,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -1094,7 +1094,7 @@ return {
                     { 18272, 1 },  -- relic sword
                     { 18320, 1 },  -- relic maul
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15077, 1 },  -- assassins bonnet
                     { 15080, 1 },  -- monster helm
@@ -1169,11 +1169,11 @@ return {
             nm     = true,
             job    = 'smn/smn',
             levels = {
-                [75] = { acc = 320, eva = 285, agi = 94, int = 107, mnd = 107, chr = 107, dex = 89, def = 311,
+                [75] = { acc = 320, eva = 285, agi = 94, int = 107, mnd = 107, chr = 107, dex = 89, def = 323,
                          attack_skill = 256 },
-                [76] = { acc = 325, eva = 290, agi = 95, int = 107, mnd = 107, chr = 107, dex = 89, def = 315,
+                [76] = { acc = 325, eva = 290, agi = 95, int = 107, mnd = 107, chr = 107, dex = 89, def = 327,
                          attack_skill = 261 },
-                [77] = { acc = 331, eva = 295, agi = 96, int = 110, mnd = 110, chr = 110, dex = 90, def = 321,
+                [77] = { acc = 331, eva = 295, agi = 96, int = 110, mnd = 110, chr = 110, dex = 90, def = 333,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -1193,7 +1193,7 @@ return {
                     { 18272, 1 },  -- relic sword
                     { 18320, 1 },  -- relic maul
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15077, 1 },  -- assassins bonnet
                     { 15080, 1 },  -- monster helm
@@ -1266,7 +1266,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [80] = { acc = 354, eva = 314, agi = 106, int = 120, mnd = 93, chr = 99, dex = 106, def = 336,
+                [80] = { acc = 354, eva = 314, agi = 106, int = 120, mnd = 93, chr = 99, dex = 106, def = 1162,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -1302,7 +1302,7 @@ return {
             nm     = true,
             job    = 'mnk/mnk',
             levels = {
-                [80] = { acc = 357, eva = 336, agi = 85, int = 79, mnd = 99, chr = 93, dex = 112, def = 354,
+                [80] = { acc = 357, eva = 336, agi = 85, int = 79, mnd = 99, chr = 93, dex = 112, def = 368,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -1362,7 +1362,7 @@ return {
             nm     = true,
             job    = 'smn/smn',
             levels = {
-                [80] = { acc = 347, eva = 310, agi = 99, int = 112, mnd = 112, chr = 112, dex = 93, def = 336,
+                [80] = { acc = 347, eva = 310, agi = 99, int = 112, mnd = 112, chr = 112, dex = 93, def = 349,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -1423,7 +1423,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [80] = { acc = 354, eva = 314, agi = 106, int = 120, mnd = 93, chr = 99, dex = 106, def = 336,
+                [80] = { acc = 354, eva = 314, agi = 106, int = 120, mnd = 93, chr = 99, dex = 106, def = 349,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -1483,7 +1483,7 @@ return {
             nm     = true,
             job    = 'rdm/rdm',
             levels = {
-                [80] = { acc = 350, eva = 323, agi = 93, int = 106, mnd = 106, chr = 99, dex = 99, def = 340,
+                [80] = { acc = 350, eva = 323, agi = 93, int = 106, mnd = 106, chr = 99, dex = 99, def = 353,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -1544,7 +1544,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [85] = { acc = 387, eva = 339, agi = 112, int = 127, mnd = 99, chr = 105, dex = 112, def = 363,
+                [85] = { acc = 387, eva = 339, agi = 112, int = 127, mnd = 99, chr = 105, dex = 112, def = 1255,
                          attack_skill = 311 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -1585,7 +1585,7 @@ return {
             nm     = true,
             job    = 'pld/sam',
             levels = {
-                [80] = { acc = 349, eva = 337, agi = 86, int = 84, mnd = 102, chr = 104, dex = 97, def = 399,
+                [80] = { acc = 349, eva = 337, agi = 86, int = 84, mnd = 102, chr = 104, dex = 97, def = 414,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -1622,7 +1622,7 @@ return {
             nm     = true,
             job    = 'pld/sam',
             levels = {
-                [80] = { acc = 349, eva = 337, agi = 86, int = 84, mnd = 102, chr = 104, dex = 97, def = 399,
+                [80] = { acc = 349, eva = 337, agi = 86, int = 84, mnd = 102, chr = 104, dex = 97, def = 414,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,

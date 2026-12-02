@@ -44,4 +44,4 @@ Passive displays send no requests. A manual `/check` can trigger a shared `/chec
 
 ## Source and license
 
-Data and calculations follow [Phoenix's source](https://github.com/phoenixffxi/Phoenix). The bundled monster data comes from revision [`9785020970`](https://github.com/phoenixffxi/Phoenix/commit/978502097031e587dbc618392cc8b868e3cbe3ab). checkmate uses [GNU GPL v3.0](LICENSE). Bundled weapon icons have separate [source and license notes](checkmate/assets/weapons/SOURCES.txt); other item and status pictures come from your client.
+Data and calculations follow [Phoenix's source](https://github.com/phoenixffxi/Phoenix). The bundled monster data comes from revision [`bad97fd681`](https://github.com/phoenixffxi/Phoenix/commit/bad97fd68132cbece5083f75a51b892dc6915b28). checkmate uses [GNU GPL v3.0](LICENSE). Bundled weapon icons have separate [source and license notes](checkmate/assets/weapons/SOURCES.txt); other item and status pictures come from your client.

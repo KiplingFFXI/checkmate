@@ -1,5 +1,5 @@
 -- Temple of Uggalepih (zone 159).
--- Built by tools\export_data.py from phoenix/live 9785020970.
+-- Built by tools\export_data.py from phoenix/live bad97fd681.
 -- It assumes RESTRICT_CONTENT on, rotz cop toau on, the rest off.
 -- Don't edit this file by hand.
 -- Identical tables are shared within this file.
@@ -209,7 +209,7 @@ danger[202] = { danger[201] };
 danger[203] = { notes = danger[200], unknown = {  }, activation_range = 7.0, shape = 'single target', shadows = { { mode = 'ignore' } }, removals = danger[202] };
 danger[204] = { kind = 'skill', id = 524, name = 'Mind Drain', summary = 'Mind Drain: MND down', notes = { 'Source targeting: single target.' }, categories = { 'debuff' }, effects = { 'MND down' }, details = danger[203] };
 return {
-    built   = 'phoenix/live 9785020970',
+    built   = 'phoenix/live bad97fd681',
     content = 'RESTRICT_CONTENT on, rotz cop toau on, the rest off',
     -- Each list of link names by how they link, written once. A row's links is the number of its list.
     link_lists = {

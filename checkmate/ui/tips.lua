@@ -43,7 +43,7 @@ local ELEMENT_TIPS = {
     more         = '{E} nukes do {p} more damage to it.',
     lowest       = 'Its resistance rank to {e} is its lowest, so {e} nukes and effects that go by {e} land on it more '
         .. 'often than those of an element with a higher rank.',
-    meva         = 'It has extra magic evasion against {e}, so {e} spells land less often.',
+    meva         = 'It has extra magic evasion against {e}. Status spells tied to a resist trait skip this bonus.',
 };
 
 -- Rank 4 and up with its own damage taken on top starts the same as half.

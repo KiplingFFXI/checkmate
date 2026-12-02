@@ -5,7 +5,7 @@ import re
 
 from . import aggro, danger_effects, lua_source, overlays
 
-SOURCE_GUARD = 'c2b9593ea35b107a89e27014dc9cda53950a0e7e48bbdece4fb943d2cfa5250f'
+SOURCE_GUARD = '9f4bffe6caef68d47e8c14c61f96aecb3c7759a55c8dd2ead898116eaed88a76'
 SOURCE_FILES = (
     'src/map/utils/battleutils.cpp', 'src/map/utils/battleutils.h',
     'src/map/entities/battle_entity.cpp', 'src/map/lua/luautils.cpp',

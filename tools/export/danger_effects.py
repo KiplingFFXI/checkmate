@@ -351,12 +351,12 @@ def analyze(text, ids, script_name='', hostile=True):
 
 
 # Every source file in this census is watched, including helper and loaded-module changes.
-SOURCE_GUARD = '1f1438129c3b672b17553b52ca1326684bbf68c105f9ae6ca0efbe281d31e24a'
+SOURCE_GUARD = 'f5f4fd3e8b6b786e39fa2713fa51f51efbfb96f73181e23c574bbb9ab10a866e'
 SOURCE_FOLDERS = ('scripts/actions/mobskills', 'scripts/actions/spells', 'scripts/actions/weaponskills',
                   'scripts/globals/spells', 'scripts/combat')
 SOURCE_FILES = ('scripts/globals/mobskills.lua', 'scripts/globals/bluemagic.lua', 'scripts/globals/weaponskills.lua',
                 'scripts/effects/bane.lua', 'scripts/effects/food.lua', 'scripts/effects/teleport.lua',
-                'scripts/effects/ninjutsu_ele_debuff.lua', 'scripts/enum/target_type.lua')
+                'scripts/effects/ninjutsu_ele_debuff.lua', 'data/enums/target_type.yaml')
 
 
 def source_digest(tree, loaded=None):

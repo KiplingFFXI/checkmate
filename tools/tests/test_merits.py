@@ -47,6 +47,22 @@ class MeritCatalogueTests(unittest.TestCase):
         for key in ('guarding_skill', 'enhancing_magic_skill', 'summoning_magic_skill', 'ambush', 'max_hp', 'vit'):
             self.assertNotIn(key, entries)
 
+    def test_troubadour_is_recast_reference_not_singing_accuracy(self):
+        document, skills = fixture()
+        entry = merits.catalogue(document, skills)['entries']['troubadour']
+        self.assertEqual(entry['kind'], 'parameter')
+        self.assertNotIn('school', entry)
+        self.assertIn('recast', entry['conditions'][0])
+        source = {'upgrade_costs': {'job': [1, 2, 3]}, 'categories': {}}
+        requested = dict(modifiers.MERITS, troubadour=('brd_group_2', 10, 'singing'))
+        for number, (name, (category, _, _)) in enumerate(requested.items(), 1):
+            group = source['categories'].setdefault(category, {'max_upgrades': 3, 'merits': {}})
+            group['merits'][name] = {'id': number, 'value': 2, 'upgrade_cost': 'job'}
+        with mock.patch.object(overlays, 'load_merged', return_value={'merits': source}):
+            direct = modifiers.merit_rows('unused source', [])
+        self.assertNotIn('troubadour', direct)
+        self.assertEqual(direct['magical_accuracy']['school'], 'blue')
+
     def test_general_job_lists_do_not_become_calculation_gates(self):
         document, skills = fixture()
         data = merits.catalogue(document, skills)
@@ -150,7 +166,7 @@ class MeritSourceTests(unittest.TestCase):
         self.assertTrue(observed_only <= effect_rows.keys())
         rows.update({key: row for key, row in effect_rows.items() if key not in observed_only})
         rows['beast_affinity'] = pets.beast_affinity(self.tree, self.roots)
-        self.assertEqual(len(rows), 14)
+        self.assertEqual(len(rows), 13)
         self.assertEqual(set(rows), {key for key, row in entries.items() if row['kind'] == 'direct'})
         for key, row in rows.items():
             self.assertEqual(entries[key]['id'], row['id'], key)

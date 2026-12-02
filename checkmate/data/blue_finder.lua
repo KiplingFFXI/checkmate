@@ -1,5 +1,5 @@
 -- BLU spell locations with an enabled spawn or encounter path.
--- Built by tools\export_data.py from phoenix/live 9785020970.
+-- Built by tools\export_data.py from phoenix/live bad97fd681.
 -- It assumes RESTRICT_CONTENT on, rotz cop toau on, the rest off.
 -- Don't edit this file by hand.
 -- Identical tables are shared within this file.
@@ -77,7 +77,7 @@ shared[70] = { 'Spawn: Fog; Respawn 5 minutes', 'Requires fog weather.', 'Base r
 shared[71] = { 'Spawn: 20:00-04:00', 'Source spawn window: 20:00-04:00 Vana\'diel time. The end hour is excluded.', 'The source despawns this monster outside its time window.', 'Source rules only; no remaining time or open spawn window is known.', 'Fight: Idle despawn 10 minutes', 'Source idle-despawn delay: 10 minutes. This is not its remaining lifetime.' };
 return {
     version = 2,
-    built = 'phoenix/live 9785020970',
+    built = 'phoenix/live bad97fd681',
     content = 'RESTRICT_CONTENT on, rotz cop toau on, the rest off',
     coverage = 'Only monsters with an enabled spawn or encounter path are listed. A missing entry does not mean the spell cannot be learned.',
     spells = {
@@ -3231,7 +3231,6 @@ return {
                 { zone = 111, zone_name = 'Beaucedine Glacier', name = 'Morgawr', incomplete = false, notes = shared[1], context = {  }, skill_ids = { 462 }, low = 44, high = 45, level_ranges = { { 44, 45 } }, indices = { 5 } },
                 { zone = 4, zone_name = 'Bibiki Bay', name = 'Dalham', incomplete = false, notes = shared[1], context = shared[8], skill_ids = { 462 }, low = 65, high = 65, level_ranges = { { 65, 65 } }, indices = { 328 } },
                 { zone = 4, zone_name = 'Bibiki Bay', name = 'Kraken', incomplete = false, notes = shared[1], context = shared[3], skill_ids = { 462 }, low = 37, high = 40, level_ranges = { { 37, 40 } }, indices = { 12, 44, 67, 91 } },
-                { zone = 113, zone_name = 'Cape Teriggan', name = 'Devil Manta', incomplete = false, notes = shared[1], context = {  }, skill_ids = { 462 }, low = 68, high = 70, level_ranges = { { 68, 70 } }, indices = { 6 } },
                 { zone = 173, zone_name = 'Korroloka Tunnel', name = 'Kraken', incomplete = false, notes = shared[1], context = {  }, skill_ids = { 462 }, low = 35, high = 37, level_ranges = { { 35, 37 } }, indices = { 5 } },
                 { zone = 173, zone_name = 'Korroloka Tunnel', name = 'Sea Monk', incomplete = false, notes = shared[1], context = shared[10], skill_ids = { 462 }, low = 32, high = 35, level_ranges = { { 32, 35 } }, indices = { 57, 122, 155, 202, 245, 265 } },
                 { zone = 174, zone_name = 'Kuftal Tunnel', name = 'Devil Manta', incomplete = false, notes = shared[1], context = {  }, skill_ids = { 462 }, low = 66, high = 68, level_ranges = { { 66, 68 } }, indices = { 5 } },

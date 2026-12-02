@@ -11,7 +11,7 @@ from . import aggro, effects, lua_source, overlays, sqlfile, tables
 
 ELEMENTS = ('fire', 'ice', 'wind', 'earth', 'thunder', 'water', 'light', 'dark')
 CORE_GUARDS = {
-    'scripts/combat/basic/magic_hit_rate.lua': 'fbc693800ada2b1c59f24329007a6f29ffb5a143da6c5d610c96a12f54bd70ad',
+    'scripts/combat/basic/magic_hit_rate.lua': 'a603af042606bfeb5607a9596c47be617aba832dae45bd04e8e9738b171bde22',
     'scripts/combat/physical_hit_rate.lua': '1ced36b369f7fff60eb7d4f0073c925c5f8b732b44fb9c84ee63959b963deebc',
 }
 WANTED = {'crithitrate': 'crit', 'crithitrate_only_wep': 'weapon_crit', 'macc': 'magic_accuracy',
@@ -24,7 +24,6 @@ WANTED.update({'iridescence': 'weather_all', 'force_dw_bonus_penalty': 'weather_
 MERITS = {
     'elemental_magic_accuracy': ('blm_group_2', 4, 'elemental'),
     'magic_accuracy': ('rdm_group_2', 5, 'all'),
-    'troubadour': ('brd_group_2', 10, 'singing'),
     'nin_magic_accuracy': ('nin_group_2', 13, 'ninjutsu'),
     'magical_accuracy': ('blu_group_1', 16, 'blue'),
 }
@@ -32,7 +31,7 @@ for element in ELEMENTS[:6]:
     name = 'lightning' if element == 'thunder' else element
     MERITS[name + '_magic_accuracy'] = ('rdm_group_1', 5, element)
 
-LEARNING_GUARD = 'c801c649c96b0ff57ac16ec2da64f65ef58e8b72d41951ca4a0ba40769c7aa67'
+LEARNING_GUARD = '717ba99a143af3de61071ab3f1eab161a744d71b40729ba147572e7a0705b4ff'
 LEARNING_PATHS = ('src/map/utils/blueutils.cpp', 'src/common/xirand.h',
                   'src/map/utils/charutils.cpp', 'src/map/entities/mob_entity.cpp',
                   'src/map/entities/battle_entity.cpp', 'src/map/utils/battleutils.cpp')
@@ -82,6 +81,8 @@ def learning_rate(tree, allowed):
 
 def sql_rows(tree, table):
     """Merge every loaded SQL change, stopping rather than guessing at an expression."""
+    if table == 'traits' and (Path(tree) / 'data/traits.yaml').is_file():
+        return tables.read_trait_tables(tree)[1]
     path = Path(tree, 'sql', table + '.sql')
     columns = sqlfile.columns(path.read_text(encoding='utf-8'), table)
     rows = sqlfile.rows(str(path), table)
@@ -236,7 +237,7 @@ def build(tree, roots, allowed):
     return {'items': equipment(tree), 'merits': merit_rows(tree, roots), 'effects': effect_rows(tree, roots),
             'learning_rate': learning_rate(tree, allowed),
             'buffs': {name: statuses[name]['id'] for name in
-                      ('mighty_strikes', 'flash', 'food', 'troubadour', 'sneak_attack', 'trick_attack')}}
+                      ('mighty_strikes', 'flash', 'food', 'sneak_attack', 'trick_attack')}}
 
 
 def lua(value, indent=0):

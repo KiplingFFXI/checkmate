@@ -14,7 +14,7 @@ from export import tree
 
 
 class TreeTests(unittest.TestCase):
-    def run_extract(self, data, status=0):
+    def run_extract(self, data, status=0, trait_yaml=False):
         process = Mock(stdout=io.BytesIO(data))
         process.wait.return_value = status
         process.poll.return_value = None
@@ -26,9 +26,12 @@ class TreeTests(unittest.TestCase):
             created.append(folder)
             return folder
 
-        with patch.object(tree.tempfile, 'mkdtemp', side_effect=make), patch.object(tree.subprocess, 'Popen', return_value=process):
+        with patch.object(tree.tempfile, 'mkdtemp', side_effect=make), \
+                patch.object(tree, 'git', return_value='data/traits.yaml' if trait_yaml else ''), \
+                patch.object(tree.subprocess, 'Popen', return_value=process) as start:
             try:
                 result = tree.extract('read-only-repository', 'source-pin')
+                self.archive_args = start.call_args.args[0]
             except BaseException:
                 self.assertTrue(all(not Path(folder).exists() for folder in created))
                 self.assertTrue(process.stdout.closed)
@@ -65,6 +68,18 @@ class TreeTests(unittest.TestCase):
                 self.assertEqual((Path(folder) / rel).read_bytes(), expected)
         finally:
             tree.remove(folder)
+
+    def test_new_trait_sources_are_extracted_only_with_trait_yaml(self):
+        for uses_yaml in (False, True):
+            with self.subTest(trait_yaml=uses_yaml):
+                folder, _ = self.run_extract(self.archive(), trait_yaml=uses_yaml)
+                try:
+                    for path in tree.TRAIT_PATHS:
+                        self.assertEqual(path in self.archive_args, uses_yaml)
+                    for path in set(tree.TREE_PATHS) - set(tree.TRAIT_PATHS):
+                        self.assertIn(path, self.archive_args)
+                finally:
+                    tree.remove(folder)
 
     def test_case_colliding_files_stop_extraction_and_remove_the_copy(self):
         paths = {'modules/Example.lua': b'first', 'modules/example.lua': b'second'}

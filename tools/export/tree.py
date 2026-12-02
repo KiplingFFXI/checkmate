@@ -13,6 +13,9 @@ import tempfile
 
 SOURCE_PATHS = '.checkmate-source-paths.json'
 
+TRAIT_PATHS = ('src/map/data/datasets/traits/dataset.cpp', 'src/map/data/datasets/traits/dataset.h',
+               'src/map/data/datasets/traits/yaml.h', 'src/map/trait.cpp')
+
 # The parts of the Phoenix source the exporter reads.
 TREE_PATHS = [
     'data',
@@ -58,6 +61,7 @@ TREE_PATHS = [
     'src/map/data/datasets/skills/dataset.cpp',
     'src/map/data/datasets/skills/dataset.h',
     'src/map/data/datasets/skills/yaml.h',
+    *TRAIT_PATHS,
     'src/map/data/datasets/weapon_skills/dataset.cpp',
     'src/map/data/datasets/weapon_skills/dataset.h',
     'src/map/data/datasets/weapon_skills/yaml.h',
@@ -129,7 +133,10 @@ def extract(repo, commit):
     folder = tempfile.mkdtemp(prefix='checkmate_tree_')
     proc = None
     try:
-        proc = subprocess.Popen(['git', '-C', repo, 'archive', '--format=tar', commit] + TREE_PATHS,
+        paths = TREE_PATHS
+        if not git(repo, 'ls-tree', '--name-only', commit, 'data/traits.yaml'):
+            paths = [path for path in paths if path not in TRAIT_PATHS]
+        proc = subprocess.Popen(['git', '-C', repo, 'archive', '--format=tar', commit] + paths,
                                 stdout=subprocess.PIPE)
         paths = {}
         with tarfile.open(fileobj=proc.stdout, mode='r|') as archive:

@@ -1,5 +1,5 @@
 -- Bostaunieux Oubliette (zone 167).
--- Built by tools\export_data.py from phoenix/live 9785020970.
+-- Built by tools\export_data.py from phoenix/live bad97fd681.
 -- It assumes RESTRICT_CONTENT on, rotz cop toau on, the rest off.
 -- Don't edit this file by hand.
 -- Identical tables are shared within this file.
@@ -117,7 +117,7 @@ danger[110] = { 'Additional effects require a connecting normal attack. Proc che
 danger[111] = { kind = 'attack', id = 0, name = 'Normal attacks', summary = 'Normal attacks: Terror', notes = danger[110], categories = { 'debuff' }, effects = { 'Terror' }, details = { notes = {  }, unknown = {  } } };
 danger[112] = { kind = 'spell', id = 226, name = 'Poisonga II', summary = 'Poisonga II: area poison', notes = { 'Possible effects: Poison.' }, categories = { 'debuff' }, effects = { 'Poison' }, details = danger[89], level_ranges = { { 70, 255 } } };
 return {
-    built   = 'phoenix/live 9785020970',
+    built   = 'phoenix/live bad97fd681',
     content = 'RESTRICT_CONTENT on, rotz cop toau on, the rest off',
     -- Each list of link names by how they link, written once. A row's links is the number of its list.
     link_lists = {

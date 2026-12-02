@@ -148,10 +148,10 @@ local function accuracy(me, school, spell, element, mob_stat, known_inputs)
     return math.floor(total);
 end
 
--- The monster's magic evasion against this spell. Effect spells also add the all-status magic evasion
--- and the one for that effect.
+-- Effects with a resist trait skip elemental magic evasion. They still count all-status and effect evasion.
 local function evasion(level, meva, spell, element, rank)
-    local extra = (meva.all or 0) + (meva[element] or 0);
+    local extra = meva.all or 0;
+    if (spell.trait == nil) then extra = extra + (meva[element] or 0); end
     if (spell.state ~= nil) then
         extra = extra + (meva.status or 0) + (spell.effect and meva[spell.effect] or 0);
     end

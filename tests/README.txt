@@ -67,13 +67,16 @@ the weekly data refresh; ordinary code checks do not regenerate the bundled data
 Exporter regressions also cover native return-type changes, implicit YAML data roots, era NM timer windows and the weapon-skill YAML namespace. Known weapon-skill IDs follow the generated enum; loaded overlays cannot renumber them.
 
 Exporter regressions live in tools/tests. test_skill_tables.py covers native skills.yaml, ordered
-module overlays, complete level/rank tables and rejected stale SQL updates. The danger suites check
+module overlays, complete level/rank tables and rejected stale SQL updates. test_trait_tables.py covers native
+trait IDs, multiple modifiers per rank, ordered overlays, content gates and rejected stale SQL. Source-backed
+Automatic TH checks also guard the native trait loader. The danger suites check
 effective era callbacks, source guards, paired pet effects and critical/shadow rules. Spawn and PH
 checks keep native defeat-based cooldowns separate from the remaining Lua helper routes.
 test_exists_sql.py keeps skill-list IDs separate from move IDs when checking SQL for spawning moves.
 test_outside.py checks player-only job changes without allowing unreadable monster job changes.
 The critical-move tests also check native module load order against reversed file enumeration.
-Archive checks cover exact path casing, added files and conflicting filenames.
+Archive checks cover exact path casing, added files and conflicting filenames. Native trait files are
+required when that exact source revision uses traits.yaml; old SQL revisions remain supported.
 test_export_transaction.py covers staged validation, interruption and recovery, OS lock contention,
 concurrent output edits and foreign-directory protection in separate fixture folders.
 See ../tools/README.txt for the source-backed run and fresh-extraction comparison.
@@ -139,6 +142,7 @@ These are the main suite groups. run.py discovers every test_*.lua file, includi
   test_job_settings_integration.lua main/support job changes, quiet polls and native check visibility
   test_modifiers.lua       known gear and merits, manual totals and missing combat inputs
   test_magic_migration.lua saved magic totals keep their old meaning after upgrading
+  test_magic_source_refresh.lua trait-linked status spells skip elemental MEVA but keep other resistance rules
   test_ui_details.lua      search, target details, effect timers and ranged distance
   test_target_details.lua  target details clear when the target changes
   test_hover_boundaries.lua text tips stop before the next part of the overlay

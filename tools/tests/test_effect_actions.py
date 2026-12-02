@@ -156,7 +156,7 @@ class PhoenixActionTests(unittest.TestCase):
         shield_bash = self.data['abilities'][46]
         self.assertEqual((shield_bash['seconds'], shield_bash['top']), (6.2, 6.2))
         weapon_bash = self.data['abilities'][77]
-        self.assertEqual((weapon_bash['seconds'], weapon_bash['top']), (8, 8))
+        self.assertEqual((weapon_bash['seconds'], weapon_bash['top']), (6, 6))
         jump = self.data['abilities'][66]
         self.assertEqual((jump['seconds'], jump['requires_effect'], jump['success_messages']), (60, 126, [317]))
         penance = self.data['abilities'][82]
@@ -232,6 +232,19 @@ class PhoenixActionTests(unittest.TestCase):
             return text.replace('params.duration * resist', 'params.duration * 2 * resist') if rel.endswith('/bluemagic.lua') else text
         with mock.patch.object(effects, 'source', side_effect=changed):
             with self.assertRaisesRegex(RuntimeError, 'bluemagic.lua changed'):
+                effect_actions.check_source(self.tree, effects.aggro.lua_files_loaded(self.tree))
+
+    def test_changed_battle_message_ids_stop_export(self):
+        original = effects.source
+        def changed(tree, rel):
+            text = original(tree, rel)
+            if rel == 'data/enums/msg_basic.yaml':
+                line = next(line for line in text.splitlines() if line.lstrip().startswith('target_status:'))
+                self.assertRegex(line, r'target_status:\s+277\b')
+                return text.replace(line, line.replace('277', '278', 1), 1)
+            return text
+        with mock.patch.object(effects, 'source', side_effect=changed):
+            with self.assertRaisesRegex(RuntimeError, 'msg_basic.yaml changed'):
                 effect_actions.check_source(self.tree, effects.aggro.lua_files_loaded(self.tree))
 
     def test_changed_loaded_weapon_handler_stops_export(self):

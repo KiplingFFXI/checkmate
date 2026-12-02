@@ -1,5 +1,5 @@
 -- Dynamis-San dOria (zone 185).
--- Built by tools\export_data.py from phoenix/live 9785020970.
+-- Built by tools\export_data.py from phoenix/live bad97fd681.
 -- It assumes RESTRICT_CONTENT on, rotz cop toau on, the rest off.
 -- Don't edit this file by hand.
 -- Identical tables are shared within this file.
@@ -9,7 +9,7 @@ danger[2] = { 'The fight can replace this monster\'s TP-move list. That replacem
 danger[3] = { 'These are possible moves from the source. They do not predict the next move.', 'Effects can miss, be resisted or be blocked by immunity. Range, targets, TP, recasts and skill checks still apply.' };
 danger[4] = { value = 'Move list unresolved', notes = danger[1], entries = {  }, coverage = 'unresolved', incomplete = true, reasons = danger[2], general_notes = danger[3] };
 return {
-    built   = 'phoenix/live 9785020970',
+    built   = 'phoenix/live bad97fd681',
     content = 'RESTRICT_CONTENT on, rotz cop toau on, the rest off',
     -- Each list of link names by how they link, written once. A row's links is the number of its list.
     link_lists = {
@@ -109,7 +109,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [65] = { acc = 272, eva = 238, agi = 90, int = 102, mnd = 80, chr = 84, dex = 90, def = 259,
+                [65] = { acc = 272, eva = 238, agi = 90, int = 102, mnd = 80, chr = 84, dex = 90, def = 896,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = 1, wind = -1, earth = -1, thunder = -1, water = -2, light = -1, dark = -1,
@@ -172,7 +172,7 @@ return {
                     { 18308, 1 },  -- ihintanto
                     { 18332, 1 },  -- relic gun
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15074, 1 },  -- clerics cap
                     { 15081, 1 },  -- bards roundlet
                     { 15108, 1 },  -- valor gauntlets
@@ -239,7 +239,7 @@ return {
                     { 18308, 1 },  -- ihintanto
                     { 18332, 1 },  -- relic gun
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15074, 1 },  -- clerics cap
                     { 15081, 1 },  -- bards roundlet
                     { 15108, 1 },  -- valor gauntlets
@@ -308,7 +308,7 @@ return {
                     { 18308, 1 },  -- ihintanto
                     { 18332, 1 },  -- relic gun
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15074, 1 },  -- clerics cap
                     { 15081, 1 },  -- bards roundlet
                     { 15108, 1 },  -- valor gauntlets
@@ -377,7 +377,7 @@ return {
                     { 18308, 1 },  -- ihintanto
                     { 18332, 1 },  -- relic gun
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15074, 1 },  -- clerics cap
                     { 15081, 1 },  -- bards roundlet
                     { 15108, 1 },  -- valor gauntlets
@@ -422,7 +422,7 @@ return {
             nm     = true,
             job    = 'rdm/rdm',
             levels = {
-                [65] = { acc = 269, eva = 246, agi = 80, int = 90, mnd = 90, chr = 84, dex = 84, def = 262,
+                [65] = { acc = 269, eva = 246, agi = 80, int = 90, mnd = 90, chr = 84, dex = 84, def = 906,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = 1, wind = -1, earth = -1, thunder = -1, water = -2, light = -1, dark = -1,
@@ -483,7 +483,7 @@ return {
                     { 18308, 1 },  -- ihintanto
                     { 18332, 1 },  -- relic gun
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15074, 1 },  -- clerics cap
                     { 15081, 1 },  -- bards roundlet
                     { 15108, 1 },  -- valor gauntlets
@@ -552,7 +552,7 @@ return {
                     { 18308, 1 },  -- ihintanto
                     { 18332, 1 },  -- relic gun
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15074, 1 },  -- clerics cap
                     { 15081, 1 },  -- bards roundlet
                     { 15108, 1 },  -- valor gauntlets
@@ -620,7 +620,7 @@ return {
                     { 18308, 1 },  -- ihintanto
                     { 18332, 1 },  -- relic gun
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15074, 1 },  -- clerics cap
                     { 15081, 1 },  -- bards roundlet
                     { 15108, 1 },  -- valor gauntlets
@@ -723,7 +723,7 @@ return {
                     { 18308, 1 },  -- ihintanto
                     { 18332, 1 },  -- relic gun
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15074, 1 },  -- clerics cap
                     { 15081, 1 },  -- bards roundlet
                     { 15108, 1 },  -- valor gauntlets
@@ -791,7 +791,7 @@ return {
                     { 18308, 1 },  -- ihintanto
                     { 18332, 1 },  -- relic gun
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15074, 1 },  -- clerics cap
                     { 15081, 1 },  -- bards roundlet
                     { 15108, 1 },  -- valor gauntlets
@@ -860,7 +860,7 @@ return {
                     { 18308, 1 },  -- ihintanto
                     { 18332, 1 },  -- relic gun
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15074, 1 },  -- clerics cap
                     { 15081, 1 },  -- bards roundlet
                     { 15108, 1 },  -- valor gauntlets
@@ -964,7 +964,7 @@ return {
                     { 18308, 1 },  -- ihintanto
                     { 18332, 1 },  -- relic gun
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15074, 1 },  -- clerics cap
                     { 15081, 1 },  -- bards roundlet
                     { 15108, 1 },  -- valor gauntlets
@@ -1033,7 +1033,7 @@ return {
                     { 18308, 1 },  -- ihintanto
                     { 18332, 1 },  -- relic gun
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15074, 1 },  -- clerics cap
                     { 15081, 1 },  -- bards roundlet
                     { 15108, 1 },  -- valor gauntlets
@@ -1102,7 +1102,7 @@ return {
                     { 18308, 1 },  -- ihintanto
                     { 18332, 1 },  -- relic gun
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15074, 1 },  -- clerics cap
                     { 15081, 1 },  -- bards roundlet
                     { 15108, 1 },  -- valor gauntlets
@@ -1170,7 +1170,7 @@ return {
                     { 18308, 1 },  -- ihintanto
                     { 18332, 1 },  -- relic gun
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15074, 1 },  -- clerics cap
                     { 15081, 1 },  -- bards roundlet
                     { 15108, 1 },  -- valor gauntlets
@@ -1303,7 +1303,7 @@ return {
                     { 18308, 1 },  -- ihintanto
                     { 18332, 1 },  -- relic gun
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15074, 1 },  -- clerics cap
                     { 15081, 1 },  -- bards roundlet
                     { 15108, 1 },  -- valor gauntlets
@@ -1380,7 +1380,7 @@ return {
             nm     = true,
             job    = 'rdm/blm',
             levels = {
-                [65] = { acc = 270, eva = 247, agi = 83, int = 94, mnd = 87, chr = 84, dex = 86, def = 261,
+                [65] = { acc = 270, eva = 247, agi = 83, int = 94, mnd = 87, chr = 84, dex = 86, def = 903,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = 1, wind = -1, earth = -1, thunder = -1, water = -2, light = -1, dark = -1,

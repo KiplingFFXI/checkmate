@@ -7,7 +7,7 @@ import re
 from . import aggro, danger_effects, lua_source, overlays, tables
 
 
-SOURCE_GUARD = '73cc9c74591e2ef44b405f62bab015612dd45a1c4b8c365fa83570cf8fb7858a'
+SOURCE_GUARD = '1b87662f8fb701375d42272384fac75a3eadee720643dd7251c373f099192321'
 SOURCE_FILES = (
     'src/map/mobskill.cpp', 'src/map/spell.cpp', 'src/map/entities/battle_entity.cpp',
     'src/map/ai/controllers/mob_controller.cpp', 'src/map/ai/states/magic_state.cpp',

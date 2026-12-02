@@ -1,5 +1,5 @@
 -- Dynamis-Xarcabard (zone 135).
--- Built by tools\export_data.py from phoenix/live 9785020970.
+-- Built by tools\export_data.py from phoenix/live bad97fd681.
 -- It assumes RESTRICT_CONTENT on, rotz cop toau on, the rest off.
 -- Don't edit this file by hand.
 -- Identical tables are shared within this file.
@@ -17,7 +17,7 @@ danger[10] = { 'These are possible moves from the source. They do not predict th
 danger[11] = { 'The assigned TP-move list is missing from the source tables.', 'The fight can replace this monster\'s TP-move list. That replacement list is unknown.' };
 danger[12] = { value = 'Move list unresolved', notes = danger[10], entries = {  }, coverage = 'unresolved', incomplete = true, reasons = danger[11], general_notes = danger[3] };
 return {
-    built   = 'phoenix/live 9785020970',
+    built   = 'phoenix/live bad97fd681',
     content = 'RESTRICT_CONTENT on, rotz cop toau on, the rest off',
     -- Each list of link names by how they link, written once. A row's links is the number of its list.
     link_lists = {
@@ -718,7 +718,7 @@ return {
             nm     = true,
             job    = 'blm/rdm',
             levels = {
-                [70] = { acc = 297, eva = 275, agi = 91, int = 103, mnd = 87, chr = 89, dex = 93, def = 285,
+                [70] = { acc = 297, eva = 275, agi = 91, int = 103, mnd = 87, chr = 89, dex = 93, def = 589,
                          attack_skill = 233 },
             },
             ranks  = { fire = 1, ice = 1, wind = 1, earth = 1, thunder = 1, water = 1, light = -1, dark = 7,
@@ -758,13 +758,13 @@ return {
                        410 },
             nm     = true,
             levels = {
-                [77] = { acc = 338, eva = 323, agi = 104, int = 84, mnd = 84, chr = 90, dex = 104, def = 337,
+                [77] = { acc = 338, eva = 323, agi = 104, int = 84, mnd = 84, chr = 90, dex = 104, def = 454,
                          attack_skill = 266 },
-                [78] = { acc = 343, eva = 328, agi = 104, int = 84, mnd = 84, chr = 92, dex = 104, def = 342,
+                [78] = { acc = 343, eva = 328, agi = 104, int = 84, mnd = 84, chr = 92, dex = 104, def = 461,
                          attack_skill = 271 },
-                [79] = { acc = 349, eva = 334, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 348,
+                [79] = { acc = 349, eva = 334, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 469,
                          attack_skill = 276 },
-                [80] = { acc = 354, eva = 339, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 353,
+                [80] = { acc = 354, eva = 339, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 476,
                          attack_skill = 281 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -785,7 +785,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15073, 1 },  -- melee crown
                     { 15075, 1 },  -- sorcerers petasos
                     { 15076, 1 },  -- duelists chapeau
@@ -834,13 +834,13 @@ return {
             nm     = true,
             job    = 'mnk/mnk',
             levels = {
-                [77] = { acc = 341, eva = 321, agi = 84, int = 78, mnd = 96, chr = 90, dex = 110, def = 337,
+                [77] = { acc = 341, eva = 321, agi = 84, int = 78, mnd = 96, chr = 90, dex = 110, def = 454,
                          attack_skill = 266 },
-                [78] = { acc = 346, eva = 326, agi = 84, int = 78, mnd = 96, chr = 92, dex = 110, def = 342,
+                [78] = { acc = 346, eva = 326, agi = 84, int = 78, mnd = 96, chr = 92, dex = 110, def = 461,
                          attack_skill = 271 },
-                [79] = { acc = 352, eva = 331, agi = 85, int = 79, mnd = 99, chr = 93, dex = 112, def = 349,
+                [79] = { acc = 352, eva = 331, agi = 85, int = 79, mnd = 99, chr = 93, dex = 112, def = 471,
                          attack_skill = 276 },
-                [80] = { acc = 357, eva = 336, agi = 85, int = 79, mnd = 99, chr = 93, dex = 112, def = 354,
+                [80] = { acc = 357, eva = 336, agi = 85, int = 79, mnd = 99, chr = 93, dex = 112, def = 477,
                          attack_skill = 281 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -861,7 +861,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15073, 1 },  -- melee crown
                     { 15075, 1 },  -- sorcerers petasos
                     { 15076, 1 },  -- duelists chapeau
@@ -910,13 +910,13 @@ return {
             nm     = true,
             job    = 'whm/whm',
             levels = {
-                [77] = { acc = 328, eva = 292, agi = 90, int = 90, mnd = 117, chr = 104, dex = 84, def = 327,
+                [77] = { acc = 328, eva = 292, agi = 90, int = 90, mnd = 117, chr = 104, dex = 84, def = 441,
                          attack_skill = 266 },
-                [78] = { acc = 333, eva = 298, agi = 92, int = 92, mnd = 117, chr = 104, dex = 84, def = 332,
+                [78] = { acc = 333, eva = 298, agi = 92, int = 92, mnd = 117, chr = 104, dex = 84, def = 448,
                          attack_skill = 271 },
-                [79] = { acc = 338, eva = 302, agi = 93, int = 93, mnd = 120, chr = 106, dex = 85, def = 338,
+                [79] = { acc = 338, eva = 302, agi = 93, int = 93, mnd = 120, chr = 106, dex = 85, def = 456,
                          attack_skill = 276 },
-                [80] = { acc = 343, eva = 307, agi = 93, int = 93, mnd = 120, chr = 106, dex = 85, def = 343,
+                [80] = { acc = 343, eva = 307, agi = 93, int = 93, mnd = 120, chr = 106, dex = 85, def = 463,
                          attack_skill = 281 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -937,7 +937,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15073, 1 },  -- melee crown
                     { 15075, 1 },  -- sorcerers petasos
                     { 15076, 1 },  -- duelists chapeau
@@ -986,13 +986,13 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [77] = { acc = 338, eva = 299, agi = 104, int = 117, mnd = 90, chr = 96, dex = 104, def = 321,
+                [77] = { acc = 338, eva = 299, agi = 104, int = 117, mnd = 90, chr = 96, dex = 104, def = 433,
                          attack_skill = 266 },
-                [78] = { acc = 343, eva = 304, agi = 104, int = 117, mnd = 92, chr = 96, dex = 104, def = 326,
+                [78] = { acc = 343, eva = 304, agi = 104, int = 117, mnd = 92, chr = 96, dex = 104, def = 440,
                          attack_skill = 271 },
-                [79] = { acc = 349, eva = 309, agi = 106, int = 120, mnd = 93, chr = 99, dex = 106, def = 331,
+                [79] = { acc = 349, eva = 309, agi = 106, int = 120, mnd = 93, chr = 99, dex = 106, def = 446,
                          attack_skill = 276 },
-                [80] = { acc = 354, eva = 314, agi = 106, int = 120, mnd = 93, chr = 99, dex = 106, def = 336,
+                [80] = { acc = 354, eva = 314, agi = 106, int = 120, mnd = 93, chr = 99, dex = 106, def = 453,
                          attack_skill = 281 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -1013,7 +1013,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15073, 1 },  -- melee crown
                     { 15075, 1 },  -- sorcerers petasos
                     { 15076, 1 },  -- duelists chapeau
@@ -1062,13 +1062,13 @@ return {
             nm     = true,
             job    = 'rdm/rdm',
             levels = {
-                [77] = { acc = 334, eva = 307, agi = 90, int = 104, mnd = 104, chr = 96, dex = 96, def = 324,
+                [77] = { acc = 334, eva = 307, agi = 90, int = 104, mnd = 104, chr = 96, dex = 96, def = 437,
                          attack_skill = 266 },
-                [78] = { acc = 339, eva = 313, agi = 92, int = 104, mnd = 104, chr = 96, dex = 96, def = 330,
+                [78] = { acc = 339, eva = 313, agi = 92, int = 104, mnd = 104, chr = 96, dex = 96, def = 445,
                          attack_skill = 271 },
-                [79] = { acc = 345, eva = 318, agi = 93, int = 106, mnd = 106, chr = 99, dex = 99, def = 335,
+                [79] = { acc = 345, eva = 318, agi = 93, int = 106, mnd = 106, chr = 99, dex = 99, def = 452,
                          attack_skill = 276 },
-                [80] = { acc = 350, eva = 323, agi = 93, int = 106, mnd = 106, chr = 99, dex = 99, def = 340,
+                [80] = { acc = 350, eva = 323, agi = 93, int = 106, mnd = 106, chr = 99, dex = 99, def = 459,
                          attack_skill = 281 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -1089,7 +1089,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15073, 1 },  -- melee crown
                     { 15075, 1 },  -- sorcerers petasos
                     { 15076, 1 },  -- duelists chapeau
@@ -1138,13 +1138,13 @@ return {
             nm     = true,
             job    = 'thf/thf',
             levels = {
-                [77] = { acc = 344, eva = 391, agi = 110, int = 104, mnd = 78, chr = 78, dex = 117, def = 327,
+                [77] = { acc = 344, eva = 391, agi = 110, int = 104, mnd = 78, chr = 78, dex = 117, def = 441,
                          attack_skill = 266 },
-                [78] = { acc = 349, eva = 396, agi = 110, int = 104, mnd = 78, chr = 78, dex = 117, def = 332,
+                [78] = { acc = 349, eva = 396, agi = 110, int = 104, mnd = 78, chr = 78, dex = 117, def = 448,
                          attack_skill = 271 },
-                [79] = { acc = 356, eva = 402, agi = 112, int = 106, mnd = 79, chr = 79, dex = 120, def = 338,
+                [79] = { acc = 356, eva = 402, agi = 112, int = 106, mnd = 79, chr = 79, dex = 120, def = 456,
                          attack_skill = 276 },
-                [80] = { acc = 361, eva = 407, agi = 112, int = 106, mnd = 79, chr = 79, dex = 120, def = 343,
+                [80] = { acc = 361, eva = 407, agi = 112, int = 106, mnd = 79, chr = 79, dex = 120, def = 463,
                          attack_skill = 281 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -1165,7 +1165,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15073, 1 },  -- melee crown
                     { 15075, 1 },  -- sorcerers petasos
                     { 15076, 1 },  -- duelists chapeau
@@ -1214,13 +1214,13 @@ return {
             nm     = true,
             job    = 'pld/pld',
             levels = {
-                [77] = { acc = 331, eva = 310, agi = 78, int = 78, mnd = 104, chr = 104, dex = 90, def = 385,
+                [77] = { acc = 331, eva = 310, agi = 78, int = 78, mnd = 104, chr = 104, dex = 90, def = 519,
                          attack_skill = 266 },
-                [78] = { acc = 337, eva = 315, agi = 78, int = 78, mnd = 104, chr = 104, dex = 92, def = 390,
+                [78] = { acc = 337, eva = 315, agi = 78, int = 78, mnd = 104, chr = 104, dex = 92, def = 526,
                          attack_skill = 271 },
-                [79] = { acc = 342, eva = 320, agi = 79, int = 79, mnd = 106, chr = 106, dex = 93, def = 397,
+                [79] = { acc = 342, eva = 320, agi = 79, int = 79, mnd = 106, chr = 106, dex = 93, def = 535,
                          attack_skill = 276 },
-                [80] = { acc = 347, eva = 325, agi = 79, int = 79, mnd = 106, chr = 106, dex = 93, def = 402,
+                [80] = { acc = 347, eva = 325, agi = 79, int = 79, mnd = 106, chr = 106, dex = 93, def = 542,
                          attack_skill = 281 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -1241,7 +1241,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15073, 1 },  -- melee crown
                     { 15075, 1 },  -- sorcerers petasos
                     { 15076, 1 },  -- duelists chapeau
@@ -1290,13 +1290,13 @@ return {
             nm     = true,
             job    = 'drk/drk',
             levels = {
-                [77] = { acc = 338, eva = 319, agi = 96, int = 104, mnd = 78, chr = 78, dex = 104, def = 331,
+                [77] = { acc = 338, eva = 319, agi = 96, int = 104, mnd = 78, chr = 78, dex = 104, def = 446,
                          attack_skill = 266 },
-                [78] = { acc = 343, eva = 324, agi = 96, int = 104, mnd = 78, chr = 78, dex = 104, def = 336,
+                [78] = { acc = 343, eva = 324, agi = 96, int = 104, mnd = 78, chr = 78, dex = 104, def = 453,
                          attack_skill = 271 },
-                [79] = { acc = 349, eva = 330, agi = 99, int = 106, mnd = 79, chr = 79, dex = 106, def = 342,
+                [79] = { acc = 349, eva = 330, agi = 99, int = 106, mnd = 79, chr = 79, dex = 106, def = 461,
                          attack_skill = 276 },
-                [80] = { acc = 354, eva = 335, agi = 99, int = 106, mnd = 79, chr = 79, dex = 106, def = 347,
+                [80] = { acc = 354, eva = 335, agi = 99, int = 106, mnd = 79, chr = 79, dex = 106, def = 468,
                          attack_skill = 281 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -1317,7 +1317,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15073, 1 },  -- melee crown
                     { 15075, 1 },  -- sorcerers petasos
                     { 15076, 1 },  -- duelists chapeau
@@ -1366,13 +1366,13 @@ return {
             nm     = true,
             job    = 'bst/bst',
             levels = {
-                [77] = { acc = 338, eva = 313, agi = 84, int = 90, mnd = 90, chr = 117, dex = 104, def = 327,
+                [77] = { acc = 338, eva = 313, agi = 84, int = 90, mnd = 90, chr = 117, dex = 104, def = 441,
                          attack_skill = 266 },
-                [78] = { acc = 343, eva = 318, agi = 84, int = 92, mnd = 92, chr = 117, dex = 104, def = 332,
+                [78] = { acc = 343, eva = 318, agi = 84, int = 92, mnd = 92, chr = 117, dex = 104, def = 448,
                          attack_skill = 271 },
-                [79] = { acc = 349, eva = 323, agi = 85, int = 93, mnd = 93, chr = 120, dex = 106, def = 338,
+                [79] = { acc = 349, eva = 323, agi = 85, int = 93, mnd = 93, chr = 120, dex = 106, def = 456,
                          attack_skill = 276 },
-                [80] = { acc = 354, eva = 328, agi = 85, int = 93, mnd = 93, chr = 120, dex = 106, def = 343,
+                [80] = { acc = 354, eva = 328, agi = 85, int = 93, mnd = 93, chr = 120, dex = 106, def = 463,
                          attack_skill = 281 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -1393,7 +1393,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15073, 1 },  -- melee crown
                     { 15075, 1 },  -- sorcerers petasos
                     { 15076, 1 },  -- duelists chapeau
@@ -1463,7 +1463,7 @@ return {
                 vitals = { value = 'Estimated maximum HP / MP', notes = { 'Estimated maximum at the stored level, not current HP or MP.', 'Uses the source default server HP/MP multipliers. Private server setting overrides are unknown.', 'This spawn is a monster pet. Derived base HP includes the native pet reduction.', 'Encounter setup or participant scaling can change these base estimates.', 'Scripts, jobs or battle state can change the maximum; this is a stored baseline.' }, hp = { [77] = 3300, [78] = 3300, [79] = 3300, [80] = 3300 }, mp = { [77] = 0, [78] = 0, [79] = 0, [80] = 0 }, uncertain = true, hp_uncertain = true, mp_uncertain = true, hp_unknown = false, mp_unknown = false },
                 movement = { value = 'Base speed 75', notes = { 'Source base speed is 75; the ordinary monster default is 40. Animation speed is 75.', 'Chase speed, Gravity, movement modifiers and scripts can change actual movement.', 'The default server run multiplier is 2.5; this is not a safe kiting prediction.' } },
                 pursuit = { value = 'No base scent tracking', notes = { 'Scent is a pursuit rule, separate from initial aggro.', 'Losing scent alone does not guarantee immediate deaggro; other detection and fight state still matter.' } },
-                crystal = { value = 'Crystal reward disabled', notes = { 'Source crystal element: Water.', 'Crystals use separate reward rolls. Their drop chance is not part of the normal Treasure Hunter loot table.', 'Crystal drops depend on the zone, battle, EXP rules, and whether a player with Signet or Sanction can receive one.', 'Stored encounter, zone or no-drops rules block the ordinary crystal reward.' } },
+                crystal = { value = 'Crystal reward disabled', notes = { 'Source crystal element: Wind.', 'Crystals use separate reward rolls. Their drop chance is not part of the normal Treasure Hunter loot table.', 'Crystal drops depend on the zone, battle, EXP rules, and whether a player with Signet or Sanction can receive one.', 'Stored encounter, zone or no-drops rules block the ordinary crystal reward.' } },
                 rewards = { value = 'Conditional rewards', notes = { 'Actual EXP depends on level, party, claim, who qualifies for the reward, and server settings.', 'Stored encounter, zone or no-drops rules block the ordinary seal reward.', 'Phoenix monster-pet EXP is reduced by 70%, 80% or 90% for parties of 4, 5 or 6+; smaller parties keep the base award.' } },
                 traits = { value = 'Double Attack 10', notes = { 'Base attack delay 240 (source delay units), before haste, slows and fight changes.', 'Multi-attacks and counters can depend on conditions. These values do not tell you exactly when the monster will attack.', 'Store TP changes the monster\'s TP gain, not the player\'s TP feed.', 'These are the job traits and fixed bonuses listed in the source. Buffs and scripts may add others.' } },
                 dangers = danger[4],
@@ -1477,13 +1477,13 @@ return {
             nm     = true,
             job    = 'brd/brd',
             levels = {
-                [77] = { acc = 334, eva = 304, agi = 84, int = 96, mnd = 96, chr = 110, dex = 96, def = 327,
+                [77] = { acc = 334, eva = 304, agi = 84, int = 96, mnd = 96, chr = 110, dex = 96, def = 441,
                          attack_skill = 266 },
-                [78] = { acc = 339, eva = 309, agi = 84, int = 96, mnd = 96, chr = 110, dex = 96, def = 332,
+                [78] = { acc = 339, eva = 309, agi = 84, int = 96, mnd = 96, chr = 110, dex = 96, def = 448,
                          attack_skill = 271 },
-                [79] = { acc = 345, eva = 314, agi = 85, int = 99, mnd = 99, chr = 112, dex = 99, def = 338,
+                [79] = { acc = 345, eva = 314, agi = 85, int = 99, mnd = 99, chr = 112, dex = 99, def = 456,
                          attack_skill = 276 },
-                [80] = { acc = 350, eva = 319, agi = 85, int = 99, mnd = 99, chr = 112, dex = 99, def = 343,
+                [80] = { acc = 350, eva = 319, agi = 85, int = 99, mnd = 99, chr = 112, dex = 99, def = 463,
                          attack_skill = 281 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -1504,7 +1504,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15073, 1 },  -- melee crown
                     { 15075, 1 },  -- sorcerers petasos
                     { 15076, 1 },  -- duelists chapeau
@@ -1553,13 +1553,13 @@ return {
             nm     = true,
             job    = 'rng/rng',
             levels = {
-                [77] = { acc = 382, eva = 305, agi = 117, int = 90, mnd = 96, chr = 90, dex = 96, def = 327,
+                [77] = { acc = 382, eva = 305, agi = 117, int = 90, mnd = 96, chr = 90, dex = 96, def = 441,
                          attack_skill = 266 },
-                [78] = { acc = 387, eva = 310, agi = 117, int = 92, mnd = 96, chr = 92, dex = 96, def = 332,
+                [78] = { acc = 387, eva = 310, agi = 117, int = 92, mnd = 96, chr = 92, dex = 96, def = 448,
                          attack_skill = 271 },
-                [79] = { acc = 393, eva = 316, agi = 120, int = 93, mnd = 99, chr = 93, dex = 99, def = 338,
+                [79] = { acc = 393, eva = 316, agi = 120, int = 93, mnd = 99, chr = 93, dex = 99, def = 456,
                          attack_skill = 276 },
-                [80] = { acc = 398, eva = 321, agi = 120, int = 93, mnd = 99, chr = 93, dex = 99, def = 343,
+                [80] = { acc = 398, eva = 321, agi = 120, int = 93, mnd = 99, chr = 93, dex = 99, def = 463,
                          attack_skill = 281 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -1580,7 +1580,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15073, 1 },  -- melee crown
                     { 15075, 1 },  -- sorcerers petasos
                     { 15076, 1 },  -- duelists chapeau
@@ -1629,13 +1629,13 @@ return {
             nm     = true,
             job    = 'sam/sam',
             levels = {
-                [77] = { acc = 338, eva = 327, agi = 96, int = 90, mnd = 90, chr = 96, dex = 104, def = 331,
+                [77] = { acc = 338, eva = 327, agi = 96, int = 90, mnd = 90, chr = 96, dex = 104, def = 446,
                          attack_skill = 266 },
-                [78] = { acc = 343, eva = 332, agi = 96, int = 92, mnd = 92, chr = 96, dex = 104, def = 336,
+                [78] = { acc = 343, eva = 332, agi = 96, int = 92, mnd = 92, chr = 96, dex = 104, def = 453,
                          attack_skill = 271 },
-                [79] = { acc = 349, eva = 338, agi = 99, int = 93, mnd = 93, chr = 99, dex = 106, def = 342,
+                [79] = { acc = 349, eva = 338, agi = 99, int = 93, mnd = 93, chr = 99, dex = 106, def = 461,
                          attack_skill = 276 },
-                [80] = { acc = 354, eva = 343, agi = 99, int = 93, mnd = 93, chr = 99, dex = 106, def = 347,
+                [80] = { acc = 354, eva = 343, agi = 99, int = 93, mnd = 93, chr = 99, dex = 106, def = 468,
                          attack_skill = 281 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -1656,7 +1656,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15073, 1 },  -- melee crown
                     { 15075, 1 },  -- sorcerers petasos
                     { 15076, 1 },  -- duelists chapeau
@@ -1705,13 +1705,13 @@ return {
             nm     = true,
             job    = 'nin/nin',
             levels = {
-                [77] = { acc = 341, eva = 343, agi = 110, int = 96, mnd = 78, chr = 84, dex = 110, def = 331,
+                [77] = { acc = 341, eva = 343, agi = 110, int = 96, mnd = 78, chr = 84, dex = 110, def = 446,
                          attack_skill = 266 },
-                [78] = { acc = 346, eva = 348, agi = 110, int = 96, mnd = 78, chr = 84, dex = 110, def = 336,
+                [78] = { acc = 346, eva = 348, agi = 110, int = 96, mnd = 78, chr = 84, dex = 110, def = 453,
                          attack_skill = 271 },
-                [79] = { acc = 352, eva = 354, agi = 112, int = 99, mnd = 79, chr = 85, dex = 112, def = 342,
+                [79] = { acc = 352, eva = 354, agi = 112, int = 99, mnd = 79, chr = 85, dex = 112, def = 461,
                          attack_skill = 276 },
-                [80] = { acc = 357, eva = 359, agi = 112, int = 99, mnd = 79, chr = 85, dex = 112, def = 347,
+                [80] = { acc = 357, eva = 359, agi = 112, int = 99, mnd = 79, chr = 85, dex = 112, def = 468,
                          attack_skill = 281 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -1732,7 +1732,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15073, 1 },  -- melee crown
                     { 15075, 1 },  -- sorcerers petasos
                     { 15076, 1 },  -- duelists chapeau
@@ -1781,13 +1781,13 @@ return {
             nm     = true,
             job    = 'drg/drg',
             levels = {
-                [77] = { acc = 356, eva = 327, agi = 96, int = 84, mnd = 90, chr = 104, dex = 96, def = 331,
+                [77] = { acc = 356, eva = 327, agi = 96, int = 84, mnd = 90, chr = 104, dex = 96, def = 446,
                          attack_skill = 266 },
-                [78] = { acc = 361, eva = 332, agi = 96, int = 84, mnd = 92, chr = 104, dex = 96, def = 336,
+                [78] = { acc = 361, eva = 332, agi = 96, int = 84, mnd = 92, chr = 104, dex = 96, def = 453,
                          attack_skill = 271 },
-                [79] = { acc = 367, eva = 338, agi = 99, int = 85, mnd = 93, chr = 106, dex = 99, def = 342,
+                [79] = { acc = 367, eva = 338, agi = 99, int = 85, mnd = 93, chr = 106, dex = 99, def = 461,
                          attack_skill = 276 },
-                [80] = { acc = 372, eva = 343, agi = 99, int = 85, mnd = 93, chr = 106, dex = 99, def = 347,
+                [80] = { acc = 372, eva = 343, agi = 99, int = 85, mnd = 93, chr = 106, dex = 99, def = 468,
                          attack_skill = 281 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -1808,7 +1808,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15073, 1 },  -- melee crown
                     { 15075, 1 },  -- sorcerers petasos
                     { 15076, 1 },  -- duelists chapeau
@@ -1894,13 +1894,13 @@ return {
             nm     = true,
             job    = 'smn/smn',
             levels = {
-                [77] = { acc = 331, eva = 295, agi = 96, int = 110, mnd = 110, chr = 110, dex = 90, def = 321,
+                [77] = { acc = 331, eva = 295, agi = 96, int = 110, mnd = 110, chr = 110, dex = 90, def = 433,
                          attack_skill = 266 },
-                [78] = { acc = 337, eva = 300, agi = 96, int = 110, mnd = 110, chr = 110, dex = 92, def = 326,
+                [78] = { acc = 337, eva = 300, agi = 96, int = 110, mnd = 110, chr = 110, dex = 92, def = 440,
                          attack_skill = 271 },
-                [79] = { acc = 342, eva = 305, agi = 99, int = 112, mnd = 112, chr = 112, dex = 93, def = 331,
+                [79] = { acc = 342, eva = 305, agi = 99, int = 112, mnd = 112, chr = 112, dex = 93, def = 446,
                          attack_skill = 276 },
-                [80] = { acc = 347, eva = 310, agi = 99, int = 112, mnd = 112, chr = 112, dex = 93, def = 336,
+                [80] = { acc = 347, eva = 310, agi = 99, int = 112, mnd = 112, chr = 112, dex = 93, def = 453,
                          attack_skill = 281 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -1921,7 +1921,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15073, 1 },  -- melee crown
                     { 15075, 1 },  -- sorcerers petasos
                     { 15076, 1 },  -- duelists chapeau
@@ -2004,7 +2004,7 @@ return {
             nm     = true,
             job    = 'whm/whm',
             levels = {
-                [82] = { acc = 357, eva = 317, agi = 95, int = 95, mnd = 122, chr = 109, dex = 88, def = 353,
+                [82] = { acc = 357, eva = 317, agi = 95, int = 95, mnd = 122, chr = 109, dex = 88, def = 1221,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -2044,7 +2044,7 @@ return {
             nm     = true,
             job    = 'rdm/rdm',
             levels = {
-                [65] = { acc = 269, eva = 246, agi = 80, int = 90, mnd = 90, chr = 84, dex = 84, def = 262,
+                [65] = { acc = 269, eva = 246, agi = 80, int = 90, mnd = 90, chr = 84, dex = 84, def = 906,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = 1, wind = -1, earth = -1, thunder = -1, water = -2, light = -1, dark = -1,
@@ -2080,7 +2080,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [82] = { acc = 367, eva = 324, agi = 109, int = 122, mnd = 95, chr = 101, dex = 109, def = 347,
+                [82] = { acc = 367, eva = 324, agi = 109, int = 122, mnd = 95, chr = 101, dex = 109, def = 1200,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -2115,7 +2115,7 @@ return {
             ids    = { 336, 403, 495 },
             nm     = true,
             levels = {
-                [65] = { acc = 272, eva = 259, agi = 90, int = 74, mnd = 74, chr = 80, dex = 90, def = 274,
+                [65] = { acc = 272, eva = 259, agi = 90, int = 74, mnd = 74, chr = 80, dex = 90, def = 1290,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -2150,7 +2150,7 @@ return {
             ids    = { 497 },
             nm     = true,
             levels = {
-                [82] = { acc = 367, eva = 349, agi = 109, int = 88, mnd = 88, chr = 95, dex = 109, def = 363,
+                [82] = { acc = 367, eva = 349, agi = 109, int = 88, mnd = 88, chr = 95, dex = 109, def = 490,
                          attack_skill = 293 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -2162,7 +2162,7 @@ return {
                     { 1456, 1 },  -- one hundred byne bill
                 } },
                 { rate = 1000, item = 4249 },  -- copy of schultz stratagems
-                { rate = 150, item = 15087 },  -- warriors lorica
+                { rate = 100, item = 15087 },  -- warriors lorica
             },
             aggro  = true,
             true_detect = true,
@@ -2188,7 +2188,7 @@ return {
             nm     = true,
             job    = 'rdm/rdm',
             levels = {
-                [82] = { acc = 363, eva = 333, agi = 95, int = 109, mnd = 109, chr = 101, dex = 101, def = 350,
+                [82] = { acc = 363, eva = 333, agi = 95, int = 109, mnd = 109, chr = 101, dex = 101, def = 472,
                          attack_skill = 293 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -2200,7 +2200,7 @@ return {
                     { 1456, 1 },  -- one hundred byne bill
                 } },
                 { rate = 1000, item = 4249 },  -- copy of schultz stratagems
-                { rate = 150, item = 15076 },  -- duelists chapeau
+                { rate = 100, item = 15076 },  -- duelists chapeau
             },
             aggro  = true,
             true_detect = true,
@@ -2226,7 +2226,7 @@ return {
             nm     = true,
             job    = 'brd/brd',
             levels = {
-                [82] = { acc = 363, eva = 330, agi = 88, int = 101, mnd = 101, chr = 115, dex = 101, def = 353,
+                [82] = { acc = 363, eva = 330, agi = 88, int = 101, mnd = 101, chr = 115, dex = 101, def = 476,
                          attack_skill = 293 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -2238,7 +2238,7 @@ return {
                     { 1456, 1 },  -- one hundred byne bill
                 } },
                 { rate = 1000, item = 4249 },  -- copy of schultz stratagems
-                { rate = 150, item = 15126 },  -- bards cannions
+                { rate = 100, item = 15126 },  -- bards cannions
             },
             steal  = { 1449, 1452, 1455 },  -- tukuku whiteshell, ordelle bronzepiece, one byne bill
             aggro  = true,
@@ -2265,7 +2265,7 @@ return {
             nm     = true,
             job    = 'mnk/mnk',
             levels = {
-                [82] = { acc = 370, eva = 347, agi = 88, int = 82, mnd = 101, chr = 95, dex = 115, def = 364,
+                [82] = { acc = 370, eva = 347, agi = 88, int = 82, mnd = 101, chr = 95, dex = 115, def = 491,
                          attack_skill = 293 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -2277,7 +2277,7 @@ return {
                     { 1456, 1 },  -- one hundred byne bill
                 } },
                 { rate = 1000, item = 4249 },  -- copy of schultz stratagems
-                { rate = 150, item = 15073 },  -- melee crown
+                { rate = 100, item = 15073 },  -- melee crown
             },
             aggro  = true,
             true_detect = true,
@@ -2303,7 +2303,7 @@ return {
             nm     = true,
             job    = 'bst/bst',
             levels = {
-                [82] = { acc = 367, eva = 339, agi = 88, int = 95, mnd = 95, chr = 122, dex = 109, def = 353,
+                [82] = { acc = 367, eva = 339, agi = 88, int = 95, mnd = 95, chr = 122, dex = 109, def = 476,
                          attack_skill = 293 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -2315,7 +2315,7 @@ return {
                     { 1456, 1 },  -- one hundred byne bill
                 } },
                 { rate = 1000, item = 4249 },  -- copy of schultz stratagems
-                { rate = 150, item = 15110 },  -- monster gloves
+                { rate = 100, item = 15110 },  -- monster gloves
             },
             steal  = { 1449, 1452, 1455 },  -- tukuku whiteshell, ordelle bronzepiece, one byne bill
             aggro  = true,
@@ -2357,7 +2357,7 @@ return {
                 vitals = { value = 'Estimated maximum HP / MP', notes = { 'Estimated maximum at the stored level, not current HP or MP.', 'Uses the source default server HP/MP multipliers. Private server setting overrides are unknown.', 'This spawn is a monster pet. Derived base HP includes the native pet reduction.', 'Encounter setup or participant scaling can change these base estimates.', 'Scripts, jobs or battle state can change the maximum; this is a stored baseline.' }, hp = { [82] = 7500 }, mp = { [82] = 0 }, uncertain = true, hp_uncertain = true, mp_uncertain = true, hp_unknown = false, mp_unknown = false },
                 movement = { value = 'Base speed 75', notes = { 'Source base speed is 75; the ordinary monster default is 40. Animation speed is 75.', 'Chase speed, Gravity, movement modifiers and scripts can change actual movement.', 'The default server run multiplier is 2.5; this is not a safe kiting prediction.' } },
                 pursuit = { value = 'No base scent tracking', notes = { 'Scent is a pursuit rule, separate from initial aggro.', 'Losing scent alone does not guarantee immediate deaggro; other detection and fight state still matter.' } },
-                crystal = { value = 'Crystal reward disabled', notes = { 'Source crystal element: Water.', 'Crystals use separate reward rolls. Their drop chance is not part of the normal Treasure Hunter loot table.', 'Crystal drops depend on the zone, battle, EXP rules, and whether a player with Signet or Sanction can receive one.', 'Stored encounter, zone or no-drops rules block the ordinary crystal reward.' } },
+                crystal = { value = 'Crystal reward disabled', notes = { 'Source crystal element: Wind.', 'Crystals use separate reward rolls. Their drop chance is not part of the normal Treasure Hunter loot table.', 'Crystal drops depend on the zone, battle, EXP rules, and whether a player with Signet or Sanction can receive one.', 'Stored encounter, zone or no-drops rules block the ordinary crystal reward.' } },
                 rewards = { value = 'Conditional rewards', notes = { 'Actual EXP depends on level, party, claim, who qualifies for the reward, and server settings.', 'Stored encounter, zone or no-drops rules block the ordinary seal reward.', 'Phoenix monster-pet EXP is reduced by 70%, 80% or 90% for parties of 4, 5 or 6+; smaller parties keep the base award.' } },
                 traits = { value = 'Double Attack 10', notes = { 'Base attack delay 240 (source delay units), before haste, slows and fight changes.', 'Multi-attacks and counters can depend on conditions. These values do not tell you exactly when the monster will attack.', 'Store TP changes the monster\'s TP gain, not the player\'s TP feed.', 'These are the job traits and fixed bonuses listed in the source. Buffs and scripts may add others.' } },
                 dangers = danger[4],
@@ -2370,7 +2370,7 @@ return {
             nm     = true,
             job    = 'whm/whm',
             levels = {
-                [82] = { acc = 357, eva = 317, agi = 95, int = 95, mnd = 122, chr = 109, dex = 88, def = 353,
+                [82] = { acc = 357, eva = 317, agi = 95, int = 95, mnd = 122, chr = 109, dex = 88, def = 476,
                          attack_skill = 293 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -2382,7 +2382,7 @@ return {
                     { 1456, 1 },  -- one hundred byne bill
                 } },
                 { rate = 1000, item = 4249 },  -- copy of schultz stratagems
-                { rate = 150, item = 15104 },  -- clerics mitts
+                { rate = 100, item = 15104 },  -- clerics mitts
             },
             aggro  = true,
             true_detect = true,
@@ -2408,7 +2408,7 @@ return {
             nm     = true,
             job    = 'pld/pld',
             levels = {
-                [82] = { acc = 360, eva = 336, agi = 82, int = 82, mnd = 109, chr = 109, dex = 95, def = 412,
+                [82] = { acc = 360, eva = 336, agi = 82, int = 82, mnd = 109, chr = 109, dex = 95, def = 556,
                          attack_skill = 293 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -2420,7 +2420,7 @@ return {
                     { 1456, 1 },  -- one hundred byne bill
                 } },
                 { rate = 1000, item = 4249 },  -- copy of schultz stratagems
-                { rate = 150, item = 15093 },  -- valor surcoat
+                { rate = 100, item = 15093 },  -- valor surcoat
             },
             steal  = { 1449, 1452, 1455 },  -- tukuku whiteshell, ordelle bronzepiece, one byne bill
             aggro  = true,
@@ -2447,7 +2447,7 @@ return {
             nm     = true,
             job    = 'thf/thf',
             levels = {
-                [82] = { acc = 374, eva = 418, agi = 115, int = 109, mnd = 82, chr = 82, dex = 122, def = 353,
+                [82] = { acc = 374, eva = 418, agi = 115, int = 109, mnd = 82, chr = 82, dex = 122, def = 476,
                          attack_skill = 293 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -2459,7 +2459,7 @@ return {
                     { 1456, 1 },  -- one hundred byne bill
                 } },
                 { rate = 1000, item = 4249 },  -- copy of schultz stratagems
-                { rate = 150, item = 15107 },  -- assassins armlets
+                { rate = 100, item = 15107 },  -- assassins armlets
             },
             aggro  = true,
             true_detect = true,
@@ -2485,7 +2485,7 @@ return {
             nm     = true,
             job    = 'smn/smn',
             levels = {
-                [82] = { acc = 360, eva = 320, agi = 101, int = 115, mnd = 115, chr = 115, dex = 95, def = 347,
+                [82] = { acc = 360, eva = 320, agi = 101, int = 115, mnd = 115, chr = 115, dex = 95, def = 468,
                          attack_skill = 293 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -2497,7 +2497,7 @@ return {
                     { 1456, 1 },  -- one hundred byne bill
                 } },
                 { rate = 1000, item = 4249 },  -- copy of schultz stratagems
-                { rate = 150, item = 15086 },  -- summoners horn
+                { rate = 100, item = 15086 },  -- summoners horn
             },
             steal  = { 1449, 1452, 1455 },  -- tukuku whiteshell, ordelle bronzepiece, one byne bill
             aggro  = true,
@@ -2552,7 +2552,7 @@ return {
             nm     = true,
             job    = 'drk/drk',
             levels = {
-                [82] = { acc = 367, eva = 345, agi = 101, int = 109, mnd = 82, chr = 82, dex = 109, def = 357,
+                [82] = { acc = 367, eva = 345, agi = 101, int = 109, mnd = 82, chr = 82, dex = 109, def = 481,
                          attack_skill = 293 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -2564,7 +2564,7 @@ return {
                     { 1456, 1 },  -- one hundred byne bill
                 } },
                 { rate = 1000, item = 4249 },  -- copy of schultz stratagems
-                { rate = 150, item = 15079 },  -- abyss burgeonet
+                { rate = 100, item = 15079 },  -- abyss burgeonet
             },
             aggro  = true,
             true_detect = true,
@@ -2590,7 +2590,7 @@ return {
             nm     = true,
             job    = 'nin/nin',
             levels = {
-                [82] = { acc = 370, eva = 370, agi = 115, int = 101, mnd = 82, chr = 88, dex = 115, def = 357,
+                [82] = { acc = 370, eva = 370, agi = 115, int = 101, mnd = 82, chr = 88, dex = 115, def = 481,
                          attack_skill = 293 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -2602,7 +2602,7 @@ return {
                     { 1456, 1 },  -- one hundred byne bill
                 } },
                 { rate = 1000, item = 4249 },  -- copy of schultz stratagems
-                { rate = 150, item = 15114 },  -- koga tekko
+                { rate = 100, item = 15114 },  -- koga tekko
             },
             steal  = { 1449, 1452, 1455 },  -- tukuku whiteshell, ordelle bronzepiece, one byne bill
             aggro  = true,
@@ -2629,7 +2629,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [82] = { acc = 367, eva = 324, agi = 109, int = 122, mnd = 95, chr = 101, dex = 109, def = 347,
+                [82] = { acc = 367, eva = 324, agi = 109, int = 122, mnd = 95, chr = 101, dex = 109, def = 468,
                          attack_skill = 293 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -2641,7 +2641,7 @@ return {
                     { 1456, 1 },  -- one hundred byne bill
                 } },
                 { rate = 1000, item = 4249 },  -- copy of schultz stratagems
-                { rate = 150, item = 15075 },  -- sorcerers petasos
+                { rate = 100, item = 15075 },  -- sorcerers petasos
             },
             steal  = { 1449, 1452, 1455 },  -- tukuku whiteshell, ordelle bronzepiece, one byne bill
             aggro  = true,
@@ -2668,7 +2668,7 @@ return {
             nm     = true,
             job    = 'sam/sam',
             levels = {
-                [82] = { acc = 367, eva = 353, agi = 101, int = 95, mnd = 95, chr = 101, dex = 109, def = 357,
+                [82] = { acc = 367, eva = 353, agi = 101, int = 95, mnd = 95, chr = 101, dex = 109, def = 481,
                          attack_skill = 293 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -2680,7 +2680,7 @@ return {
                     { 1456, 1 },  -- one hundred byne bill
                 } },
                 { rate = 1000, item = 4249 },  -- copy of schultz stratagems
-                { rate = 150, item = 15083 },  -- saotome kabuto
+                { rate = 100, item = 15083 },  -- saotome kabuto
             },
             aggro  = true,
             true_detect = true,
@@ -2706,7 +2706,7 @@ return {
             nm     = true,
             job    = 'drg/drg',
             levels = {
-                [82] = { acc = 385, eva = 353, agi = 101, int = 88, mnd = 95, chr = 109, dex = 101, def = 357,
+                [82] = { acc = 385, eva = 353, agi = 101, int = 88, mnd = 95, chr = 109, dex = 101, def = 481,
                          attack_skill = 293 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -2718,7 +2718,7 @@ return {
                     { 1456, 1 },  -- one hundred byne bill
                 } },
                 { rate = 1000, item = 4249 },  -- copy of schultz stratagems
-                { rate = 150, item = 15085 },  -- wyrm armet
+                { rate = 100, item = 15085 },  -- wyrm armet
             },
             steal  = { 1449, 1452, 1455 },  -- tukuku whiteshell, ordelle bronzepiece, one byne bill
             aggro  = true,
@@ -2774,7 +2774,7 @@ return {
             nm     = true,
             job    = 'rng/rng',
             levels = {
-                [82] = { acc = 411, eva = 331, agi = 122, int = 95, mnd = 101, chr = 95, dex = 101, def = 353,
+                [82] = { acc = 411, eva = 331, agi = 122, int = 95, mnd = 101, chr = 95, dex = 101, def = 476,
                          attack_skill = 293 },
             },
             ranks  = { light = -2, light_sleep = -2 },
@@ -2786,7 +2786,7 @@ return {
                     { 1456, 1 },  -- one hundred byne bill
                 } },
                 { rate = 1000, item = 4249 },  -- copy of schultz stratagems
-                { rate = 150, item = 15097 },  -- scouts jerkin
+                { rate = 100, item = 15097 },  -- scouts jerkin
             },
             steal  = { 1449, 1452, 1455 },  -- tukuku whiteshell, ordelle bronzepiece, one byne bill
             aggro  = true,

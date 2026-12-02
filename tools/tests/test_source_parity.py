@@ -80,6 +80,20 @@ class SourceParityTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, 'magic hit rate'):
                 source_parity.check_math(self.tree)
 
+    def test_elemental_evasion_trait_rule_change_fails(self):
+        before = 'xi.data.statusEffect.getAssociatedResistTraitModifier(params.effectId) == xi.mod.NONE'
+        with self.source_change(source_parity.MAGIC, before, 'true'):
+            with self.assertRaisesRegex(RuntimeError, 'target magic evasion'):
+                source_parity.check_math(self.tree)
+
+    def test_era_troubadour_accuracy_change_requires_review(self):
+        path = 'modules/era/lua/globals/job_utils/bard.lua'
+        before = 'player:addStatusEffect(xi.effect.TROUBADOUR, { duration = 60, origin = player })'
+        after = 'player:addStatusEffect(xi.effect.TROUBADOUR, { power = 64, duration = 60, origin = player })'
+        with self.source_change(path, before, after):
+            with self.assertRaisesRegex(RuntimeError, 'behavior guard'):
+                source_parity.check_guards(self.tree)
+
     def test_spell_bonus_source_change_fails(self):
         path = 'scripts/globals/spells/enfeebling_spell.lua'
         before = '[xi.magic.spell.STUN          ] = { xi.effect.STUN,               1, xi.mod.INT,    1,   0,   5, 0, false, 200 }'
@@ -127,6 +141,8 @@ class SourceParityTests(unittest.TestCase):
     def test_changed_nm_override_and_reviewed_script_stop_export(self):
         original = Path.read_text
         for relative, before, after in [(ph_rules.ERA_TIMERS, "'Rampaging_Ram',     3600", "'Rampaging_Ram',     3601"),
+                (ph_rules.PERSISTENCE, 'SetServerVariable(kingArthroVar, GetSystemTime() + remaining)',
+                 'SetServerVariable(kingArthroVar, GetSystemTime() + remaining + 1)'),
                 ('scripts/zones/Attohwa_Chasm/mobs/Citipati.lua', 'xi.hunts.checkHunt', 'xi.hunts.changedHunt')]:
             path = Path(self.tree) / relative
             self.assertIn(before, original(path, encoding='utf8'))

@@ -1,5 +1,5 @@
 -- Dynamis-Qufim (zone 41).
--- Built by tools\export_data.py from phoenix/live 9785020970.
+-- Built by tools\export_data.py from phoenix/live bad97fd681.
 -- It assumes RESTRICT_CONTENT on, rotz cop toau on, the rest off.
 -- Don't edit this file by hand.
 -- Identical tables are shared within this file.
@@ -17,7 +17,7 @@ danger[10] = { 'These are possible moves from the source. They do not predict th
 danger[11] = { 'The assigned TP-move list is missing from the source tables.', 'The fight can replace this monster\'s TP-move list. That replacement list is unknown.' };
 danger[12] = { value = 'Move list unresolved', notes = danger[10], entries = {  }, coverage = 'unresolved', incomplete = true, reasons = danger[11], general_notes = danger[3] };
 return {
-    built   = 'phoenix/live 9785020970',
+    built   = 'phoenix/live bad97fd681',
     content = 'RESTRICT_CONTENT on, rotz cop toau on, the rest off',
     -- Each list of link names by how they link, written once. A row's links is the number of its list.
     link_lists = {
@@ -1198,7 +1198,7 @@ return {
             nm     = true,
             job    = 'rdm/rdm',
             levels = {
-                [65] = { acc = 269, eva = 246, agi = 80, int = 90, mnd = 90, chr = 84, dex = 84, def = 262,
+                [65] = { acc = 269, eva = 246, agi = 80, int = 90, mnd = 90, chr = 84, dex = 84, def = 906,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = 1, wind = -1, earth = -1, thunder = -1, water = -2, light = -1, dark = -1,
@@ -1245,7 +1245,7 @@ return {
                 { rate = 240, item = 1452 },  -- ordelle bronzepiece
                 { rate = 150, item = 1452 },  -- ordelle bronzepiece
                 { rate = 100, item = 1452 },  -- ordelle bronzepiece
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -1303,7 +1303,7 @@ return {
                 { rate = 240, item = 1452 },  -- ordelle bronzepiece
                 { rate = 150, item = 1452 },  -- ordelle bronzepiece
                 { rate = 100, item = 1452 },  -- ordelle bronzepiece
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -1362,7 +1362,7 @@ return {
                 { rate = 240, item = 1452 },  -- ordelle bronzepiece
                 { rate = 150, item = 1452 },  -- ordelle bronzepiece
                 { rate = 100, item = 1452 },  -- ordelle bronzepiece
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -1421,7 +1421,7 @@ return {
                 { rate = 240, item = 1452 },  -- ordelle bronzepiece
                 { rate = 150, item = 1452 },  -- ordelle bronzepiece
                 { rate = 100, item = 1452 },  -- ordelle bronzepiece
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -1480,7 +1480,7 @@ return {
                 { rate = 240, item = 1452 },  -- ordelle bronzepiece
                 { rate = 150, item = 1452 },  -- ordelle bronzepiece
                 { rate = 100, item = 1452 },  -- ordelle bronzepiece
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -1538,7 +1538,7 @@ return {
                 { rate = 240, item = 1452 },  -- ordelle bronzepiece
                 { rate = 150, item = 1452 },  -- ordelle bronzepiece
                 { rate = 100, item = 1452 },  -- ordelle bronzepiece
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -1627,7 +1627,7 @@ return {
                 { rate = 240, item = 1452 },  -- ordelle bronzepiece
                 { rate = 150, item = 1452 },  -- ordelle bronzepiece
                 { rate = 100, item = 1452 },  -- ordelle bronzepiece
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -1686,7 +1686,7 @@ return {
                 { rate = 240, item = 1452 },  -- ordelle bronzepiece
                 { rate = 150, item = 1452 },  -- ordelle bronzepiece
                 { rate = 100, item = 1452 },  -- ordelle bronzepiece
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -1744,7 +1744,7 @@ return {
                 { rate = 240, item = 1452 },  -- ordelle bronzepiece
                 { rate = 150, item = 1452 },  -- ordelle bronzepiece
                 { rate = 100, item = 1452 },  -- ordelle bronzepiece
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -1803,7 +1803,7 @@ return {
                 { rate = 240, item = 1452 },  -- ordelle bronzepiece
                 { rate = 150, item = 1452 },  -- ordelle bronzepiece
                 { rate = 100, item = 1452 },  -- ordelle bronzepiece
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -1862,7 +1862,7 @@ return {
                 { rate = 240, item = 1452 },  -- ordelle bronzepiece
                 { rate = 150, item = 1452 },  -- ordelle bronzepiece
                 { rate = 100, item = 1452 },  -- ordelle bronzepiece
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -1948,7 +1948,7 @@ return {
                 { rate = 240, item = 1452 },  -- ordelle bronzepiece
                 { rate = 150, item = 1452 },  -- ordelle bronzepiece
                 { rate = 100, item = 1452 },  -- ordelle bronzepiece
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -2007,7 +2007,7 @@ return {
                 { rate = 240, item = 1452 },  -- ordelle bronzepiece
                 { rate = 150, item = 1452 },  -- ordelle bronzepiece
                 { rate = 100, item = 1452 },  -- ordelle bronzepiece
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -2066,7 +2066,7 @@ return {
                 { rate = 240, item = 1452 },  -- ordelle bronzepiece
                 { rate = 150, item = 1452 },  -- ordelle bronzepiece
                 { rate = 100, item = 1452 },  -- ordelle bronzepiece
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -2125,7 +2125,7 @@ return {
                 { rate = 240, item = 1452 },  -- ordelle bronzepiece
                 { rate = 150, item = 1452 },  -- ordelle bronzepiece
                 { rate = 100, item = 1452 },  -- ordelle bronzepiece
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -2205,7 +2205,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [82] = { acc = 367, eva = 324, agi = 109, int = 122, mnd = 95, chr = 101, dex = 109, def = 347,
+                [82] = { acc = 367, eva = 324, agi = 109, int = 122, mnd = 95, chr = 101, dex = 109, def = 1200,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -2245,7 +2245,7 @@ return {
             nm     = true,
             job    = 'drg/drg',
             levels = {
-                [75] = { acc = 345, eva = 316, agi = 94, int = 82, mnd = 89, chr = 101, dex = 94, def = 320,
+                [75] = { acc = 345, eva = 316, agi = 94, int = 82, mnd = 89, chr = 101, dex = 94, def = 332,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -2255,7 +2255,7 @@ return {
                 { rate = 240, item = 1449 },  -- tukuku whiteshell
                 { rate = 150, item = 1449 },  -- tukuku whiteshell
                 { rate = 100, item = 1449 },  -- tukuku whiteshell
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -2303,7 +2303,7 @@ return {
             nm     = true,
             job    = 'pld/pld',
             levels = {
-                [75] = { acc = 320, eva = 300, agi = 76, int = 76, mnd = 101, chr = 101, dex = 89, def = 375,
+                [75] = { acc = 320, eva = 300, agi = 76, int = 76, mnd = 101, chr = 101, dex = 89, def = 390,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -2314,7 +2314,7 @@ return {
                 { rate = 240, item = 1449 },  -- tukuku whiteshell
                 { rate = 150, item = 1449 },  -- tukuku whiteshell
                 { rate = 100, item = 1449 },  -- tukuku whiteshell
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -2362,7 +2362,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [75] = { acc = 326, eva = 288, agi = 101, int = 115, mnd = 89, chr = 94, dex = 101, def = 311,
+                [75] = { acc = 326, eva = 288, agi = 101, int = 115, mnd = 89, chr = 94, dex = 101, def = 323,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -2372,7 +2372,7 @@ return {
                 { rate = 240, item = 1449 },  -- tukuku whiteshell
                 { rate = 150, item = 1449 },  -- tukuku whiteshell
                 { rate = 100, item = 1449 },  -- tukuku whiteshell
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -2420,7 +2420,7 @@ return {
             nm     = true,
             job    = 'sam/sam',
             levels = {
-                [75] = { acc = 326, eva = 316, agi = 94, int = 89, mnd = 89, chr = 94, dex = 101, def = 320,
+                [75] = { acc = 326, eva = 316, agi = 94, int = 89, mnd = 89, chr = 94, dex = 101, def = 332,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -2431,7 +2431,7 @@ return {
                 { rate = 240, item = 1449 },  -- tukuku whiteshell
                 { rate = 150, item = 1449 },  -- tukuku whiteshell
                 { rate = 100, item = 1449 },  -- tukuku whiteshell
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -2479,7 +2479,7 @@ return {
             nm     = true,
             job    = 'mnk/mnk',
             levels = {
-                [75] = { acc = 329, eva = 310, agi = 82, int = 76, mnd = 94, chr = 89, dex = 107, def = 327,
+                [75] = { acc = 329, eva = 310, agi = 82, int = 76, mnd = 94, chr = 89, dex = 107, def = 340,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -2489,7 +2489,7 @@ return {
                 { rate = 240, item = 1449 },  -- tukuku whiteshell
                 { rate = 150, item = 1449 },  -- tukuku whiteshell
                 { rate = 100, item = 1449 },  -- tukuku whiteshell
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -2537,7 +2537,7 @@ return {
             nm     = true,
             job    = 'thf/thf',
             levels = {
-                [75] = { acc = 333, eva = 379, agi = 107, int = 101, mnd = 76, chr = 76, dex = 115, def = 317,
+                [75] = { acc = 333, eva = 379, agi = 107, int = 101, mnd = 76, chr = 76, dex = 115, def = 329,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -2548,7 +2548,7 @@ return {
                 { rate = 240, item = 1449 },  -- tukuku whiteshell
                 { rate = 150, item = 1449 },  -- tukuku whiteshell
                 { rate = 100, item = 1449 },  -- tukuku whiteshell
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -2596,7 +2596,7 @@ return {
             nm     = true,
             job    = 'whm/whm',
             levels = {
-                [75] = { acc = 317, eva = 282, agi = 89, int = 89, mnd = 115, chr = 101, dex = 82, def = 317,
+                [75] = { acc = 317, eva = 282, agi = 89, int = 89, mnd = 115, chr = 101, dex = 82, def = 329,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -2606,7 +2606,7 @@ return {
                 { rate = 240, item = 1449 },  -- tukuku whiteshell
                 { rate = 150, item = 1449 },  -- tukuku whiteshell
                 { rate = 100, item = 1449 },  -- tukuku whiteshell
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -2654,7 +2654,7 @@ return {
             nm     = true,
             job    = 'nin/war',
             levels = {
-                [75] = { acc = 328, eva = 330, agi = 105, int = 90, mnd = 78, chr = 84, dex = 105, def = 329,
+                [75] = { acc = 328, eva = 330, agi = 105, int = 90, mnd = 78, chr = 84, dex = 105, def = 342,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -2665,7 +2665,7 @@ return {
                 { rate = 240, item = 1449 },  -- tukuku whiteshell
                 { rate = 150, item = 1449 },  -- tukuku whiteshell
                 { rate = 100, item = 1449 },  -- tukuku whiteshell
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -2713,7 +2713,7 @@ return {
             nm     = true,
             job    = 'bst/bst',
             levels = {
-                [75] = { acc = 326, eva = 303, agi = 82, int = 89, mnd = 89, chr = 115, dex = 101, def = 317,
+                [75] = { acc = 326, eva = 303, agi = 82, int = 89, mnd = 89, chr = 115, dex = 101, def = 329,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -2724,7 +2724,7 @@ return {
                 { rate = 240, item = 1449 },  -- tukuku whiteshell
                 { rate = 150, item = 1449 },  -- tukuku whiteshell
                 { rate = 100, item = 1449 },  -- tukuku whiteshell
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -2803,7 +2803,7 @@ return {
             nm     = true,
             job    = 'smn/smn',
             levels = {
-                [75] = { acc = 320, eva = 285, agi = 94, int = 107, mnd = 107, chr = 107, dex = 89, def = 311,
+                [75] = { acc = 320, eva = 285, agi = 94, int = 107, mnd = 107, chr = 107, dex = 89, def = 323,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -2814,7 +2814,7 @@ return {
                 { rate = 240, item = 1449 },  -- tukuku whiteshell
                 { rate = 150, item = 1449 },  -- tukuku whiteshell
                 { rate = 100, item = 1449 },  -- tukuku whiteshell
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -2861,7 +2861,7 @@ return {
             ids    = { 50 },
             nm     = true,
             levels = {
-                [75] = { acc = 326, eva = 312, agi = 101, int = 82, mnd = 82, chr = 89, dex = 101, def = 327,
+                [75] = { acc = 326, eva = 312, agi = 101, int = 82, mnd = 82, chr = 89, dex = 101, def = 340,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -2872,7 +2872,7 @@ return {
                 { rate = 240, item = 1449 },  -- tukuku whiteshell
                 { rate = 150, item = 1449 },  -- tukuku whiteshell
                 { rate = 100, item = 1449 },  -- tukuku whiteshell
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -2920,7 +2920,7 @@ return {
             nm     = true,
             job    = 'rdm/rdm',
             levels = {
-                [75] = { acc = 323, eva = 297, agi = 89, int = 101, mnd = 101, chr = 94, dex = 94, def = 314,
+                [75] = { acc = 323, eva = 297, agi = 89, int = 101, mnd = 101, chr = 94, dex = 94, def = 326,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -2931,7 +2931,7 @@ return {
                 { rate = 240, item = 1449 },  -- tukuku whiteshell
                 { rate = 150, item = 1449 },  -- tukuku whiteshell
                 { rate = 100, item = 1449 },  -- tukuku whiteshell
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -2979,7 +2979,7 @@ return {
             nm     = true,
             job    = 'brd/brd',
             levels = {
-                [75] = { acc = 323, eva = 294, agi = 82, int = 94, mnd = 94, chr = 107, dex = 94, def = 317,
+                [75] = { acc = 323, eva = 294, agi = 82, int = 94, mnd = 94, chr = 107, dex = 94, def = 329,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -2990,7 +2990,7 @@ return {
                 { rate = 240, item = 1449 },  -- tukuku whiteshell
                 { rate = 150, item = 1449 },  -- tukuku whiteshell
                 { rate = 100, item = 1449 },  -- tukuku whiteshell
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -3038,7 +3038,7 @@ return {
             nm     = true,
             job    = 'rng/rng',
             levels = {
-                [75] = { acc = 371, eva = 295, agi = 115, int = 89, mnd = 94, chr = 89, dex = 94, def = 317,
+                [75] = { acc = 371, eva = 295, agi = 115, int = 89, mnd = 94, chr = 89, dex = 94, def = 329,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -3049,7 +3049,7 @@ return {
                 { rate = 240, item = 1449 },  -- tukuku whiteshell
                 { rate = 150, item = 1449 },  -- tukuku whiteshell
                 { rate = 100, item = 1449 },  -- tukuku whiteshell
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -3097,7 +3097,7 @@ return {
             nm     = true,
             job    = 'drk/drk',
             levels = {
-                [75] = { acc = 326, eva = 309, agi = 94, int = 101, mnd = 76, chr = 76, dex = 101, def = 320,
+                [75] = { acc = 326, eva = 309, agi = 94, int = 101, mnd = 76, chr = 76, dex = 101, def = 332,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -3108,7 +3108,7 @@ return {
                 { rate = 240, item = 1449 },  -- tukuku whiteshell
                 { rate = 150, item = 1449 },  -- tukuku whiteshell
                 { rate = 100, item = 1449 },  -- tukuku whiteshell
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -3155,7 +3155,7 @@ return {
             ids    = { 57, 61, 66, 70, 74, 79, 86 },
             nm     = true,
             levels = {
-                [65] = { acc = 272, eva = 259, agi = 90, int = 74, mnd = 74, chr = 80, dex = 90, def = 274,
+                [65] = { acc = 272, eva = 259, agi = 90, int = 74, mnd = 74, chr = 80, dex = 90, def = 1290,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -3194,7 +3194,7 @@ return {
             ids    = { 58, 87 },
             nm     = true,
             levels = {
-                [75] = { acc = 326, eva = 312, agi = 101, int = 82, mnd = 82, chr = 89, dex = 101, def = 327,
+                [75] = { acc = 326, eva = 312, agi = 101, int = 82, mnd = 82, chr = 89, dex = 101, def = 434,
                          attack_skill = 256 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -3205,7 +3205,7 @@ return {
                 { rate = 240, item = 1455 },  -- one byne bill
                 { rate = 150, item = 1455 },  -- one byne bill
                 { rate = 100, item = 1455 },  -- one byne bill
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -3253,7 +3253,7 @@ return {
             nm     = true,
             job    = 'rdm/rdm',
             levels = {
-                [75] = { acc = 323, eva = 297, agi = 89, int = 101, mnd = 101, chr = 94, dex = 94, def = 314,
+                [75] = { acc = 323, eva = 297, agi = 89, int = 101, mnd = 101, chr = 94, dex = 94, def = 417,
                          attack_skill = 256 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -3264,7 +3264,7 @@ return {
                 { rate = 240, item = 1455 },  -- one byne bill
                 { rate = 150, item = 1455 },  -- one byne bill
                 { rate = 100, item = 1455 },  -- one byne bill
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -3312,7 +3312,7 @@ return {
             nm     = true,
             job    = 'nin/nin',
             levels = {
-                [75] = { acc = 329, eva = 331, agi = 107, int = 94, mnd = 76, chr = 82, dex = 107, def = 320,
+                [75] = { acc = 329, eva = 331, agi = 107, int = 94, mnd = 76, chr = 82, dex = 107, def = 425,
                          attack_skill = 256 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -3323,7 +3323,7 @@ return {
                 { rate = 240, item = 1455 },  -- one byne bill
                 { rate = 150, item = 1455 },  -- one byne bill
                 { rate = 100, item = 1455 },  -- one byne bill
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -3371,7 +3371,7 @@ return {
             nm     = true,
             job    = 'mnk/mnk',
             levels = {
-                [75] = { acc = 329, eva = 310, agi = 82, int = 76, mnd = 94, chr = 89, dex = 107, def = 327,
+                [75] = { acc = 329, eva = 310, agi = 82, int = 76, mnd = 94, chr = 89, dex = 107, def = 434,
                          attack_skill = 256 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -3381,7 +3381,7 @@ return {
                 { rate = 240, item = 1455 },  -- one byne bill
                 { rate = 150, item = 1455 },  -- one byne bill
                 { rate = 100, item = 1455 },  -- one byne bill
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -3429,7 +3429,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [75] = { acc = 326, eva = 288, agi = 101, int = 115, mnd = 89, chr = 94, dex = 101, def = 311,
+                [75] = { acc = 326, eva = 288, agi = 101, int = 115, mnd = 89, chr = 94, dex = 101, def = 413,
                          attack_skill = 256 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -3439,7 +3439,7 @@ return {
                 { rate = 240, item = 1455 },  -- one byne bill
                 { rate = 150, item = 1455 },  -- one byne bill
                 { rate = 100, item = 1455 },  -- one byne bill
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -3487,7 +3487,7 @@ return {
             nm     = true,
             job    = 'thf/thf',
             levels = {
-                [75] = { acc = 333, eva = 379, agi = 107, int = 101, mnd = 76, chr = 76, dex = 115, def = 317,
+                [75] = { acc = 333, eva = 379, agi = 107, int = 101, mnd = 76, chr = 76, dex = 115, def = 421,
                          attack_skill = 256 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -3498,7 +3498,7 @@ return {
                 { rate = 240, item = 1455 },  -- one byne bill
                 { rate = 150, item = 1455 },  -- one byne bill
                 { rate = 100, item = 1455 },  -- one byne bill
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -3614,7 +3614,7 @@ return {
             nm     = true,
             job    = 'pld/pld',
             levels = {
-                [75] = { acc = 320, eva = 300, agi = 76, int = 76, mnd = 101, chr = 101, dex = 89, def = 375,
+                [75] = { acc = 320, eva = 300, agi = 76, int = 76, mnd = 101, chr = 101, dex = 89, def = 498,
                          attack_skill = 256 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -3625,7 +3625,7 @@ return {
                 { rate = 240, item = 1455 },  -- one byne bill
                 { rate = 150, item = 1455 },  -- one byne bill
                 { rate = 100, item = 1455 },  -- one byne bill
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -3673,7 +3673,7 @@ return {
             nm     = true,
             job    = 'sam/sam',
             levels = {
-                [75] = { acc = 326, eva = 316, agi = 94, int = 89, mnd = 89, chr = 94, dex = 101, def = 320,
+                [75] = { acc = 326, eva = 316, agi = 94, int = 89, mnd = 89, chr = 94, dex = 101, def = 425,
                          attack_skill = 256 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -3684,7 +3684,7 @@ return {
                 { rate = 240, item = 1455 },  -- one byne bill
                 { rate = 150, item = 1455 },  -- one byne bill
                 { rate = 100, item = 1455 },  -- one byne bill
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -3732,7 +3732,7 @@ return {
             nm     = true,
             job    = 'whm/whm',
             levels = {
-                [75] = { acc = 317, eva = 282, agi = 89, int = 89, mnd = 115, chr = 101, dex = 82, def = 317,
+                [75] = { acc = 317, eva = 282, agi = 89, int = 89, mnd = 115, chr = 101, dex = 82, def = 421,
                          attack_skill = 256 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -3742,7 +3742,7 @@ return {
                 { rate = 240, item = 1455 },  -- one byne bill
                 { rate = 150, item = 1455 },  -- one byne bill
                 { rate = 100, item = 1455 },  -- one byne bill
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -3790,7 +3790,7 @@ return {
             nm     = true,
             job    = 'bst/bst',
             levels = {
-                [75] = { acc = 326, eva = 303, agi = 82, int = 89, mnd = 89, chr = 115, dex = 101, def = 317,
+                [75] = { acc = 326, eva = 303, agi = 82, int = 89, mnd = 89, chr = 115, dex = 101, def = 421,
                          attack_skill = 256 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -3801,7 +3801,7 @@ return {
                 { rate = 240, item = 1455 },  -- one byne bill
                 { rate = 150, item = 1455 },  -- one byne bill
                 { rate = 100, item = 1455 },  -- one byne bill
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -3879,7 +3879,7 @@ return {
             nm     = true,
             job    = 'rng/rng',
             levels = {
-                [75] = { acc = 371, eva = 295, agi = 115, int = 89, mnd = 94, chr = 89, dex = 94, def = 317,
+                [75] = { acc = 371, eva = 295, agi = 115, int = 89, mnd = 94, chr = 89, dex = 94, def = 421,
                          attack_skill = 256 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -3890,7 +3890,7 @@ return {
                 { rate = 240, item = 1455 },  -- one byne bill
                 { rate = 150, item = 1455 },  -- one byne bill
                 { rate = 100, item = 1455 },  -- one byne bill
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -3938,7 +3938,7 @@ return {
             nm     = true,
             job    = 'drk/drk',
             levels = {
-                [75] = { acc = 326, eva = 309, agi = 94, int = 101, mnd = 76, chr = 76, dex = 101, def = 320,
+                [75] = { acc = 326, eva = 309, agi = 94, int = 101, mnd = 76, chr = 76, dex = 101, def = 425,
                          attack_skill = 256 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -3949,7 +3949,7 @@ return {
                 { rate = 240, item = 1455 },  -- one byne bill
                 { rate = 150, item = 1455 },  -- one byne bill
                 { rate = 100, item = 1455 },  -- one byne bill
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -3997,7 +3997,7 @@ return {
             nm     = true,
             job    = 'drg/drg',
             levels = {
-                [75] = { acc = 345, eva = 316, agi = 94, int = 82, mnd = 89, chr = 101, dex = 94, def = 320,
+                [75] = { acc = 345, eva = 316, agi = 94, int = 82, mnd = 89, chr = 101, dex = 94, def = 425,
                          attack_skill = 256 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -4007,7 +4007,7 @@ return {
                 { rate = 240, item = 1455 },  -- one byne bill
                 { rate = 150, item = 1455 },  -- one byne bill
                 { rate = 100, item = 1455 },  -- one byne bill
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -4055,7 +4055,7 @@ return {
             nm     = true,
             job    = 'brd/brd',
             levels = {
-                [75] = { acc = 323, eva = 294, agi = 82, int = 94, mnd = 94, chr = 107, dex = 94, def = 317,
+                [75] = { acc = 323, eva = 294, agi = 82, int = 94, mnd = 94, chr = 107, dex = 94, def = 421,
                          attack_skill = 256 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -4066,7 +4066,7 @@ return {
                 { rate = 240, item = 1455 },  -- one byne bill
                 { rate = 150, item = 1455 },  -- one byne bill
                 { rate = 100, item = 1455 },  -- one byne bill
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -4114,7 +4114,7 @@ return {
             nm     = true,
             job    = 'smn/smn',
             levels = {
-                [75] = { acc = 320, eva = 285, agi = 94, int = 107, mnd = 107, chr = 107, dex = 89, def = 311,
+                [75] = { acc = 320, eva = 285, agi = 94, int = 107, mnd = 107, chr = 107, dex = 89, def = 413,
                          attack_skill = 256 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -4125,7 +4125,7 @@ return {
                 { rate = 240, item = 1455 },  -- one byne bill
                 { rate = 150, item = 1455 },  -- one byne bill
                 { rate = 100, item = 1455 },  -- one byne bill
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -4174,7 +4174,7 @@ return {
             nm     = true,
             job    = 'whm/whm',
             levels = {
-                [65] = { acc = 264, eva = 233, agi = 80, int = 80, mnd = 102, chr = 90, dex = 74, def = 264,
+                [65] = { acc = 264, eva = 233, agi = 80, int = 80, mnd = 102, chr = 90, dex = 74, def = 913,
                          attack_skill = 214 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -4222,7 +4222,7 @@ return {
             nm     = true,
             job    = 'bst/bst',
             levels = {
-                [75] = { acc = 326, eva = 303, agi = 82, int = 89, mnd = 89, chr = 115, dex = 101, def = 317,
+                [75] = { acc = 326, eva = 303, agi = 82, int = 89, mnd = 89, chr = 115, dex = 101, def = 361,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -4245,7 +4245,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -4325,7 +4325,7 @@ return {
             nm     = true,
             job    = 'thf/thf',
             levels = {
-                [75] = { acc = 333, eva = 379, agi = 107, int = 101, mnd = 76, chr = 76, dex = 115, def = 317,
+                [75] = { acc = 333, eva = 379, agi = 107, int = 101, mnd = 76, chr = 76, dex = 115, def = 361,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -4348,7 +4348,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -4396,7 +4396,7 @@ return {
             nm     = true,
             job    = 'smn/smn',
             levels = {
-                [75] = { acc = 320, eva = 285, agi = 94, int = 107, mnd = 107, chr = 107, dex = 89, def = 311,
+                [75] = { acc = 320, eva = 285, agi = 94, int = 107, mnd = 107, chr = 107, dex = 89, def = 354,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -4419,7 +4419,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -4467,7 +4467,7 @@ return {
             nm     = true,
             job    = 'brd/brd',
             levels = {
-                [75] = { acc = 323, eva = 294, agi = 82, int = 94, mnd = 94, chr = 107, dex = 94, def = 317,
+                [75] = { acc = 323, eva = 294, agi = 82, int = 94, mnd = 94, chr = 107, dex = 94, def = 361,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -4490,7 +4490,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -4538,7 +4538,7 @@ return {
             nm     = true,
             job    = 'mnk/mnk',
             levels = {
-                [75] = { acc = 329, eva = 310, agi = 82, int = 76, mnd = 94, chr = 89, dex = 107, def = 327,
+                [75] = { acc = 329, eva = 310, agi = 82, int = 76, mnd = 94, chr = 89, dex = 107, def = 372,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -4560,7 +4560,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -4608,7 +4608,7 @@ return {
             nm     = true,
             job    = 'drg/drg',
             levels = {
-                [75] = { acc = 345, eva = 316, agi = 94, int = 82, mnd = 89, chr = 101, dex = 94, def = 320,
+                [75] = { acc = 345, eva = 316, agi = 94, int = 82, mnd = 89, chr = 101, dex = 94, def = 364,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -4630,7 +4630,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -4678,7 +4678,7 @@ return {
             nm     = true,
             job    = 'nin/nin',
             levels = {
-                [75] = { acc = 329, eva = 331, agi = 107, int = 94, mnd = 76, chr = 82, dex = 107, def = 320,
+                [75] = { acc = 329, eva = 331, agi = 107, int = 94, mnd = 76, chr = 82, dex = 107, def = 364,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -4701,7 +4701,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -4748,7 +4748,7 @@ return {
             ids    = { 106, 165, 221, 235 },
             nm     = true,
             levels = {
-                [75] = { acc = 326, eva = 312, agi = 101, int = 82, mnd = 82, chr = 89, dex = 101, def = 327,
+                [75] = { acc = 326, eva = 312, agi = 101, int = 82, mnd = 82, chr = 89, dex = 101, def = 372,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -4771,7 +4771,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -4819,7 +4819,7 @@ return {
             nm     = true,
             job    = 'pld/pld',
             levels = {
-                [75] = { acc = 320, eva = 300, agi = 76, int = 76, mnd = 101, chr = 101, dex = 89, def = 375,
+                [75] = { acc = 320, eva = 300, agi = 76, int = 76, mnd = 101, chr = 101, dex = 89, def = 427,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -4842,7 +4842,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -4890,7 +4890,7 @@ return {
             nm     = true,
             job    = 'rdm/rdm',
             levels = {
-                [75] = { acc = 323, eva = 297, agi = 89, int = 101, mnd = 101, chr = 94, dex = 94, def = 314,
+                [75] = { acc = 323, eva = 297, agi = 89, int = 101, mnd = 101, chr = 94, dex = 94, def = 357,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -4913,7 +4913,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -4961,7 +4961,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [75] = { acc = 326, eva = 288, agi = 101, int = 115, mnd = 89, chr = 94, dex = 101, def = 311,
+                [75] = { acc = 326, eva = 288, agi = 101, int = 115, mnd = 89, chr = 94, dex = 101, def = 354,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -4983,7 +4983,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -5031,7 +5031,7 @@ return {
             nm     = true,
             job    = 'sam/sam',
             levels = {
-                [75] = { acc = 326, eva = 316, agi = 94, int = 89, mnd = 89, chr = 94, dex = 101, def = 320,
+                [75] = { acc = 326, eva = 316, agi = 94, int = 89, mnd = 89, chr = 94, dex = 101, def = 364,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -5054,7 +5054,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -5102,7 +5102,7 @@ return {
             nm     = true,
             job    = 'drk/drk',
             levels = {
-                [75] = { acc = 326, eva = 309, agi = 94, int = 101, mnd = 76, chr = 76, dex = 101, def = 320,
+                [75] = { acc = 326, eva = 309, agi = 94, int = 101, mnd = 76, chr = 76, dex = 101, def = 364,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -5125,7 +5125,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -5173,7 +5173,7 @@ return {
             nm     = true,
             job    = 'rng/rng',
             levels = {
-                [75] = { acc = 371, eva = 295, agi = 115, int = 89, mnd = 94, chr = 89, dex = 94, def = 317,
+                [75] = { acc = 371, eva = 295, agi = 115, int = 89, mnd = 94, chr = 89, dex = 94, def = 361,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -5196,7 +5196,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -5244,7 +5244,7 @@ return {
             nm     = true,
             job    = 'whm/whm',
             levels = {
-                [75] = { acc = 317, eva = 282, agi = 89, int = 89, mnd = 115, chr = 101, dex = 82, def = 317,
+                [75] = { acc = 317, eva = 282, agi = 89, int = 89, mnd = 115, chr = 101, dex = 82, def = 361,
                          attack_skill = 256 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -5266,7 +5266,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15072, 1 },  -- warriors mask
                     { 15078, 1 },  -- valor coronet
                     { 15082, 1 },  -- scouts beret
@@ -6009,11 +6009,11 @@ return {
             nm     = true,
             job    = 'drk/drk',
             levels = {
-                [78] = { acc = 343, eva = 324, agi = 96, int = 104, mnd = 78, chr = 78, dex = 104, def = 336,
+                [78] = { acc = 343, eva = 324, agi = 96, int = 104, mnd = 78, chr = 78, dex = 104, def = 372,
                          attack_skill = 271 },
-                [79] = { acc = 349, eva = 330, agi = 99, int = 106, mnd = 79, chr = 79, dex = 106, def = 342,
+                [79] = { acc = 349, eva = 330, agi = 99, int = 106, mnd = 79, chr = 79, dex = 106, def = 379,
                          attack_skill = 276 },
-                [80] = { acc = 354, eva = 335, agi = 99, int = 106, mnd = 79, chr = 79, dex = 106, def = 347,
+                [80] = { acc = 354, eva = 335, agi = 99, int = 106, mnd = 79, chr = 79, dex = 106, def = 385,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -3, light = -2, dark = 3,
@@ -6089,11 +6089,11 @@ return {
                        287, 288, 289, 290, 291, 292, 293, 294, 295 },
             nm     = true,
             levels = {
-                [78] = { acc = 343, eva = 328, agi = 104, int = 84, mnd = 84, chr = 92, dex = 104, def = 342,
+                [78] = { acc = 343, eva = 328, agi = 104, int = 84, mnd = 84, chr = 92, dex = 104, def = 437,
                          attack_skill = 271 },
-                [79] = { acc = 349, eva = 334, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 348,
+                [79] = { acc = 349, eva = 334, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 445,
                          attack_skill = 276 },
-                [80] = { acc = 354, eva = 339, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 353,
+                [80] = { acc = 354, eva = 339, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 451,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -2, wind = -1, earth = -1, thunder = -2, water = 6, light = -1, dark = -1,
@@ -6171,11 +6171,11 @@ return {
                        314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324 },
             nm     = true,
             levels = {
-                [78] = { acc = 343, eva = 328, agi = 104, int = 84, mnd = 84, chr = 92, dex = 104, def = 342,
+                [78] = { acc = 343, eva = 328, agi = 104, int = 84, mnd = 84, chr = 92, dex = 104, def = 403,
                          attack_skill = 271 },
-                [79] = { acc = 349, eva = 334, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 348,
+                [79] = { acc = 349, eva = 334, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 410,
                          attack_skill = 276 },
-                [80] = { acc = 354, eva = 339, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 353,
+                [80] = { acc = 354, eva = 339, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 416,
                          attack_skill = 281 },
             },
             ranks  = { fire = -2, ice = -1, wind = -3, earth = -2, thunder = -2, water = -2, light = -3, dark = 6,
@@ -6252,11 +6252,11 @@ return {
                        343, 344, 345, 346, 347, 348 },
             nm     = true,
             levels = {
-                [78] = { acc = 343, eva = 328, agi = 104, int = 84, mnd = 84, chr = 92, dex = 104, def = 342,
+                [78] = { acc = 343, eva = 328, agi = 104, int = 84, mnd = 84, chr = 92, dex = 104, def = 417,
                          attack_skill = 271 },
-                [79] = { acc = 349, eva = 334, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 348,
+                [79] = { acc = 349, eva = 334, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 424,
                          attack_skill = 276 },
-                [80] = { acc = 354, eva = 339, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 353,
+                [80] = { acc = 354, eva = 339, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 430,
                          attack_skill = 281 },
             },
             ranks  = { wind = -2, earth = -2, thunder = -2, water = -3, light = -2, dark = -2, silence = -2,
@@ -6332,11 +6332,11 @@ return {
                        367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380 },
             nm     = true,
             levels = {
-                [78] = { acc = 343, eva = 328, agi = 104, int = 84, mnd = 84, chr = 92, dex = 104, def = 342,
+                [78] = { acc = 343, eva = 328, agi = 104, int = 84, mnd = 84, chr = 92, dex = 104, def = 369,
                          attack_skill = 271 },
-                [79] = { acc = 349, eva = 334, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 348,
+                [79] = { acc = 349, eva = 334, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 375,
                          attack_skill = 276 },
-                [80] = { acc = 354, eva = 339, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 353,
+                [80] = { acc = 354, eva = 339, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 381,
                          attack_skill = 281 },
             },
             ranks  = { fire = -3, thunder = -3, water = -2, poison = -2, stun = -3 },

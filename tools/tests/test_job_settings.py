@@ -102,6 +102,26 @@ class JobSettingsTests(unittest.TestCase):
                 source.write_text(source.read_text().replace(', 1', ', 2'), encoding='ascii')
                 self.assertNotEqual(before, job_settings.source_digest(folder))
 
+    def test_yaml_trait_loader_changes_are_checked(self):
+        with tempfile.TemporaryDirectory(prefix='checkmate_job_settings_') as folder:
+            root = Path(folder)
+            (root / 'data').mkdir()
+            (root / 'data/traits.yaml').write_text('traits: {}', encoding='ascii')
+            (root / 'modules').mkdir()
+            (root / 'modules/init.txt').write_text('', encoding='ascii')
+            for relative in job_settings.source_tree.TRAIT_PATHS:
+                source = root / relative
+                source.parent.mkdir(parents=True, exist_ok=True)
+                source.write_text('int traitValue = 1;', encoding='ascii')
+            with mock.patch.object(job_settings, 'PATHS', ()), \
+                    mock.patch.object(job_settings.aggro, 'lua_files_loaded', return_value=[]):
+                before = job_settings.source_digest(folder)
+                source.write_text('int traitValue = 2;', encoding='ascii')
+                self.assertNotEqual(before, job_settings.source_digest(folder))
+                source.unlink()
+                with self.assertRaises(FileNotFoundError):
+                    job_settings.source_digest(folder)
+
 
 @unittest.skipUnless(os.environ.get('CHECKMATE_SOURCE_TREE'), 'CHECKMATE_SOURCE_TREE not set')
 class PinnedJobSettingsTests(unittest.TestCase):

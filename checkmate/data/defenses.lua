@@ -1,9 +1,9 @@
 -- Phoenix Shield and Parry rules for eligible ordinary melee attacks.
--- Built by tools\export_data.py from phoenix/live 9785020970.
+-- Built by tools\export_data.py from phoenix/live bad97fd681.
 -- It assumes RESTRICT_CONTENT on, rotz cop toau on, the rest off.
 -- Don't edit this file by hand.
 return {
-    built = 'phoenix/live 9785020970',
+    built = 'phoenix/live bad97fd681',
     content = 'RESTRICT_CONTENT on, rotz cop toau on, the rest off',
     version = 1,
     shield_rates = {

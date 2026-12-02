@@ -135,11 +135,18 @@ own.level = 74; read(own);
 expect('job merits do not apply below 75', modifiers.magic_accuracy(own, 'elemental', 'fire', true), 0);
 own = me(4); read(own);
 expect('another main job never uses RDM merits', modifiers.magic_accuracy(own, 'elemental', 'fire', true), 0);
-own = me(10); own.buffs[data.buffs.troubadour] = true;
-modifiers.on_merits(MOCK.merit_packet({ { data.merits.troubadour.id, 1 } })); read(own);
-expect('Troubadour follows the pinned formula and merged era merit value', own.modifiers.magic_merits.singing, 320);
+local troubadour = require('data.merits').entries.troubadour;
+expect('Troubadour is reference only in the merit menu', troubadour.kind, 'parameter');
+expect('Troubadour is absent from direct magic-accuracy metadata', data.merits.troubadour, nil);
+own = me(10); own.buffs[require('data.effects').troubadour] = true;
+for rank = 0, troubadour.most do
+    modifiers.on_merits(MOCK.merit_packet({ { troubadour.id, rank } })); read(own);
+    expect(('era Troubadour rank %d adds no song magic accuracy'):format(rank), own.modifiers.magic_merits.singing, nil);
+end
 own.buffs = {}; read(own);
 expect('Troubadour adds nothing without its buff', own.modifiers.magic_merits.singing, nil);
+reset_merits(); own = me(10); own.buffs[require('data.effects').troubadour] = true; read(own);
+expect('an unknown Troubadour rank does not make song accuracy unknown', own.modifiers.unknown_merits.singing, nil);
 local ok = pcall(modifiers.on_merits, { data = '' });
 check('a short merit packet is harmless', ok);
 reset_merits(); own = me(5); read(own);

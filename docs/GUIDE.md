@@ -108,14 +108,14 @@ Under **Display > Overlay options**, **Show overlay** lets you choose **Off**, *
 
 ## Understand estimates and refresh readings
 
-The bundled monster data comes from Phoenix revision [`9785020970`](https://github.com/phoenixffxi/Phoenix/commit/978502097031e587dbc618392cc8b868e3cbe3ab). It describes that source, not hidden fight state or a live server lookup. Later server changes can make it stale. `/checkmate info` shows the addon version, source revision and content settings. It checks the shared data files and current zone for missing or mixed revisions and content settings. It cannot verify the running server's deployed revision.
+The bundled monster data comes from Phoenix revision [`bad97fd681`](https://github.com/phoenixffxi/Phoenix/commit/bad97fd68132cbece5083f75a51b892dc6915b28). It describes that source, not hidden fight state or a live server lookup. Later server changes can make it stale. `/checkmate info` shows the addon version, source revision and content settings. It checks the shared data files and current zone for missing or mixed revisions and content settings. It cannot verify the running server's deployed revision.
 
 - **Exact level, range or unknown:** a `/check` or widescan can supply a level. Otherwise a source range may be available. A monster's level is forgotten when its observed identity dies, leaves sight or the zone changes.
 - **Monsters without an entry:** combat estimates use typical ranges for that level from the bundled Phoenix data. These are fallback ranges, not known stats for that individual monster.
 - **Ranges and `~`:** a range reflects missing or varying inputs. `~` can mark a midpoint or an estimate affected by a known uncertainty. Hover the number for its reason.
 - **The `?` on Weaknesses:** those stored values can change during the fight. You can hide the Elements marker without removing its explanation from hover help.
 - **Unknown:** the source or client does not establish the answer. It does not mean no, safe, immune or unavailable.
-- **Source maximums:** HP and MP are estimated maximums for the level or range, not current remaining HP or MP.
+- **Source maximums:** HP and MP are estimated maximums for the level or range, not current remaining HP or MP. They follow the traits and modules enabled in the bundled source. Phoenix's current tracked module list leaves some moved era trait overrides unloaded; a server with different local settings can have different values.
 
 Spawn details can show a supported era NM timer window, including the delay set during initialization or after despawn. Saved timers and scripted conditions can affect it. This is source information, not a countdown or a claim that the monster is ready to spawn.
 
@@ -134,6 +134,8 @@ Combat numbers use the inputs available when the result is built. A `/checkparam
 Choose the row for chat, overlay or both under **Display > Rows**. **Target details** and **Copy details** follow the switch for the result you are viewing. The chat estimate and its inputs stay with your `/check`, even if the line waits for a stat reply. The overlay updates as your inputs change.
 
 Under **Magic**, **Include known gear and merits** controls the manual accuracy field. With it on, enter only bonuses checkmate has not already counted, such as food. With it off, enter your complete direct magic accuracy bonus from gear, food and merits. Skills and attributes are counted separately in either mode. Do not add bonuses already included automatically a second time.
+
+Status spells tied to a resist trait skip the monster's elemental magic evasion. Other evasion and resistance rules still apply. Troubadour merits reduce its recast on Phoenix; they do not add song accuracy.
 
 Merit ranks arrive when you zone or spend points. They are read even when the related chat and overlay rows are off. After updating Checkmate, reload the addon and zone once to read the supported ranks.
 

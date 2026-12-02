@@ -2,6 +2,17 @@
 
 Older entries describe that release. Later entries may change its behavior.
 
+## 1.14.17
+
+- Refreshed Phoenix monster data to `bad97fd681`, including Dynamis Defense estimates and relic armor drop rates.
+- Updated crystal lists and restored Misareaux Garlic kill drops.
+- Updated Weapon Bash stun estimates and added Mountain Buster Bind tracking. Random-duration timers keep the note that they may end sooner.
+- Removed the disabled Cape Teriggan Devil Manta from the Maelstrom finder.
+- HP estimates now follow the traits enabled in Phoenix's current source. Its tracked module list does not load some moved era trait overrides; private server settings may differ.
+- Magic estimates now follow Phoenix's current elemental evasion rules for status spells.
+- Removed a song-accuracy bonus from Troubadour that Phoenix no longer applies. Its merits remain in the menu as a recast reference.
+- Updated the exporter for Phoenix's trait and enum YAML files.
+
 ## 1.14.16
 
 - Addressed an issue where HeadsUp's automatic checks could still show the game's check messages alongside your manual Checkmate result. **Replace the game's /check line** now hides those automatic replies too.

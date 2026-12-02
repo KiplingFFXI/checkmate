@@ -692,7 +692,7 @@ local WORD_NOTES = {
         .. 'counter, it follows the number.',
     str_nullify      = 'A chance follows it when it doesn\'t always, like null 50%.',
     str_absorb       = 'A chance follows it when it doesn\'t always, like abs 50%.',
-    str_meva         = 'It means extra magic evasion for that element, so its spells land less often.',
+    str_meva         = 'Extra magic evasion for that element. Status spells tied to a resist trait skip this bonus.',
     elem_mdt         = 'The change in magic damage follows it, like MDT -25%.',
     magic_immune     = 'What a school says when the monster is immune to its spell.',
     magic_never      = 'What a school says when its spell never lands.',

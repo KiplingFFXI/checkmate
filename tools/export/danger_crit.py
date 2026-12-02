@@ -12,12 +12,12 @@ HELPERS = {
 }
 CRITICAL_STATUSES = ('MIGHTY_STRIKES', 'AZURE_LORE', 'EFFLUX', 'CHAIN_AFFINITY', 'SNEAK_ATTACK')
 GUARDS = {
-    'scripts/globals/mobskills.lua': 'f02ee09c2fd3769609b4911d2bc844bc216fb9f22fa34ae0f6db2321c406ac3a',
-    'scripts/combat/physical_utilities.lua': '8056eb4a9abeaf5bed8e2a9fdc143229be5c36489a3eab099dfe1a76fdcccf90',
+    'scripts/globals/mobskills.lua': '681bbc71ae420852c4a0a957800f83341804b2fe086413715c5b26e2d061893a',
+    'scripts/combat/physical_utilities.lua': '6b10b1bfad6a0e0b31e3e06de2af492370d0820821a59a40394fffd9d51b5f19',
     'scripts/globals/bluemagic.lua': 'a3031bafea601c1a2acf83bf8fa0a32b969e566bab2b9688093e30ed41eee46a',
-    'src/map/ai/controllers/mob_controller.cpp': '27cdb7c937fad395d6fd2d039f861789861cfd1ed85cfbe3789021fe7dd11cb2',
+    'src/map/ai/controllers/mob_controller.cpp': 'c662ef967b2051486ab60afb8dddca1252dc56c3e6beec6bdfa7264a254045ea',
 }
-MODULE_GUARD = '225d9fcc49596c7c1548f67a4488789ed53b1e237d6877b9cc0cd79b20ea2649'
+MODULE_GUARD = '2c01b2d30d928ef1b0db02f20161e92bdd2f47aaaa5dffcaba6a8d3b7cd5d9a8'
 CALL = re.compile(r'\b(' + '|'.join(re.escape(name) for name in HELPERS) + r')\s*\(')
 SHARED_CHANGE = re.compile(r'xi\.mobskills\.(?:mobPhysicalMove|mobRangedMove|handleSinglePhysicalHit|handleSingleRangedHit)|'
                            r'xi\.combat\.physical\.(?:calculateSwingCriticalRate|calculateRangedCriticalRate)|xi\.spells\.blue\.')

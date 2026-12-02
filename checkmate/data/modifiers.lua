@@ -7,9 +7,8 @@ return {
         mighty_strikes = 44,
         sneak_attack = 65,
         trick_attack = 87,
-        troubadour = 348,
     },
-    built = 'phoenix/live 9785020970',
+    built = 'phoenix/live bad97fd681',
     content = 'RESTRICT_CONTENT on, rotz cop toau on, the rest off',
     effects = {
         [5] = {
@@ -1832,14 +1831,6 @@ return {
             most = 5,
             per_rank = 2,
             school = 'blue',
-        },
-        troubadour = {
-            id = 2626,
-            job = 10,
-            level = 75,
-            most = 3,
-            per_rank = 150,
-            school = 'singing',
         },
         water_magic_accuracy = {
             id = 652,

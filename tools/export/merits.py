@@ -8,7 +8,7 @@ from . import lua_writer, overlays, tables
 
 NATIVE_PATHS = ('src/map/merit.cpp', 'src/map/utils/charutils.cpp',
                 'src/map/packets/s2c/0x062_clistatus2.cpp')
-SOURCE_GUARD = '65f1b04568999a6f3deedb43acbd243100c6fca89a6ec5e60eca9bcb75aee6a7'
+SOURCE_GUARD = 'b0ea35ecdbac6df3aef4456d535b5ecd312302137e6e3c291aff8bcd67e858ce'
 
 WEAPONS = ('hand_to_hand', 'dagger', 'sword', 'great_sword', 'axe', 'great_axe',
            'scythe', 'polearm', 'katana', 'great_katana', 'club', 'staff',
@@ -30,7 +30,7 @@ for _element in ('fire', 'ice', 'wind', 'earth', 'lightning', 'water'):
     DIRECT[_element + '_magic_accuracy'] = ('rdm_group_1', _element.title() + ' Magic Accuracy')
 
 CONDITIONS = {
-    'troubadour': ['Applies to singing while Troubadour is active. The source converts its merit value to accuracy.'],
+    'troubadour': ['Changes Troubadour recast time. It adds no song magic accuracy on Phoenix.'],
     'dia_iii': ['Changes the estimated duration of your Dia III.'],
     'bio_iii': ['Changes the estimated duration of your Bio III.'],
     'angon': ['Changes the estimated duration of your Angon.'],
@@ -78,7 +78,7 @@ def selections():
         key = skill + '_skill'
         selected[key] = ('magic_skills', key.replace('_', ' ').title(), 'skill', {'_skill': skill})
     for key, (category, name) in DIRECT.items():
-        selected[key] = (category, name, 'direct', {})
+        selected[key] = (category, name, 'parameter' if key == 'troubadour' else 'direct', {})
     return selected
 
 
@@ -127,10 +127,8 @@ def catalogue(document, skill_ids):
             entry['school'] = key.removesuffix('_magic_accuracy').replace('lightning', 'thunder')
         elif key == 'magical_accuracy':
             entry['school'] = 'blue'
-        elif key == 'troubadour':
-            entry['school'] = 'singing'
         if kind == 'parameter':
-            entry['conditions'] = [PARAMETER_NOTE]
+            entry['conditions'] = CONDITIONS.get(key, [PARAMETER_NOTE])[:]
         elif key in CONDITIONS:
             entry['conditions'] = CONDITIONS[key][:]
         entries[key] = entry

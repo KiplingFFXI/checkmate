@@ -2005,7 +2005,7 @@ expect('Fire\'s tip', rest(0.2), 'Fire. Its resistance rank to fire is 11, so ef
     .. 'fire nukes do an eighth of their damage.');
 aim(3);
 check('and again for the next', rest(1 / 60) == nil);
-expect('Water\'s tip', rest(0.2), 'Water. It has extra magic evasion against water, so water spells land less often.');
+expect('Water\'s tip', rest(0.2), 'Water. It has extra magic evasion against water. Status spells tied to a resist trait skip this bonus.');
 MOCK.mouse = { 900, 900 };
 check('moving off every icon takes the tip away on that frame', rest(1 / 60) == nil);
 

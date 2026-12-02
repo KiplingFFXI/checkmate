@@ -234,15 +234,15 @@ class PinnedSourceTests(unittest.TestCase):
 
     def test_complete_current_script_census(self):
         coverage = self.result['coverage']
-        self.assertEqual(coverage['scripts'], 1795)
-        self.assertEqual(coverage['harmful_scripts'], 809)
+        self.assertEqual(coverage['scripts'], 1799)
+        self.assertEqual(coverage['harmful_scripts'], 811)
         self.assertEqual(coverage['unresolved_scripts'], {})
-        self.assertEqual(coverage['watched_files'], 3122)
+        self.assertEqual(coverage['watched_files'], 3127)
 
     def test_sql_missing_handlers_remain_explicit(self):
         coverage = self.result['coverage']
-        self.assertEqual(coverage['harmful_skill_records'], 945)
-        self.assertEqual(len(coverage['unresolved_skills']), 481)
+        self.assertEqual(coverage['harmful_skill_records'], 947)
+        self.assertEqual(len(coverage['unresolved_skills']), 477)
         self.assertTrue(all('missing' in reasons[0] for reasons in coverage['unresolved_skills'].values()))
 
     def test_known_ailments_and_beneficial_negative_controls(self):

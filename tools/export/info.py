@@ -31,21 +31,21 @@ EXTRA_METHODS = re.compile(r'\b(?:mob\w*)\s*:\s*(speed|setBaseSpeed|setAnimation
 # Changes here need a review of the stored facts and estimates.
 GUARDS = {
     'src/map/utils/mobutils.cpp': '77bd3f27c7d039ae1e7dd1b4864dd547307d41ed78588b2a1f85ba933955a502',
-    'src/map/entities/battle_entity.cpp': '71b82bedc41695ff9bfc83ca76fe3ec301922f3404da25361fbf49205be6c455',
-    'src/map/entities/mob_entity.cpp': 'a6f83a7ed42dac5549185258ff6f755e2867a7a2c71b7b378c7d56c6a361525e',
+    'src/map/entities/battle_entity.cpp': 'bf57720d4155b79dbfc06b8b8423c2a838eead256d40f00f6efa85f18842b958',
+    'src/map/entities/mob_entity.cpp': '38e2e66f9a24e47a0d2ccf2db146736ef6402e0a57abb65f9839d364760780e4',
     'src/map/grades.cpp': 'c920b0b2f7ac1437477c41e331638f8a473a43d6f80f9e2a92e60c4994ef5083',
     'src/map/instance_loader.cpp': '2dc56bf063a1aacc6450a61f029907d86f7df8b1be3089fede4e344844873bee',
-    'src/map/ai/controllers/mob_controller.cpp': 'a937f8e56538d911f62801187589cd7186d77bbcaedef7a54de5208d7828fbb8',
+    'src/map/ai/controllers/mob_controller.cpp': '6614715e4093283727137d3aecc0675e4eabac369a98d9c2ad88fedf3d4676a6',
     'src/map/data/shared_types/mob_attributes/dataset.cpp': '8cfd4ed2de15c7ecabb81d0f27f421d23ab25b4191ed1fb0bd9ce168d3e5c3f9',
-    'src/map/lua/lua_base_entity.cpp': '161ec6b78c4bfb108bfc733e33c1417c9f499c3c8be84c059cd8ea936f9ed877',
+    'src/map/lua/lua_base_entity.cpp': '58ef0b55bb774d1f2bfd0c714e56aa2e60b088be4888b3d90b1cd42300984071',
     'scripts/globals/job_utils/beastmaster.lua': '1b33183523568ac9e322b7f1e5d03fd6c3c9f9bd0c54dd87339348dfd0871b6e',
     'modules/phoenix/lua/custom/exp_penalties.lua': 'fcc1b93356db22fe94a077e1256e6676769466f3983388baaf239db32d7fca92',
-    'src/map/utils/zoneutils.cpp': '1f8264f8cf55f4cb7db756d24e72b6f7ae451ef5b3719434706a6f15c0f91e95',
-    'src/map/attackround.cpp': 'b7d4aeedf5715e3eddcfa967848a26ee777757c3bc5dd73c34e2569c2be4257a',
-    'src/map/utils/battleutils.cpp': '901294906212f495c4a7350f6b2b5771d4ae1a48adc88814c3957c8d221f0772',
+    'src/map/utils/zoneutils.cpp': 'ed7ec1d1250563a29e11f913512b7ee018680e5ea458170b3284842c6ea11596',
+    'src/map/attackround.cpp': 'a551761866f0df9ea77f69a8d6b25a81680de94ccf2bd86be045b60ccf59b5f6',
+    'src/map/utils/battleutils.cpp': 'b675a5807a28962189bbf489bafa0305f0652647ab9fa78d344fda963310e19a',
     'scripts/globals/job_utils/thief.lua': '2818aca1ab4b9ca9de8d9de65e931798c0c0ef840fe3aea5a9cbcf338dd50d8a',
 }
-MODULE_GUARD = '9479e32432e63322b6885a428b3d77bcbd5f98d063c6cc275e68399deafb4ec8'
+MODULE_GUARD = '7b845cbe03d2386e9efea7c171c0015f62250bb3e6447c9fba1d7cf436b206c0'
 
 
 def fingerprint(text):

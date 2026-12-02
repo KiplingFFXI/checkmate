@@ -1,11 +1,11 @@
 -- Action effects, with Phoenix durations before resists.
 -- An absent duration stays untimed. by_effect names each status of a move with several.
 -- infer marks a possible effect, not a confirmed application. default_tp is an assumed TP value.
--- Built by tools\export_data.py from phoenix/live 9785020970.
+-- Built by tools\export_data.py from phoenix/live bad97fd681.
 -- It assumes RESTRICT_CONTENT on, rotz cop toau on, the rest off.
 -- Don't edit this file by hand.
 return {
-    built   = 'phoenix/live 9785020970',
+    built   = 'phoenix/live bad97fd681',
     content = 'RESTRICT_CONTENT on, rotz cop toau on, the rest off',
     -- What an effect removes, and its usual duration.
     effects = {
@@ -175,7 +175,7 @@ return {
         [146] = { drops = { 90 }, debuff = true, usual = 60 },  -- accuracy_down
         [147] = { drops = { 91 }, debuff = true, usual = 120 },  -- attack_down
         [148] = { drops = { 92 }, debuff = true, usual = 180 },  -- evasion_down
-        [149] = { drops = { 93 }, debuff = true, usual = 120 },  -- defense_down
+        [149] = { drops = { 93 }, debuff = true, usual = 60 },  -- defense_down
         [150] = { drops = {  }, usual = 60 },  -- physical_shield
         [151] = { drops = {  }, usual = 60 },  -- arrow_shield
         [152] = { drops = {  }, usual = 60 },  -- magic_shield
@@ -1171,16 +1171,16 @@ return {
         [46] = { -- shield_bash
             effect = 10,
             seconds = 6.2,
+            top = 6.2,
             infer = 'success',
             success_messages = { 110 },
-            top = 6.2,
         },
         [47] = { effect = 74 },  -- holy_circle
         [48] = { effect = 62 },  -- sentinel
         [49] = { effect = 63 },  -- souleater
         [50] = { effect = 75 },  -- arcane_circle
         [51] = { effect = 64, seconds = 30 },  -- last_resort
-        [52] = { effect = 11, seconds = 5 },  -- charm
+        [52] = { effect = 11, seconds = 5, top = 5 },  -- charm
         [57] = { effect = 11, seconds = 30, gear = 'shadowbind' },  -- Shadowbind
         [58] = { effect = 77 },  -- camouflage
         [59] = { effect = 72, seconds = 60 },  -- sharpshot
@@ -1201,7 +1201,7 @@ return {
         [74] = { effect = 78, seconds = 60 },  -- divine_seal
         [75] = { effect = 79, seconds = 60 },  -- elemental_seal
         [76] = { effect = 87, seconds = 60 },  -- trick_attack
-        [77] = { effect = 10, seconds = 8, infer = 'success', success_messages = { 110 }, top = 8 },  -- weapon_bash
+        [77] = { effect = 10, seconds = 6, top = 6, infer = 'success', success_messages = { 110 } },  -- weapon_bash
         [78] = { effect = 42, seconds = 180 },  -- reward
         [79] = { effect = 114 },  -- cover
         [82] = { -- chi_blast
@@ -1555,24 +1555,24 @@ return {
         [276] = { effect = 11, seconds = 60 },  -- sand_pit
         [277] = { effect = 3 },  -- venom_spray
         [280] = { effect = 149, seconds = 180 },  -- sonic_wave
-        [284] = { effect = 6, seconds = 70 },  -- cold_stare
+        [284] = { effect = 6, seconds = 70, top = 70 },  -- cold_stare
         [285] = { effect = 83, seconds = 210 },  -- whistle
         [286] = { effect = 56, seconds = 120 },  -- berserk
         [289] = { effect = 4, seconds = 60 },  -- stone_throw
         [291] = { effect = 3, seconds = 60 },  -- claw_storm
         [294] = { effect = 5, seconds = 60 },  -- eye_scratch
         [299] = { effect = 11, seconds = 60 },  -- entangle_drain
-        [301] = { effect = 2, seconds = 60 },  -- dream_flower
+        [301] = { effect = 2, seconds = 60, top = 60 },  -- dream_flower
         [302] = { effect = 138, seconds = 120 },  -- wild_oats
         [304] = { effect = 42, seconds = 120 },  -- photosynthesis_mandragora
-        [305] = { effect = 3, seconds = 180 },  -- leaf_dagger
+        [305] = { effect = 3, seconds = 180, top = 180 },  -- leaf_dagger
         [306] = { effect = 141, seconds = 180 },  -- scream
         [307] = { effect = 797, seconds = 3 },  -- substitute
         [309] = { effect = 4, seconds = 180 },  -- spore
-        [310] = { effect = 3, seconds = 120 },  -- queasyshroom
+        [310] = { effect = 3, seconds = 120, top = 120 },  -- queasyshroom
         [311] = { effect = 4, seconds = 180 },  -- numbshroom
         [312] = { effect = 8, seconds = 720 },  -- shakeshroom
-        [314] = { effect = 6, seconds = 60 },  -- silence_gas
+        [314] = { effect = 6, seconds = 60, top = 60 },  -- silence_gas
         [315] = { effect = 5, seconds = 90 },  -- dark_spore
         [316] = { effect = 11, seconds = 15 },  -- impale_bind
         [319] = { -- bad_breath
@@ -1588,7 +1588,7 @@ return {
                 [13] = { effect = 13, seconds = 60 },
             },
         },
-        [320] = { effect = 2, seconds = 60 },  -- sweet_breath
+        [320] = { effect = 2, seconds = 60, top = 60 },  -- sweet_breath
         [324] = { effect = 42, seconds = 180 },  -- photosynthesis_sabotender
         [328] = { effect = 5, seconds = 45 },  -- drill_branch
         [329] = { effect = 2, seconds = 60 },  -- pinecone_bomb
@@ -1597,9 +1597,9 @@ return {
         [341] = { effect = 92, seconds = 540 },  -- rhino_guard
         [343] = { effect = 136, seconds = 540 },  -- spoil
         [344] = { effect = 13, seconds = 540 },  -- sticky_thread
-        [345] = { effect = 3, seconds = 300 },  -- poison_breath_crawler
+        [345] = { effect = 3, seconds = 300, top = 300 },  -- poison_breath_crawler
         [346] = { effect = 93, seconds = 180 },  -- cocoon
-        [348] = { effect = 4, seconds = 180 },  -- numbing_breath
+        [348] = { effect = 4, seconds = 180, top = 180 },  -- numbing_breath
         [349] = { effect = 11, seconds = 60 },  -- cold_breath
         [351] = { effect = 3, seconds = 60 },  -- poison_sting
         [354] = { effect = 3, seconds = 60 },  -- wild_rage
@@ -1611,7 +1611,7 @@ return {
         [366] = { effect = 10, seconds = 4 },  -- tail_blow
         [369] = { effect = 6, seconds = 30 },  -- brain_crush
         [370] = { effect = 7, seconds = 60 },  -- baleful_gaze_lizard
-        [371] = { effect = 3, seconds = 120 },  -- plague_breath
+        [371] = { effect = 3, seconds = 120, top = 120 },  -- plague_breath
         [372] = { effect = 148, seconds = 180 },  -- infrasonics
         [373] = { effect = 92, seconds = 60 },  -- secretion
         [376] = { effect = 8, seconds = 180 },  -- foul_breath
@@ -1672,7 +1672,7 @@ return {
         [477] = { effect = 5, seconds = 300 },  -- dark_sphere
         [479] = { effect = 13, seconds = 300 },  -- horror_cloud
         [480] = { effect = 7, seconds = 60 },  -- petrifactive_breath
-        [484] = { effect = 5, seconds = 480 },  -- black_cloud
+        [484] = { effect = 5, seconds = 480, top = 480 },  -- black_cloud
         [486] = { effect = 10, seconds = 4 },  -- whip_tongue
         [487] = { effect = 150, seconds = 30 },  -- transmogrification
         [488] = { effect = 136, seconds = 180 },  -- acid_breath
@@ -1688,7 +1688,7 @@ return {
         [501] = { effect = 149, seconds = 180 },  -- frightful_roar
         [502] = { effect = 15, seconds = 45 },  -- mortal_ray
         [503] = { effect = 41, seconds = 180 },  -- unblessed_armor
-        [504] = { effect = 3, seconds = 90 },  -- gas_shell
+        [504] = { effect = 3, seconds = 90, top = 90 },  -- gas_shell
         [505] = { -- venom_shell
             effect = 3,
             seconds = 180,
@@ -1698,13 +1698,13 @@ return {
             },
         },
         [506] = { effect = 4, seconds = 120 },  -- palsynyxis
-        [508] = { effect = 11, seconds = 90 },  -- suctorial_tentacle
+        [508] = { effect = 11, seconds = 90, top = 90 },  -- suctorial_tentacle
         [510] = { effect = 56, seconds = 120 },  -- berserk
         [512] = { effect = 128, seconds = 180 },  -- heat_wave
-        [514] = { effect = 10, seconds = 10 },  -- whirl_of_rage
+        [514] = { effect = 10, seconds = 10, top = 10 },  -- whirl_of_rage
         [515] = { effect = 3, seconds = 180 },  -- toxic_spit
-        [517] = { effect = 10, seconds = 10 },  -- numbing_noise
-        [522] = { effect = 152, seconds = 60 },  -- spectral_barrier
+        [517] = { effect = 10, seconds = 10, top = 10 },  -- numbing_noise
+        [522] = { effect = 152, seconds = 60, top = 60 },  -- spectral_barrier
         [523] = { effect = 12, seconds = 120 },  -- mysterious_light
         [524] = { effect = 141, seconds = 300 },  -- mind_drain
         [525] = { effect = 43, seconds = 198 },  -- battery_charge
@@ -1715,10 +1715,10 @@ return {
         [532] = { effect = 9, seconds = 180 },  -- envoutement
         [533] = { effect = 14, seconds = 60 },  -- danse_macabre
         [534] = { effect = 2, seconds = 90 },  -- kartstrahl
-        [535] = { effect = 10, seconds = 15 },  -- blitzstrahl
+        [535] = { effect = 10, seconds = 15, top = 15 },  -- blitzstrahl
         [537] = { effect = 68, seconds = 120 },  -- berserk_doll
         [540] = { effect = 10, seconds = 3 },  -- tremorous_tread
-        [541] = { effect = 13, seconds = 420 },  -- gravity_field
+        [541] = { effect = 13, seconds = 420, top = 420 },  -- gravity_field
         [545] = { effect = 12, seconds = 180 },  -- somnolence
         [546] = { effect = 116, seconds = 120 },  -- noctoshield
         [548] = { effect = 5, seconds = 30 },  -- blindeye
@@ -1744,12 +1744,12 @@ return {
                 [135] = { effect = 135, seconds = 90 },
             },
         },
-        [560] = { effect = 5, seconds = 120 },  -- hecatomb_wave
+        [560] = { effect = 5, seconds = 120, top = 120 },  -- hecatomb_wave
         [562] = { effect = 38, seconds = 180 },  -- reactive_armor
         [563] = { effect = 13, seconds = 540 },  -- demonic_howl
         [569] = { effect = 33, seconds = 180 },  -- refueling
         [570] = { effect = 12, seconds = 120 },  -- circle_of_flames
-        [577] = { effect = 28, seconds = 15 },  -- jettatura
+        [577] = { effect = 28, seconds = 15, top = 15 },  -- jettatura
         [579] = { -- choke_breath
             effect = 4,
             seconds = 30,
@@ -1769,7 +1769,7 @@ return {
             seconds = 300,
             by_effect = {
                 [3] = { effect = 3, seconds = 300 },
-                [10] = { effect = 10, seconds = 15 },
+                [10] = { effect = 10, seconds = 15, top = 15 },
             },
         },
         [589] = { effect = 15, seconds = 35 },  -- mortal_ray_minotaur
@@ -1778,23 +1778,23 @@ return {
         [598] = { effect = 56, seconds = 120 },  -- berserk
         [600] = { effect = 129, seconds = 180 },  -- cold_wave
         [603] = { effect = 61, seconds = 300 },  -- counterstance_1
-        [605] = { effect = 10, seconds = 10 },  -- aerial_wheel
-        [607] = { effect = 11, seconds = 60 },  -- slam_dunk
+        [605] = { effect = 10, seconds = 10, top = 10 },  -- aerial_wheel
+        [607] = { effect = 11, seconds = 60, top = 60 },  -- slam_dunk
         [608] = { effect = 93, seconds = 1020 },  -- arm_block
         [609] = { effect = 137, seconds = 180 },  -- battle_dance
-        [612] = { effect = 10, seconds = 10 },  -- head_butt_quadav
-        [613] = { effect = 10, seconds = 10 },  -- shell_bash
+        [612] = { effect = 10, seconds = 10, top = 10 },  -- head_butt_quadav
+        [613] = { effect = 10, seconds = 10, top = 10 },  -- shell_bash
         [614] = { effect = 93, seconds = 1560 },  -- shell_guard
         [617] = { effect = 3, seconds = 45 },  -- feather_storm
-        [618] = { effect = 10, seconds = 10 },  -- double_kick
+        [618] = { effect = 10, seconds = 10, top = 10 },  -- double_kick
         [619] = { effect = 93, seconds = 1440 },  -- parry
-        [620] = { effect = 10, seconds = 10 },  -- sweep
-        [629] = { effect = 10, seconds = 14 },  -- thunderbolt_behemoth
+        [620] = { effect = 10, seconds = 10, top = 10 },  -- sweep
+        [629] = { effect = 10, seconds = 14, top = 14 },  -- thunderbolt_behemoth
         [630] = { effect = 5, seconds = 120 },  -- kick_out
         [632] = { effect = 34, seconds = 180 },  -- flame_armor
         [633] = { effect = 68, seconds = 180 },  -- howl
         [638] = { effect = 11, seconds = 90 },  -- blastbomb
-        [643] = { effect = 3, seconds = 180 },  -- poison_breath_dragon_1
+        [643] = { effect = 3, seconds = 180, top = 180 },  -- poison_breath_dragon_1
         [646] = { effect = 4, seconds = 960 },  -- heavy_stomp
         [647] = { effect = 9, seconds = 420 },  -- chaos_blade
         [648] = { effect = 7, seconds = 420 },  -- petro_eyes
@@ -1807,7 +1807,7 @@ return {
         [661] = { effect = 4, seconds = 120 },  -- snow_cloud
         [674] = { effect = 40, seconds = 300 },  -- crystal_shield
         [676] = { effect = 11, seconds = 240 },  -- ice_break
-        [677] = { effect = 10, seconds = 20 },  -- thunder_break
+        [677] = { effect = 10, seconds = 20, top = 20 },  -- thunder_break
         [686] = { effect = 2, seconds = 30 },  -- slumber_powder
         [687] = { effect = 13, seconds = 90 },  -- sprout_smack
         [688] = { effect = 44, seconds = 45 },  -- mighty_strikes
@@ -1823,7 +1823,7 @@ return {
         [720] = { effect = 3, seconds = 30 },  -- venom_sting
         [721] = { effect = 4, seconds = 20 },  -- stasis
         [722] = { effect = 3, seconds = 60 },  -- venom_storm
-        [723] = { effect = 10, seconds = 15 },  -- earthbreaker
+        [723] = { effect = 10, seconds = 15, top = 15 },  -- earthbreaker
         [724] = { effect = 92, seconds = 180 },  -- evasion
         [725] = { effect = 4, seconds = 120 },  -- impale
         [727] = { -- bad_breath
@@ -1839,13 +1839,13 @@ return {
                 [13] = { effect = 13, seconds = 60 },
             },
         },
-        [728] = { effect = 2, seconds = 60 },  -- sweet_breath
+        [728] = { effect = 2, seconds = 60, top = 60 },  -- sweet_breath
         [729] = { -- death_trap
             effect = 3,
             seconds = 300,
             by_effect = {
                 [3] = { effect = 3, seconds = 300 },
-                [10] = { effect = 10, seconds = 15 },
+                [10] = { effect = 10, seconds = 15, top = 15 },
             },
         },
         [730] = { effect = 54, seconds = 30 },  -- meikyo_shisui
@@ -1857,7 +1857,7 @@ return {
         [766] = { effect = 68, seconds = 180 },  -- howl
         [771] = { effect = 136, seconds = 120 },  -- hydro_ball
         [774] = { effect = 41, seconds = 180 },  -- bubble_armor
-        [780] = { effect = 10, seconds = 10 },  -- spinning_fin
+        [780] = { effect = 10, seconds = 10, top = 10 },  -- spinning_fin
         [783] = { effect = 9, seconds = 45 },  -- words_of_bane
         [784] = { effect = 92, seconds = 15 },  -- sigh
         [785] = { -- light_of_penance
@@ -1877,18 +1877,18 @@ return {
         [794] = { effect = 93, seconds = 90 },  -- sand_shield
         [795] = { effect = 7, seconds = 15 },  -- sand_trap
         [796] = { effect = 6, seconds = 120 },  -- jamming_wave
-        [798] = { effect = 11, seconds = 60 },  -- tail_swing
-        [799] = { effect = 11, seconds = 60 },  -- tail_smash
+        [798] = { effect = 11, seconds = 60, top = 60 },  -- tail_swing
+        [799] = { effect = 11, seconds = 60, top = 60 },  -- tail_smash
         [801] = { effect = 145, seconds = 60 },  -- riddle
         [802] = { effect = 5, seconds = 180 },  -- great_sandstorm
         [803] = { effect = 130, seconds = 90 },  -- great_whirlwind
-        [805] = { effect = 146, seconds = 180 },  -- head_butt_turtle
-        [806] = { effect = 149, seconds = 180 },  -- tortoise_stomp
-        [807] = { effect = 93, seconds = 180 },  -- harden_shell
+        [805] = { effect = 146, seconds = 180, top = 180 },  -- head_butt_turtle
+        [806] = { effect = 149, seconds = 180, top = 180 },  -- tortoise_stomp
+        [807] = { effect = 93, seconds = 180, top = 180 },  -- harden_shell
         [811] = { effect = 3, seconds = 60 },  -- acid_spray
         [812] = { effect = 13, seconds = 90 },  -- spider_web
         [815] = { effect = 92, seconds = 105 },  -- wind_wall
-        [817] = { effect = 4, seconds = 60 },  -- dread_shriek
+        [817] = { effect = 4, seconds = 60, top = 60 },  -- dread_shriek
         [818] = { effect = 3 },  -- tail_crush
         [821] = { -- radiant_breath
             effect = 6,
@@ -1942,7 +1942,7 @@ return {
             },
         },
         [931] = { effect = 10, seconds = 4 },  -- cross_reaver
-        [932] = { effect = 2, seconds = 60 },  -- havoc_spiral
+        [932] = { effect = 2, seconds = 60, top = 60 },  -- havoc_spiral
         [933] = { effect = 6, seconds = 60 },  -- dominion_slash
         [934] = { effect = 10, seconds = 6 },  -- shield_strike
         [935] = { -- amon_drive
@@ -2016,22 +2016,22 @@ return {
         [1039] = { effect = 5, seconds = 30 },  -- hurricane_wing
         [1045] = { effect = 28 },  -- absolute_terror
         [1053] = { effect = 792, seconds = 30 },  -- super_buff
-        [1057] = { effect = 10, seconds = 10 },  -- aerial_wheel
-        [1059] = { effect = 11, seconds = 60 },  -- slam_dunk
+        [1057] = { effect = 10, seconds = 10, top = 10 },  -- aerial_wheel
+        [1059] = { effect = 11, seconds = 60, top = 60 },  -- slam_dunk
         [1060] = { effect = 93, seconds = 60 },  -- arm_block_dynamis
         [1061] = { effect = 137, seconds = 180 },  -- battle_dance
         [1062] = { effect = 68, seconds = 60 },  -- howl_dynamis
         [1066] = { effect = 14, seconds = 180 },  -- fanatic_dance
         [1067] = { effect = 15, seconds = 35 },  -- doom
         [1068] = { effect = 3, seconds = 45 },  -- feather_storm
-        [1069] = { effect = 10, seconds = 10 },  -- double_kick
+        [1069] = { effect = 10, seconds = 10, top = 10 },  -- double_kick
         [1070] = { effect = 93, seconds = 60 },  -- parry_dynamis
-        [1071] = { effect = 10, seconds = 10 },  -- sweep
+        [1071] = { effect = 10, seconds = 10, top = 10 },  -- sweep
         [1072] = { effect = 68, seconds = 60 },  -- howl_dynamis
         [1073] = { effect = 15, seconds = 35 },  -- doom
         [1074] = { effect = 12, seconds = 60 },  -- the_wrath_of_gudha
-        [1076] = { effect = 10, seconds = 10 },  -- head_butt_quadav
-        [1077] = { effect = 10, seconds = 10 },  -- shell_bash
+        [1076] = { effect = 10, seconds = 10, top = 10 },  -- head_butt_quadav
+        [1077] = { effect = 10, seconds = 10, top = 10 },  -- shell_bash
         [1078] = { effect = 93, seconds = 60 },  -- shell_guard_dynamis
         [1079] = { effect = 68, seconds = 60 },  -- howl_dynamis
         [1080] = { effect = 12, seconds = 60 },  -- the_wrath_of_gudha
@@ -2044,7 +2044,7 @@ return {
         [1093] = { effect = 5, seconds = 120 },  -- smokebomb
         [1097] = { effect = 4, seconds = 120 },  -- paralysis_shower
         [1100] = { effect = 12, seconds = 90 },  -- dice_gravity
-        [1102] = { effect = 10, seconds = 15 },  -- dice_stun
+        [1102] = { effect = 10, seconds = 15, top = 15 },  -- dice_stun
         [1103] = { effect = 3, seconds = 90 },  -- dice_poison
         [1104] = { effect = 8, seconds = 90 },  -- dice_disease
         [1105] = { effect = 2, seconds = 90 },  -- dice_sleep
@@ -2056,13 +2056,13 @@ return {
                 [13] = { effect = 13, seconds = 90 },
             },
         },
-        [1110] = { effect = 10, seconds = 10 },  -- seismostomp
+        [1110] = { effect = 10, seconds = 10, top = 10 },  -- seismostomp
         [1111] = { effect = 4, seconds = 180 },  -- numbing_glare
-        [1112] = { effect = 10, seconds = 10 },  -- seismostomp
+        [1112] = { effect = 10, seconds = 10, top = 10 },  -- seismostomp
         [1113] = { effect = 9, seconds = 360 },  -- tormentful_glare
-        [1114] = { effect = 10, seconds = 10 },  -- seismostomp
+        [1114] = { effect = 10, seconds = 10, top = 10 },  -- seismostomp
         [1115] = { effect = 2, seconds = 30 },  -- torpid_glare
-        [1116] = { effect = 10, seconds = 10 },  -- seismostomp
+        [1116] = { effect = 10, seconds = 10, top = 10 },  -- seismostomp
         [1117] = { effect = 12, seconds = 300 },  -- lead_breath
         [1118] = { effect = 12, seconds = 300 },  -- lead_breath
         [1127] = { effect = 28, seconds = 30 },  -- dynamic_implosion
@@ -2094,10 +2094,10 @@ return {
         [1141] = { effect = 151, seconds = 60 },  -- airy_shield
         [1143] = { effect = 152, seconds = 60 },  -- magic_barrier
         [1144] = { effect = 7, seconds = 105 },  -- level_5_petrify
-        [1146] = { effect = 5, seconds = 120 },  -- hecatomb_wave
+        [1146] = { effect = 5, seconds = 120, top = 120 },  -- hecatomb_wave
         [1147] = { effect = 13, seconds = 540 },  -- demonic_howl
-        [1148] = { effect = 10, seconds = 15 },  -- condemnation
-        [1152] = { effect = 5, seconds = 120 },  -- hecatomb_wave_ra
+        [1148] = { effect = 10, seconds = 15, top = 15 },  -- condemnation
+        [1152] = { effect = 5, seconds = 120, top = 120 },  -- hecatomb_wave_ra
         [1155] = { effect = 149, seconds = 180 },  -- subsonics
         [1157] = { effect = 146, seconds = 240 },  -- slipstream
         [1159] = { -- broadside_barrage
@@ -2116,12 +2116,12 @@ return {
                 [141] = { effect = 141, seconds = 120 },
             },
         },
-        [1161] = { effect = 10, seconds = 15 },  -- damnation_dive
+        [1161] = { effect = 10, seconds = 15, top = 15 },  -- damnation_dive
         [1172] = { effect = 4, seconds = 960 },  -- heavy_stomp
         [1173] = { effect = 9, seconds = 420 },  -- chaos_blade
         [1174] = { effect = 7, seconds = 420 },  -- petro_eyes
         [1176] = { effect = 153, seconds = 30 },  -- thornsong_powerful
-        [1179] = { effect = 3, seconds = 180 },  -- poison_breath_dragon_2
+        [1179] = { effect = 3, seconds = 180, top = 180 },  -- poison_breath_dragon_2
         [1192] = { effect = 146, seconds = 60 },  -- onslaught
         [1193] = { effect = 149, seconds = 120 },  -- metatron_torment
         [1195] = { effect = 38 },  -- geirskogul
@@ -2236,11 +2236,11 @@ return {
             },
         },
         [1347] = { effect = 10, seconds = 4 },  -- dual_strike
-        [1349] = { effect = 12, seconds = 45 },  -- mantle_pierce
-        [1350] = { effect = 5, seconds = 60 },  -- ink_cloud
+        [1349] = { effect = 12, seconds = 45, top = 45 },  -- mantle_pierce
+        [1350] = { effect = 5, seconds = 60, top = 60 },  -- ink_cloud
         [1351] = { effect = 93, seconds = 60 },  -- molluscous_mutation
         [1352] = { effect = 191, seconds = 60 },  -- saline_coat
-        [1353] = { effect = 149, seconds = 75 },  -- aerial_collision
+        [1353] = { effect = 149, seconds = 75, top = 75 },  -- aerial_collision
         [1355] = { effect = 31, seconds = 120 },  -- spine_lash
         [1356] = { effect = 6, seconds = 120 },  -- voiceless_storm
         [1357] = { -- tidal_dive
@@ -2274,24 +2274,25 @@ return {
                 [42] = { effect = 42, seconds = 180 },
             },
         },
-        [1365] = { effect = 4, seconds = 60 },  -- tail_thrust
-        [1366] = { effect = 10, seconds = 10 },  -- temporal_shift
+        [1365] = { effect = 4, seconds = 60, top = 60 },  -- tail_thrust
+        [1366] = { effect = 10, seconds = 10, top = 10 },  -- temporal_shift
         [1368] = { effect = 42, seconds = 30 },  -- rapid_molt
         [1369] = { effect = 3, seconds = 120 },  -- ichor_stream
         [1370] = { effect = 3, seconds = 180 },  -- vitriolic_barrage
-        [1371] = { effect = 11, seconds = 90 },  -- primal_drill
+        [1371] = { effect = 11, seconds = 90, top = 90 },  -- primal_drill
         [1372] = { effect = 12, seconds = 120 },  -- concussive_oscillation
         [1373] = { effect = 10, seconds = 5 },  -- ion_shower
         [1375] = { effect = 133, seconds = 60 },  -- asthenic_fog
-        [1376] = { effect = 14, seconds = 25 },  -- luminous_drape
+        [1376] = { effect = 14, seconds = 25, top = 25 },  -- luminous_drape
         [1377] = { effect = 45, seconds = 180 },  -- fluorescence
-        [1378] = { effect = 13, seconds = 60 },  -- wing_thrust
+        [1378] = { effect = 13, seconds = 60, top = 60 },  -- wing_thrust
         [1379] = { effect = 6, seconds = 120 },  -- auroral_wind
         [1380] = { -- impact_stream
             effect = 10,
             seconds = 10,
+            top = 10,
             by_effect = {
-                [10] = { effect = 10, seconds = 10 },
+                [10] = { effect = 10, seconds = 10, top = 10 },
                 [149] = { effect = 149, seconds = 60 },
             },
         },
@@ -2303,10 +2304,10 @@ return {
                 [41] = { effect = 41, seconds = 120 },
             },
         },
-        [1383] = { effect = 4, seconds = 60 },  -- glacier_splitter
+        [1383] = { effect = 4, seconds = 60, top = 60 },  -- glacier_splitter
         [1384] = { effect = 3, seconds = 180 },  -- disseverment
-        [1385] = { effect = 31, seconds = 60 },  -- biotic_boomerang
-        [1386] = { effect = 7, seconds = 60 },  -- medusa_javelin
+        [1385] = { effect = 31, seconds = 60, top = 60 },  -- biotic_boomerang
+        [1386] = { effect = 7, seconds = 60, top = 60 },  -- medusa_javelin
         [1392] = { effect = 5, seconds = 60 },  -- amatsu_yukiarashi
         [1393] = { effect = 6, seconds = 60 },  -- amatsu_tsukioboro
         [1394] = { effect = 4, seconds = 60 },  -- amatsu_hanaikusa
@@ -2324,18 +2325,19 @@ return {
         [1434] = { effect = 73, seconds = 60 },  -- barrage
         [1436] = { effect = 801, seconds = 15 },  -- meditate
         [1441] = { effect = 156, seconds = 15 },  -- actinic_burst
-        [1445] = { effect = 10, seconds = 15 },  -- damnation_dive
+        [1445] = { effect = 10, seconds = 15, top = 15 },  -- damnation_dive
         [1448] = { -- efflorescent_foetor
             effect = 5,
             seconds = 30,
+            top = 30,
             by_effect = {
-                [5] = { effect = 5, seconds = 30 },
-                [6] = { effect = 6, seconds = 30 },
+                [5] = { effect = 5, seconds = 30, top = 30 },
+                [6] = { effect = 6, seconds = 30, top = 30 },
             },
         },
-        [1449] = { effect = 2, seconds = 60 },  -- stupor_spores
+        [1449] = { effect = 2, seconds = 60, top = 60 },  -- stupor_spores
         [1450] = { effect = 13, seconds = 120 },  -- viscid_nectar
-        [1452] = { effect = 11, seconds = 60 },  -- axial_bloom
+        [1452] = { effect = 11, seconds = 60, top = 60 },  -- axial_bloom
         [1463] = { -- reactor_cool
             effect = 35,
             seconds = 120,
@@ -2344,11 +2346,11 @@ return {
                 [93] = { effect = 93, seconds = 120 },
             },
         },
-        [1465] = { effect = 7, seconds = 60 },  -- optic_induration
+        [1465] = { effect = 7, seconds = 60, top = 60 },  -- optic_induration
         [1466] = { effect = 10, seconds = 4 },  -- static_filament
         [1467] = { effect = 3, seconds = 180 },  -- decayed_filament
-        [1468] = { effect = 31, seconds = 60 },  -- reactor_overheat
-        [1469] = { effect = 6, seconds = 60 },  -- reactor_overload
+        [1468] = { effect = 31, seconds = 60, top = 60 },  -- reactor_overheat
+        [1469] = { effect = 6, seconds = 60, top = 60 },  -- reactor_overload
         [1485] = { effect = 46, seconds = 45 },  -- hundred_fists
         [1491] = { effect = 28, seconds = 30 },  -- chains_of_apathy
         [1492] = { effect = 28, seconds = 30 },  -- chains_of_arrogance
@@ -2420,11 +2422,11 @@ return {
         [1548] = { effect = 28 },  -- absolute_terror
         [1556] = { effect = 42, seconds = 20 },  -- regeneration_scolopendra
         [1561] = { effect = 149, seconds = 240 },  -- sonic_wave_dynamis
-        [1562] = { effect = 10, seconds = 10 },  -- stomping_dynamis
+        [1562] = { effect = 10, seconds = 10, top = 10 },  -- stomping_dynamis
         [1563] = { effect = 6, seconds = 90 },  -- cold_stare_dynamis
         [1564] = { effect = 92, seconds = 180 },  -- whistle_dynamis
         [1565] = { effect = 56, seconds = 180 },  -- berserk_dhalmel_dynamis
-        [1568] = { effect = 5, seconds = 60 },  -- dust_cloud_dynamis
+        [1568] = { effect = 5, seconds = 60, top = 60 },  -- dust_cloud_dynamis
         [1571] = { -- gas_shell_dynamis
             effect = 3,
             seconds = 180,
@@ -2442,7 +2444,7 @@ return {
             },
         },
         [1573] = { effect = 4, seconds = 120 },  -- palsynyxis
-        [1575] = { effect = 11, seconds = 90 },  -- suctorial_tentacle
+        [1575] = { effect = 11, seconds = 90, top = 90 },  -- suctorial_tentacle
         [1578] = { -- broadside_barrage_dynamis
             effect = 136,
             seconds = 90,
@@ -2459,17 +2461,18 @@ return {
                 [141] = { effect = 141, seconds = 90 },
             },
         },
-        [1580] = { effect = 10, seconds = 15 },  -- damnation_dive_nm
+        [1580] = { effect = 10, seconds = 15, top = 15 },  -- damnation_dive_nm
         [1581] = { effect = 13, seconds = 180 },  -- sticky_thread_dynamis
         [1583] = { effect = 93, seconds = 90 },  -- cocoon_dynamis
-        [1585] = { effect = 2, seconds = 45 },  -- dream_flower_dynamis
+        [1585] = { effect = 2, seconds = 45, top = 45 },  -- dream_flower_dynamis
         [1586] = { effect = 138, seconds = 120 },  -- wild_oats_dynamis
-        [1587] = { effect = 3, seconds = 180 },  -- leaf_dagger
+        [1587] = { effect = 3, seconds = 180, top = 180 },  -- leaf_dagger
         [1588] = { -- scream_dynamis
             effect = 28,
             seconds = 5,
+            top = 5,
             by_effect = {
-                [28] = { effect = 28, seconds = 5 },
+                [28] = { effect = 28, seconds = 5, top = 5 },
                 [141] = { effect = 141, seconds = 180 },
             },
         },
@@ -2478,18 +2481,18 @@ return {
         [1592] = { effect = 40, seconds = 30 },  -- scissor_guard_dynamis
         [1593] = { effect = 37, seconds = 300 },  -- metallic_body_dynamis
         [1594] = { effect = 3, seconds = 180 },  -- toxic_spit
-        [1596] = { effect = 10, seconds = 10 },  -- numbing_noise
+        [1596] = { effect = 10, seconds = 10, top = 10 },  -- numbing_noise
         [1604] = { effect = 3, seconds = 60 },  -- miasmic_breath
         [1605] = { effect = 3, seconds = 60 },  -- miasmic_breath
         [1606] = { effect = 14 },  -- fragrant_breath
         [1607] = { effect = 14 },  -- fragrant_breath
         [1613] = { effect = 13, seconds = 120 },  -- gloeosuccus_dynamis
-        [1615] = { effect = 2, seconds = 45 },  -- soporific_dynamis
+        [1615] = { effect = 2, seconds = 45, top = 45 },  -- soporific_dynamis
         [1616] = { effect = 4, seconds = 120 },  -- palsy_pollen_dynamis
         [1617] = { effect = 10, seconds = 4 },  -- blow
         [1619] = { effect = 14, seconds = 30 },  -- attractant
         [1620] = { effect = 3, seconds = 180 },  -- mephitic_spore
-        [1623] = { effect = 3, seconds = 120 },  -- venom_dynamis
+        [1623] = { effect = 3, seconds = 120, top = 120 },  -- venom_dynamis
         [1629] = { effect = 145, seconds = 60 },  -- riddle
         [1630] = { effect = 5, seconds = 180 },  -- great_sandstorm
         [1631] = { effect = 130, seconds = 60 },  -- great_whirlwind_dynamis
@@ -2502,8 +2505,8 @@ return {
             },
         },
         [1633] = { effect = 13, seconds = 180 },  -- sheep_bleat
-        [1634] = { effect = 2, seconds = 30 },  -- sheep_song_dynamis
-        [1638] = { effect = 10, seconds = 15 },  -- lightning_roar_dynamis
+        [1634] = { effect = 2, seconds = 30, top = 30 },  -- sheep_song_dynamis
+        [1638] = { effect = 10, seconds = 15, top = 15 },  -- lightning_roar_dynamis
         [1639] = { effect = 12, seconds = 120 },  -- impact_roar_dynamis
         [1642] = { -- whirl_of_rage_dynamis
             effect = 6,
@@ -2517,7 +2520,7 @@ return {
         [1647] = { effect = 56, seconds = 180 },  -- berserk_bomb_dynamis
         [1648] = { effect = 40, seconds = 120 },  -- crystal_shield_dynamis
         [1650] = { effect = 11, seconds = 240 },  -- ice_break
-        [1651] = { effect = 10, seconds = 20 },  -- thunder_break
+        [1651] = { effect = 10, seconds = 20, top = 20 },  -- thunder_break
         [1653] = { effect = 31, seconds = 120 },  -- crystal_weapon_fire_dynamis
         [1654] = { effect = 7, seconds = 30 },  -- crystal_weapon_stone_dynamis
         [1655] = { effect = 3, seconds = 180 },  -- crystal_weapon_water_dynamis
@@ -2529,18 +2532,18 @@ return {
         [1664] = { effect = 149, seconds = 90 },  -- subsonics_dynamis
         [1666] = { effect = 147, seconds = 90 },  -- sonic_boom_dynamis
         [1668] = { effect = 146, seconds = 90 },  -- slipstream_dynamis
-        [1671] = { effect = 5, seconds = 120 },  -- ink_jet_dynamis
+        [1671] = { effect = 5, seconds = 120, top = 120 },  -- ink_jet_dynamis
         [1672] = { effect = 92, seconds = 540 },  -- hard_membrane
         [1674] = { effect = 42, seconds = 180 },  -- regeneration_dynamis
         [1675] = { effect = 136, seconds = 180 },  -- maelstrom_dynamis
         [1676] = { effect = 138, seconds = 180 },  -- whirlwind_dynamis
         [1677] = { effect = 4, seconds = 90 },  -- roar_dynamis
-        [1680] = { effect = 10, seconds = 8 },  -- predatory_glare_dynamis
+        [1680] = { effect = 10, seconds = 8, top = 8 },  -- predatory_glare_dynamis
         [1684] = { effect = 8, seconds = 180 },  -- foul_breath_dynamis
         [1685] = { effect = 4, seconds = 180 },  -- frost_breath_dynamis
-        [1686] = { effect = 10, seconds = 15 },  -- thunderbolt_dynamis
+        [1686] = { effect = 10, seconds = 15, top = 15 },  -- thunderbolt_dynamis
         [1687] = { effect = 13, seconds = 180 },  -- chomp_rush
-        [1688] = { effect = 10, seconds = 5 },  -- scythe_tail_dynamis
+        [1688] = { effect = 10, seconds = 5, top = 5 },  -- scythe_tail_dynamis
         [1691] = { effect = 13, seconds = 90 },  -- filamented_hold_dynamis
         [1694] = { -- vile_belch
             effect = 31,
@@ -2551,7 +2554,7 @@ return {
             },
         },
         [1695] = { effect = 2, seconds = 240 },  -- hypnic_lamp
-        [1697] = { effect = 13, seconds = 60 },  -- seaspray
+        [1697] = { effect = 13, seconds = 60, top = 60 },  -- seaspray
         [1702] = { effect = 14, seconds = 30 },  -- wisecrack
         [1703] = { -- barrier_tusk
             effect = 93,
@@ -2563,10 +2566,10 @@ return {
         },
         [1709] = { effect = 16, seconds = 60 },  -- abrasive_tantara
         [1710] = { effect = 6, seconds = 30 },  -- deafening_tantara
-        [1713] = { effect = 2, seconds = 120 },  -- yawn
+        [1713] = { effect = 2, seconds = 120, top = 120 },  -- yawn
         [1714] = { effect = 10, seconds = 4 },  -- wing_slap
-        [1716] = { effect = 4, seconds = 120 },  -- frigid_shuffle
-        [1721] = { effect = 156, seconds = 20 },  -- obfuscate
+        [1716] = { effect = 4, seconds = 120, top = 120 },  -- frigid_shuffle
+        [1721] = { effect = 156, seconds = 20, top = 20 },  -- obfuscate
         [1722] = { effect = 36, seconds = 180 },  -- zephyr_mantle
         [1725] = { effect = 16, seconds = 60 },  -- kibosh
         [1727] = { effect = 5, seconds = 150 },  -- sandspray
@@ -2648,7 +2651,7 @@ return {
         [1810] = { effect = 10, seconds = 4 },  -- tail_slap
         [1812] = { effect = 11, seconds = 60 },  -- pinning_shot
         [1813] = { effect = 7, seconds = 120 },  -- calcifying_deluge
-        [1814] = { effect = 7, seconds = 180 },  -- gorgon_dance
+        [1814] = { effect = 7, seconds = 180, top = 180 },  -- gorgon_dance
         [1815] = { effect = 93, seconds = 120 },  -- amber_scutum
         [1816] = { effect = 128, seconds = 60 },  -- vitriolic_spray
         [1817] = { effect = 5, seconds = 150 },  -- thermal_pulse
@@ -2790,7 +2793,7 @@ return {
         [2004] = { effect = 6, seconds = 60 },  -- stifling_tantara
         [2006] = { effect = 163, seconds = 45 },  -- azure_lore
         [2015] = { effect = 2, seconds = 60 },  -- light_shot
-        [2023] = { effect = 10, seconds = 10 },  -- thunderstrike
+        [2023] = { effect = 10, seconds = 10, top = 10 },  -- thunderstrike
         [2024] = { effect = 149, seconds = 100 },  -- tourbillion
         [2025] = { effect = 28, seconds = 10 },  -- dreadstorm
         [2026] = { effect = 7, seconds = 60 },  -- fossilizing_breath
@@ -2807,7 +2810,7 @@ return {
             seconds = 60,
             by_effect = {
                 [4] = { effect = 4, seconds = 60 },
-                [10] = { effect = 10, seconds = 10 },
+                [10] = { effect = 10, seconds = 10, top = 10 },
             },
         },
         [2031] = { effect = 38, seconds = 180 },  -- reactive_shield
@@ -2894,9 +2897,10 @@ return {
         [2161] = { -- cimicine_discharge
             effect = 13,
             seconds = 180,
+            top = 180,
             by_effect = {
-                [13] = { effect = 13, seconds = 180 },
-                [33] = { effect = 33, seconds = 180 },
+                [13] = { effect = 13, seconds = 180, top = 180 },
+                [33] = { effect = 33, seconds = 180, top = 180 },
             },
         },
         [2163] = { effect = 149, seconds = 60 },  -- seedspray
@@ -2925,9 +2929,10 @@ return {
         [2183] = { -- fuscous_ooze
             effect = 12,
             seconds = 45,
+            top = 45,
             by_effect = {
-                [12] = { effect = 12, seconds = 45 },
-                [177] = { effect = 177, seconds = 45 },
+                [12] = { effect = 12, seconds = 45, top = 45 },
+                [177] = { effect = 177, seconds = 45, top = 45 },
             },
         },
         [2184] = { -- purulent_ooze
@@ -2981,8 +2986,8 @@ return {
         [2248] = { effect = 50, seconds = 30 },  -- invincible
         [2249] = { effect = 51, seconds = 30 },  -- blood_weapon
         [2257] = { effect = 163, seconds = 45 },  -- azure_lore
-        [2329] = { effect = 11, seconds = 15 },  -- di_horn_attack
-        [2330] = { effect = 12, seconds = 15 },  -- di_bite_attack
+        [2329] = { effect = 11, seconds = 15, top = 15 },  -- di_horn_attack
+        [2330] = { effect = 12, seconds = 15, top = 15 },  -- di_bite_attack
         [2334] = { effect = 6, seconds = 90 },  -- wrath_of_zeus
         [2335] = { effect = 16, seconds = 210 },  -- lightning_spear
         [2338] = { effect = 10, seconds = 5 },  -- rampant_stance
@@ -3070,13 +3075,14 @@ return {
         [2770] = { -- booming_bombination
             effect = 167,
             seconds = 180,
+            top = 180,
             by_effect = {
-                [31] = { effect = 31, seconds = 180 },
-                [149] = { effect = 149, seconds = 180 },
-                [167] = { effect = 167, seconds = 180 },
+                [31] = { effect = 31, seconds = 180, top = 180 },
+                [149] = { effect = 149, seconds = 180, top = 180 },
+                [167] = { effect = 167, seconds = 180, top = 180 },
             },
         },
-        [2828] = { effect = 28, seconds = 15 },  -- jettatura
+        [2828] = { effect = 28, seconds = 15, top = 15 },  -- jettatura
         [2891] = { effect = 10, seconds = 10 },  -- grapeshot
         [2892] = { effect = 128, seconds = 20 },  -- pirate_pummel
         [2893] = { -- powder_keg
@@ -3088,6 +3094,8 @@ return {
             },
         },
         [2894] = { effect = 11, seconds = 20 },  -- walk_the_plank
+        [2920] = { effect = 10, seconds = 10, top = 10 },  -- yztarg_skillattack_02
+        [2921] = { effect = 149, seconds = 60 },  -- yztarg_skillattack_03
         [2922] = { effect = 28, seconds = 30 },  -- soulshattering_roar
         [2923] = { effect = 7, seconds = 30 },  -- calcifying_claw
         [2924] = { -- divesting_stampede
@@ -3109,10 +3117,11 @@ return {
         [2952] = { -- blackout
             effect = 5,
             seconds = 180,
+            top = 180,
             by_effect = {
-                [4] = { effect = 4, seconds = 180 },
-                [5] = { effect = 5, seconds = 180 },
-                [6] = { effect = 6, seconds = 180 },
+                [4] = { effect = 4, seconds = 180, top = 180 },
+                [5] = { effect = 5, seconds = 180, top = 180 },
+                [6] = { effect = 6, seconds = 180, top = 180 },
             },
         },
         [2953] = { effect = 128, seconds = 90 },  -- smouldering_swarm
@@ -3221,7 +3230,7 @@ return {
         [3706] = { effect = 10, seconds = 4 },  -- cross_reaver
         [3712] = { effect = 6, seconds = 60 },  -- dominion_slash
         [3714] = { effect = 10, seconds = 6 },  -- shield_strike
-        [3717] = { effect = 2, seconds = 60 },  -- havoc_spiral
+        [3717] = { effect = 2, seconds = 60, top = 60 },  -- havoc_spiral
         [3720] = { -- amon_drive
             effect = 3,
             seconds = 60,
@@ -3237,7 +3246,7 @@ return {
         [3724] = { effect = 11, seconds = 30 },  -- dragonfall
         [3725] = { effect = 4, seconds = 60 },  -- tachi_kasha
         [3841] = { effect = 5, seconds = 120 },  -- dust_cloud_jugpet
-        [3844] = { effect = 2, seconds = 60 },  -- dream_flower_jugpet
+        [3844] = { effect = 2, seconds = 60, top = 60 },  -- dream_flower_jugpet
         [3845] = { effect = 138, seconds = 120 },  -- wild_oats_jugpet
         [3846] = { effect = 3, seconds = 90 },  -- leaf_dagger_jugpet
         [3847] = { effect = 141, seconds = 180 },  -- scream_jugpet
@@ -3256,7 +3265,7 @@ return {
         [3870] = { effect = 3, seconds = 60 },  -- queasyshroom_jugpet
         [3871] = { effect = 4, seconds = 180 },  -- numbshroom_jugpet
         [3872] = { effect = 8, seconds = 720 },  -- shakeshroom_jugpet
-        [3873] = { effect = 6, seconds = 60 },  -- silence_gas_jugpet
+        [3873] = { effect = 6, seconds = 60, top = 60 },  -- silence_gas_jugpet
         [3874] = { effect = 5, seconds = 90 },  -- dark_spore_jugpet
         [3876] = { effect = 148, seconds = 180 },  -- hi-freq_field_jugpet
         [3878] = { effect = 92, seconds = 540 },  -- rhino_guard_jugpet
@@ -3268,7 +3277,7 @@ return {
         [3886] = { effect = 2, seconds = 30 },  -- soporific_jugpet
         [3887] = { effect = 13, seconds = 180 },  -- gloeosuccus_jugpet
         [3888] = { effect = 4, seconds = 60 },  -- palsy_pollen_jugpet
-        [3890] = { effect = 10, seconds = 10 },  -- numbing_noise_jugpet
+        [3890] = { effect = 10, seconds = 10, top = 10 },  -- numbing_noise_jugpet
         [3893] = { effect = 3, seconds = 180 },  -- toxic_spit_jugpet
         [3896] = { effect = 13, seconds = 120 },  -- filamented_hold_jugpet
         [3898] = { effect = 6, seconds = 60 },  -- chaotic_eye_jugpet
@@ -3297,7 +3306,7 @@ return {
                 [149] = { effect = 149, seconds = 120 },
             },
         },
-        [3916] = { effect = 28, seconds = 15 },  -- jettatura_jugpet
+        [3916] = { effect = 28, seconds = 15, top = 15 },  -- jettatura_jugpet
         [3917] = { -- choke_breath_jugpet
             effect = 4,
             seconds = 30,
@@ -3307,14 +3316,14 @@ return {
             },
         },
         [3918] = { effect = 45, seconds = 180 },  -- fantod_jugpet
-        [3919] = { effect = 149, seconds = 180 },  -- tortoise_stomp_jugpet
-        [3920] = { effect = 93, seconds = 180 },  -- harden_shell_jugpet
+        [3919] = { effect = 149, seconds = 180, top = 180 },  -- tortoise_stomp_jugpet
+        [3920] = { effect = 93, seconds = 180, top = 180 },  -- harden_shell_jugpet
         [3922] = { effect = 10, seconds = 4 },  -- wing_slap_jugpet
         [3924] = { effect = 13, seconds = 120 },  -- intimidate_jugpet
         [3926] = { effect = 93, seconds = 90 },  -- water_wall_jugpet
         [3943] = { effect = 3, seconds = 60 },  -- acid_spray_jugpet
         [3944] = { effect = 13, seconds = 90 },  -- spider_web_jugpet
-        [3960] = { effect = 10, seconds = 8 },  -- predatory_glare_jugpet
+        [3960] = { effect = 10, seconds = 8, top = 8 },  -- predatory_glare_jugpet
         [3968] = { -- fire_meeble_warble
             effect = 31,
             seconds = 60,
@@ -3491,6 +3500,13 @@ return {
             success_messages = { 264, 317 },
         },
         [564] = { effect = 37, seconds = 900 },  -- earthen_ward
+        [566] = { -- mountain_buster
+            effect = 11,
+            seconds = 60,
+            top = 60,
+            infer = 'success',
+            success_messages = { 264, 317 },
+        },
         [567] = { effect = 10, seconds = 4, infer = 'success', success_messages = { 264, 317, 379 } },  -- geocrush
         [578] = { effect = 12, seconds = 120, infer = 'success', success_messages = { 264, 317 } },  -- tail_whip
         [580] = { effect = 13 },  -- slowga
@@ -3538,7 +3554,7 @@ return {
             infer = 'success',
             success_messages = { 185, 264, 379 },
         },
-        [676] = { effect = 2, seconds = 60 },  -- dream_flower
+        [676] = { effect = 2, seconds = 60, top = 60 },  -- dream_flower
         [677] = { effect = 138, seconds = 120, infer = 'success', success_messages = { 185, 264 } },  -- wild_oats
         [678] = { effect = 3, seconds = 90, infer = 'success', success_messages = { 185, 264 } },  -- leaf_dagger
         [679] = { effect = 141, seconds = 180 },  -- scream
@@ -3565,6 +3581,7 @@ return {
         [705] = { -- silence_gas
             effect = 6,
             seconds = 60,
+            top = 60,
             infer = 'success',
             success_messages = { 185, 264, 747 },
         },
@@ -3584,7 +3601,7 @@ return {
         [718] = { effect = 2, seconds = 30 },  -- soporific
         [719] = { effect = 13, seconds = 180 },  -- gloeosuccus
         [720] = { effect = 4, seconds = 60 },  -- palsy_pollen
-        [722] = { effect = 10, seconds = 10 },  -- numbing_noise
+        [722] = { effect = 10, seconds = 10, top = 10 },  -- numbing_noise
         [725] = { effect = 3, seconds = 180 },  -- toxic_spit
         [729] = { effect = 13, seconds = 120 },  -- filamented_hold
         [730] = { effect = 6, seconds = 60 },  -- chaotic_eye
@@ -3627,7 +3644,7 @@ return {
                 [149] = { effect = 149, seconds = 120, infer = 'success', success_messages = { 185, 264, 379 } },
             },
         },
-        [750] = { effect = 28, seconds = 15 },  -- jettatura
+        [750] = { effect = 28, seconds = 15, top = 15 },  -- jettatura
         [751] = { -- choke_breath
             effect = 4,
             seconds = 30,
@@ -3642,15 +3659,16 @@ return {
         [753] = { -- tortoise_stomp
             effect = 149,
             seconds = 180,
+            top = 180,
             infer = 'success',
             success_messages = { 185, 264 },
         },
-        [754] = { effect = 93, seconds = 180 },  -- harden_shell
+        [754] = { effect = 93, seconds = 180, top = 180 },  -- harden_shell
         [756] = { effect = 10, seconds = 4, infer = 'success', success_messages = { 185, 264 } },  -- wing_slap
         [758] = { effect = 13, seconds = 120 },  -- intimidate
         [760] = { effect = 93, seconds = 90 },  -- water_wall
         [790] = { effect = 91, seconds = 120 },  -- frenzied_rage
-        [796] = { effect = 10, seconds = 8 },  -- predatory_glare
+        [796] = { effect = 10, seconds = 8, top = 8 },  -- predatory_glare
         [960] = { -- clarsach_call
             effect = 91,
             seconds = 180,
@@ -3678,7 +3696,7 @@ return {
         },
         [3842] = {  },  -- whirl_claws
         [3843] = {  },  -- head_butt
-        [3844] = { effect = 2, seconds = 60 },  -- dream_flower
+        [3844] = { effect = 2, seconds = 60, top = 60 },  -- dream_flower
         [3845] = { effect = 138, seconds = 120, infer = 'success', success_messages = { 185, 264 } },  -- wild_oats
         [3846] = { effect = 3, seconds = 90, infer = 'success', success_messages = { 185, 264 } },  -- leaf_dagger
         [3847] = { effect = 141, seconds = 180 },  -- scream
@@ -3715,6 +3733,7 @@ return {
         [3873] = { -- silence_gas
             effect = 6,
             seconds = 60,
+            top = 60,
             infer = 'success',
             success_messages = { 185, 264, 747 },
         },
@@ -3739,7 +3758,7 @@ return {
         [3887] = { effect = 13, seconds = 180 },  -- gloeosuccus
         [3888] = { effect = 4, seconds = 60 },  -- palsy_pollen
         [3889] = {  },  -- geist_wall
-        [3890] = { effect = 10, seconds = 10 },  -- numbing_noise
+        [3890] = { effect = 10, seconds = 10, top = 10 },  -- numbing_noise
         [3891] = {  },  -- nimble_snap
         [3892] = {  },  -- cyclotail
         [3893] = { effect = 3, seconds = 180 },  -- toxic_spit
@@ -3793,7 +3812,7 @@ return {
             },
         },
         [3915] = {  },  -- back_heel
-        [3916] = { effect = 28, seconds = 15 },  -- jettatura
+        [3916] = { effect = 28, seconds = 15, top = 15 },  -- jettatura
         [3917] = { -- choke_breath
             effect = 4,
             seconds = 30,
@@ -3808,10 +3827,11 @@ return {
         [3919] = { -- tortoise_stomp
             effect = 149,
             seconds = 180,
+            top = 180,
             infer = 'success',
             success_messages = { 185, 264 },
         },
-        [3920] = { effect = 93, seconds = 180 },  -- harden_shell
+        [3920] = { effect = 93, seconds = 180, top = 180 },  -- harden_shell
         [3921] = {  },  -- aqua_breath
         [3922] = { effect = 10, seconds = 4, infer = 'success', success_messages = { 185, 264 } },  -- wing_slap
         [3923] = {  },  -- beak_lunge
@@ -3848,7 +3868,7 @@ return {
         [3957] = {  },  -- fluid_spread
         [3958] = {  },  -- digest
         [3959] = {  },  -- crossthrash
-        [3960] = { effect = 10, seconds = 8 },  -- predatory_glare
+        [3960] = { effect = 10, seconds = 8, top = 8 },  -- predatory_glare
         [3961] = {  },  -- hoof_volley
         [3962] = {  },  -- nihility_song
     },
@@ -3983,13 +4003,26 @@ return {
             success_messages = { 185, 264 },
         },
         [302] = { effect = 138, seconds = 120, infer = 'success', success_messages = { 185, 264 } },  -- wild_oats
-        [305] = { effect = 3, seconds = 180, infer = 'success', success_messages = { 185, 264 } },  -- leaf_dagger
-        [310] = { effect = 3, seconds = 120, infer = 'success', success_messages = { 185, 264 } },  -- queasyshroom
+        [305] = { -- leaf_dagger
+            effect = 3,
+            seconds = 180,
+            top = 180,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
+        [310] = { -- queasyshroom
+            effect = 3,
+            seconds = 120,
+            top = 120,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
         [311] = { effect = 4, seconds = 180, infer = 'success', success_messages = { 185, 264 } },  -- numbshroom
         [312] = { effect = 8, seconds = 720, infer = 'success', success_messages = { 185, 264 } },  -- shakeshroom
         [314] = { -- silence_gas
             effect = 6,
             seconds = 60,
+            top = 60,
             infer = 'success',
             success_messages = { 185, 264, 747 },
         },
@@ -4017,6 +4050,7 @@ return {
         [320] = { -- sweet_breath
             effect = 2,
             seconds = 60,
+            top = 60,
             infer = 'success',
             success_messages = { 185, 264, 747 },
         },
@@ -4025,12 +4059,14 @@ return {
         [345] = { -- poison_breath_crawler
             effect = 3,
             seconds = 300,
+            top = 300,
             infer = 'success',
             success_messages = { 185, 264, 747 },
         },
         [348] = { -- numbing_breath
             effect = 4,
             seconds = 180,
+            top = 180,
             infer = 'success',
             success_messages = { 185, 264, 747 },
         },
@@ -4054,6 +4090,7 @@ return {
         [371] = { -- plague_breath
             effect = 3,
             seconds = 120,
+            top = 120,
             infer = 'success',
             success_messages = { 185, 264, 747 },
         },
@@ -4166,6 +4203,7 @@ return {
         [484] = { -- black_cloud
             effect = 5,
             seconds = 480,
+            top = 480,
             infer = 'success',
             success_messages = { 185, 264, 379 },
         },
@@ -4192,7 +4230,13 @@ return {
         [498] = { effect = 137, seconds = 90, infer = 'success', success_messages = { 185, 264 } },  -- triclip
         [500] = { effect = 3, seconds = 30, infer = 'success', success_messages = { 185, 264 } },  -- mow
         [506] = { effect = 4, seconds = 120, infer = 'success', success_messages = { 185, 264 } },  -- palsynyxis
-        [514] = { effect = 10, seconds = 10, infer = 'success', success_messages = { 185, 264 } },  -- whirl_of_rage
+        [514] = { -- whirl_of_rage
+            effect = 10,
+            seconds = 10,
+            top = 10,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
         [523] = { -- mysterious_light
             effect = 12,
             seconds = 120,
@@ -4209,6 +4253,7 @@ return {
         [535] = { -- blitzstrahl
             effect = 10,
             seconds = 15,
+            top = 15,
             infer = 'success',
             success_messages = { 185, 264, 379 },
         },
@@ -4228,6 +4273,7 @@ return {
         [560] = { -- hecatomb_wave
             effect = 5,
             seconds = 120,
+            top = 120,
             infer = 'success',
             success_messages = { 185, 264, 747 },
         },
@@ -4249,8 +4295,20 @@ return {
         },
         [581] = { effect = 10, seconds = 4, infer = 'success', success_messages = { 185, 264 } },  -- blow
         [583] = { effect = 11, seconds = 60, infer = 'success', success_messages = { 185, 264 } },  -- beatdown
-        [605] = { effect = 10, seconds = 10, infer = 'success', success_messages = { 185, 264 } },  -- aerial_wheel
-        [607] = { effect = 11, seconds = 60, infer = 'success', success_messages = { 185, 264 } },  -- slam_dunk
+        [605] = { -- aerial_wheel
+            effect = 10,
+            seconds = 10,
+            top = 10,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
+        [607] = { -- slam_dunk
+            effect = 11,
+            seconds = 60,
+            top = 60,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
         [609] = { -- battle_dance
             effect = 137,
             seconds = 180,
@@ -4260,16 +4318,36 @@ return {
         [612] = { -- head_butt_quadav
             effect = 10,
             seconds = 10,
+            top = 10,
             infer = 'success',
             success_messages = { 185, 264 },
         },
-        [613] = { effect = 10, seconds = 10, infer = 'success', success_messages = { 185, 264 } },  -- shell_bash
+        [613] = { -- shell_bash
+            effect = 10,
+            seconds = 10,
+            top = 10,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
         [617] = { effect = 3, seconds = 45, infer = 'success', success_messages = { 185, 264 } },  -- feather_storm
-        [618] = { effect = 10, seconds = 10, infer = 'success', success_messages = { 185, 264 } },  -- double_kick
-        [620] = { effect = 10, seconds = 10, infer = 'success', success_messages = { 185, 264 } },  -- sweep
+        [618] = { -- double_kick
+            effect = 10,
+            seconds = 10,
+            top = 10,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
+        [620] = { -- sweep
+            effect = 10,
+            seconds = 10,
+            top = 10,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
         [629] = { -- thunderbolt_behemoth
             effect = 10,
             seconds = 14,
+            top = 14,
             infer = 'success',
             success_messages = { 185, 264, 379 },
         },
@@ -4283,6 +4361,7 @@ return {
         [643] = { -- poison_breath_dragon_1
             effect = 3,
             seconds = 180,
+            top = 180,
             infer = 'success',
             success_messages = { 185, 264, 747 },
         },
@@ -4309,6 +4388,7 @@ return {
         [677] = { -- thunder_break
             effect = 10,
             seconds = 20,
+            top = 20,
             infer = 'success',
             success_messages = { 185, 264, 379 },
         },
@@ -4318,6 +4398,7 @@ return {
         [723] = { -- earthbreaker
             effect = 10,
             seconds = 15,
+            top = 15,
             infer = 'success',
             success_messages = { 185, 264, 379 },
         },
@@ -4339,6 +4420,7 @@ return {
         [728] = { -- sweet_breath
             effect = 2,
             seconds = 60,
+            top = 60,
             infer = 'success',
             success_messages = { 185, 264, 747 },
         },
@@ -4348,7 +4430,13 @@ return {
             infer = 'success',
             success_messages = { 185, 264, 379 },
         },
-        [780] = { effect = 10, seconds = 10, infer = 'success', success_messages = { 185, 264 } },  -- spinning_fin
+        [780] = { -- spinning_fin
+            effect = 10,
+            seconds = 10,
+            top = 10,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
         [786] = { -- lateral_slash
             effect = 149,
             seconds = 30,
@@ -4369,8 +4457,20 @@ return {
             success_messages = { 185, 264, 747 },
         },
         [795] = { effect = 7, seconds = 15, infer = 'success', success_messages = { 185, 264 } },  -- sand_trap
-        [798] = { effect = 11, seconds = 60, infer = 'success', success_messages = { 185, 264 } },  -- tail_swing
-        [799] = { effect = 11, seconds = 60, infer = 'success', success_messages = { 185, 264 } },  -- tail_smash
+        [798] = { -- tail_swing
+            effect = 11,
+            seconds = 60,
+            top = 60,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
+        [799] = { -- tail_smash
+            effect = 11,
+            seconds = 60,
+            top = 60,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
         [802] = { -- great_sandstorm
             effect = 5,
             seconds = 180,
@@ -4386,12 +4486,14 @@ return {
         [805] = { -- head_butt_turtle
             effect = 146,
             seconds = 180,
+            top = 180,
             infer = 'success',
             success_messages = { 185, 264 },
         },
         [806] = { -- tortoise_stomp
             effect = 149,
             seconds = 180,
+            top = 180,
             infer = 'success',
             success_messages = { 185, 264 },
         },
@@ -4467,7 +4569,13 @@ return {
             },
         },
         [931] = { effect = 10, seconds = 4, infer = 'success', success_messages = { 185, 264 } },  -- cross_reaver
-        [932] = { effect = 2, seconds = 60, infer = 'success', success_messages = { 185, 264 } },  -- havoc_spiral
+        [932] = { -- havoc_spiral
+            effect = 2,
+            seconds = 60,
+            top = 60,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
         [933] = { effect = 6, seconds = 60, infer = 'success', success_messages = { 185, 264 } },  -- dominion_slash
         [934] = { effect = 10, seconds = 6, infer = 'success', success_messages = { 185, 264 } },  -- shield_strike
         [935] = { -- amon_drive
@@ -4568,8 +4676,20 @@ return {
             infer = 'success',
             success_messages = { 185, 264, 379 },
         },
-        [1057] = { effect = 10, seconds = 10, infer = 'success', success_messages = { 185, 264 } },  -- aerial_wheel
-        [1059] = { effect = 11, seconds = 60, infer = 'success', success_messages = { 185, 264 } },  -- slam_dunk
+        [1057] = { -- aerial_wheel
+            effect = 10,
+            seconds = 10,
+            top = 10,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
+        [1059] = { -- slam_dunk
+            effect = 11,
+            seconds = 60,
+            top = 60,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
         [1061] = { -- battle_dance
             effect = 137,
             seconds = 180,
@@ -4577,8 +4697,20 @@ return {
             success_messages = { 185, 264 },
         },
         [1068] = { effect = 3, seconds = 45, infer = 'success', success_messages = { 185, 264 } },  -- feather_storm
-        [1069] = { effect = 10, seconds = 10, infer = 'success', success_messages = { 185, 264 } },  -- double_kick
-        [1071] = { effect = 10, seconds = 10, infer = 'success', success_messages = { 185, 264 } },  -- sweep
+        [1069] = { -- double_kick
+            effect = 10,
+            seconds = 10,
+            top = 10,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
+        [1071] = { -- sweep
+            effect = 10,
+            seconds = 10,
+            top = 10,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
         [1074] = { -- the_wrath_of_gudha
             effect = 12,
             seconds = 60,
@@ -4588,10 +4720,17 @@ return {
         [1076] = { -- head_butt_quadav
             effect = 10,
             seconds = 10,
+            top = 10,
             infer = 'success',
             success_messages = { 185, 264 },
         },
-        [1077] = { effect = 10, seconds = 10, infer = 'success', success_messages = { 185, 264 } },  -- shell_bash
+        [1077] = { -- shell_bash
+            effect = 10,
+            seconds = 10,
+            top = 10,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
         [1080] = { -- the_wrath_of_gudha
             effect = 12,
             seconds = 60,
@@ -4601,11 +4740,41 @@ return {
         [1081] = { effect = 10, seconds = 4, infer = 'success', success_messages = { 185, 264 } },  -- frypan
         [1092] = { effect = 10, seconds = 4, infer = 'success', success_messages = { 185, 264 } },  -- frypan
         [1100] = { effect = 12, seconds = 90, infer = 'success', success_messages = { 185, 264 } },  -- dice_gravity
-        [1102] = { effect = 10, seconds = 15, infer = 'success', success_messages = { 185, 264 } },  -- dice_stun
-        [1110] = { effect = 10, seconds = 10, infer = 'success', success_messages = { 185, 264 } },  -- seismostomp
-        [1112] = { effect = 10, seconds = 10, infer = 'success', success_messages = { 185, 264 } },  -- seismostomp
-        [1114] = { effect = 10, seconds = 10, infer = 'success', success_messages = { 185, 264 } },  -- seismostomp
-        [1116] = { effect = 10, seconds = 10, infer = 'success', success_messages = { 185, 264 } },  -- seismostomp
+        [1102] = { -- dice_stun
+            effect = 10,
+            seconds = 15,
+            top = 15,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
+        [1110] = { -- seismostomp
+            effect = 10,
+            seconds = 10,
+            top = 10,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
+        [1112] = { -- seismostomp
+            effect = 10,
+            seconds = 10,
+            top = 10,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
+        [1114] = { -- seismostomp
+            effect = 10,
+            seconds = 10,
+            top = 10,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
+        [1116] = { -- seismostomp
+            effect = 10,
+            seconds = 10,
+            top = 10,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
         [1127] = { -- dynamic_implosion
             effect = 28,
             seconds = 30,
@@ -4646,13 +4815,21 @@ return {
         [1146] = { -- hecatomb_wave
             effect = 5,
             seconds = 120,
+            top = 120,
             infer = 'success',
             success_messages = { 185, 264, 747 },
         },
-        [1148] = { effect = 10, seconds = 15, infer = 'success', success_messages = { 185, 264 } },  -- condemnation
+        [1148] = { -- condemnation
+            effect = 10,
+            seconds = 15,
+            top = 15,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
         [1152] = { -- hecatomb_wave_ra
             effect = 5,
             seconds = 120,
+            top = 120,
             infer = 'success',
             success_messages = { 185, 264, 747 },
         },
@@ -4679,6 +4856,7 @@ return {
         [1161] = { -- damnation_dive
             effect = 10,
             seconds = 15,
+            top = 15,
             infer = 'success',
             success_messages = { 185, 264 },
         },
@@ -4692,6 +4870,7 @@ return {
         [1179] = { -- poison_breath_dragon_2
             effect = 3,
             seconds = 180,
+            top = 180,
             infer = 'success',
             success_messages = { 185, 264, 747 },
         },
@@ -4858,12 +5037,14 @@ return {
         [1349] = { -- mantle_pierce
             effect = 12,
             seconds = 45,
+            top = 45,
             infer = 'success',
             success_messages = { 185, 264 },
         },
         [1353] = { -- aerial_collision
             effect = 149,
             seconds = 75,
+            top = 75,
             infer = 'success',
             success_messages = { 185, 264 },
         },
@@ -4884,14 +5065,26 @@ return {
                 [12] = { effect = 12, seconds = 120, infer = 'success', success_messages = { 185, 264 } },
             },
         },
-        [1365] = { effect = 4, seconds = 60, infer = 'success', success_messages = { 185, 264 } },  -- tail_thrust
+        [1365] = { -- tail_thrust
+            effect = 4,
+            seconds = 60,
+            top = 60,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
         [1370] = { -- vitriolic_barrage
             effect = 3,
             seconds = 180,
             infer = 'success',
             success_messages = { 185, 264 },
         },
-        [1371] = { effect = 11, seconds = 90, infer = 'success', success_messages = { 185, 264 } },  -- primal_drill
+        [1371] = { -- primal_drill
+            effect = 11,
+            seconds = 90,
+            top = 90,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
         [1372] = { -- concussive_oscillation
             effect = 12,
             seconds = 120,
@@ -4904,7 +5097,13 @@ return {
             infer = 'success',
             success_messages = { 185, 264, 379 },
         },
-        [1378] = { effect = 13, seconds = 60, infer = 'success', success_messages = { 185, 264 } },  -- wing_thrust
+        [1378] = { -- wing_thrust
+            effect = 13,
+            seconds = 60,
+            top = 60,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
         [1379] = { -- auroral_wind
             effect = 6,
             seconds = 120,
@@ -4914,16 +5113,18 @@ return {
         [1380] = { -- impact_stream
             effect = 10,
             seconds = 10,
+            top = 10,
             infer = 'success',
             success_messages = { 185, 264, 379 },
             by_effect = {
-                [10] = { effect = 10, seconds = 10, infer = 'success', success_messages = { 185, 264, 379 } },
+                [10] = { effect = 10, seconds = 10, top = 10, infer = 'success', success_messages = { 185, 264, 379 } },
                 [149] = { effect = 149, seconds = 60, infer = 'success', success_messages = { 185, 264, 379 } },
             },
         },
         [1383] = { -- glacier_splitter
             effect = 4,
             seconds = 60,
+            top = 60,
             infer = 'success',
             success_messages = { 185, 264 },
         },
@@ -4931,12 +5132,14 @@ return {
         [1385] = { -- biotic_boomerang
             effect = 31,
             seconds = 60,
+            top = 60,
             infer = 'success',
             success_messages = { 185, 264 },
         },
         [1386] = { -- medusa_javelin
             effect = 7,
             seconds = 60,
+            top = 60,
             infer = 'success',
             success_messages = { 185, 264 },
         },
@@ -4975,18 +5178,21 @@ return {
         [1445] = { -- damnation_dive
             effect = 10,
             seconds = 15,
+            top = 15,
             infer = 'success',
             success_messages = { 185, 264 },
         },
         [1449] = { -- stupor_spores
             effect = 2,
             seconds = 60,
+            top = 60,
             infer = 'success',
             success_messages = { 185, 264, 379 },
         },
         [1465] = { -- optic_induration
             effect = 7,
             seconds = 60,
+            top = 60,
             infer = 'success',
             success_messages = { 185, 264 },
         },
@@ -5005,12 +5211,14 @@ return {
         [1468] = { -- reactor_overheat
             effect = 31,
             seconds = 60,
+            top = 60,
             infer = 'success',
             success_messages = { 185, 264, 379 },
         },
         [1469] = { -- reactor_overload
             effect = 6,
             seconds = 60,
+            top = 60,
             infer = 'success',
             success_messages = { 185, 264, 379 },
         },
@@ -5125,12 +5333,14 @@ return {
         [1562] = { -- stomping_dynamis
             effect = 10,
             seconds = 10,
+            top = 10,
             infer = 'success',
             success_messages = { 185, 264 },
         },
         [1568] = { -- dust_cloud_dynamis
             effect = 5,
             seconds = 60,
+            top = 60,
             infer = 'success',
             success_messages = { 185, 264, 379 },
         },
@@ -5158,6 +5368,7 @@ return {
         [1580] = { -- damnation_dive_nm
             effect = 10,
             seconds = 15,
+            top = 15,
             infer = 'success',
             success_messages = { 185, 264 },
         },
@@ -5167,7 +5378,13 @@ return {
             infer = 'success',
             success_messages = { 185, 264 },
         },
-        [1587] = { effect = 3, seconds = 180, infer = 'success', success_messages = { 185, 264 } },  -- leaf_dagger
+        [1587] = { -- leaf_dagger
+            effect = 3,
+            seconds = 180,
+            top = 180,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
         [1589] = { -- bubble_shower_dynamis
             effect = 136,
             seconds = 180,
@@ -5185,6 +5402,7 @@ return {
         [1615] = { -- soporific_dynamis
             effect = 2,
             seconds = 45,
+            top = 45,
             infer = 'success',
             success_messages = { 185, 264, 379 },
         },
@@ -5199,6 +5417,7 @@ return {
         [1623] = { -- venom_dynamis
             effect = 3,
             seconds = 120,
+            top = 120,
             infer = 'success',
             success_messages = { 185, 264, 379 },
         },
@@ -5227,6 +5446,7 @@ return {
         [1638] = { -- lightning_roar_dynamis
             effect = 10,
             seconds = 15,
+            top = 15,
             infer = 'success',
             success_messages = { 185, 264, 379 },
         },
@@ -5255,6 +5475,7 @@ return {
         [1651] = { -- thunder_break
             effect = 10,
             seconds = 20,
+            top = 20,
             infer = 'success',
             success_messages = { 185, 264, 379 },
         },
@@ -5292,6 +5513,7 @@ return {
         [1671] = { -- ink_jet_dynamis
             effect = 5,
             seconds = 120,
+            top = 120,
             infer = 'success',
             success_messages = { 185, 264, 379 },
         },
@@ -5322,6 +5544,7 @@ return {
         [1686] = { -- thunderbolt_dynamis
             effect = 10,
             seconds = 15,
+            top = 15,
             infer = 'success',
             success_messages = { 185, 264, 747 },
         },
@@ -5329,12 +5552,14 @@ return {
         [1688] = { -- scythe_tail_dynamis
             effect = 10,
             seconds = 5,
+            top = 5,
             infer = 'success',
             success_messages = { 185, 264 },
         },
         [1697] = { -- seaspray
             effect = 13,
             seconds = 60,
+            top = 60,
             infer = 'success',
             success_messages = { 185, 264, 747 },
         },
@@ -5482,6 +5707,7 @@ return {
         [2023] = { -- thunderstrike
             effect = 10,
             seconds = 10,
+            top = 10,
             infer = 'success',
             success_messages = { 185, 264, 379 },
         },
@@ -5514,7 +5740,7 @@ return {
             success_messages = { 185, 264, 379 },
             by_effect = {
                 [4] = { effect = 4, seconds = 60, infer = 'success', success_messages = { 185, 264, 379 } },
-                [10] = { effect = 10, seconds = 10, infer = 'success', success_messages = { 185, 264, 379 } },
+                [10] = { effect = 10, seconds = 10, top = 10, infer = 'success', success_messages = { 185, 264, 379 } },
             },
         },
         [2032] = { effect = 11, seconds = 30, infer = 'success', success_messages = { 185, 264 } },  -- roller_chain
@@ -5678,8 +5904,8 @@ return {
             infer = 'success',
             success_messages = { 185, 264, 379 },
         },
-        [2329] = { effect = 11, seconds = 15, infer = 'damage' },  -- di_horn_attack
-        [2330] = { effect = 12, seconds = 15, infer = 'damage' },  -- di_bite_attack
+        [2329] = { effect = 11, seconds = 15, top = 15, infer = 'damage' },  -- di_horn_attack
+        [2330] = { effect = 12, seconds = 15, top = 15, infer = 'damage' },  -- di_bite_attack
         [2334] = { -- wrath_of_zeus
             effect = 6,
             seconds = 90,
@@ -5840,6 +6066,8 @@ return {
             infer = 'success',
             success_messages = { 185, 264 },
         },
+        [2920] = { effect = 10, seconds = 10, top = 10, infer = 'damage' },  -- yztarg_skillattack_02
+        [2921] = { effect = 149, seconds = 60, infer = 'damage' },  -- yztarg_skillattack_03
         [2922] = { -- soulshattering_roar
             effect = 28,
             seconds = 30,
@@ -6045,7 +6273,13 @@ return {
             success_messages = { 185, 264 },
         },
         [3714] = { effect = 10, seconds = 6, infer = 'success', success_messages = { 185, 264 } },  -- shield_strike
-        [3717] = { effect = 2, seconds = 60, infer = 'success', success_messages = { 185, 264 } },  -- havoc_spiral
+        [3717] = { -- havoc_spiral
+            effect = 2,
+            seconds = 60,
+            top = 60,
+            infer = 'success',
+            success_messages = { 185, 264 },
+        },
         [3720] = { -- amon_drive
             effect = 3,
             seconds = 60,
@@ -6124,6 +6358,7 @@ return {
         [3873] = { -- silence_gas_jugpet
             effect = 6,
             seconds = 60,
+            top = 60,
             infer = 'success',
             success_messages = { 185, 264, 747 },
         },
@@ -6214,6 +6449,7 @@ return {
         [3919] = { -- tortoise_stomp_jugpet
             effect = 149,
             seconds = 180,
+            top = 180,
             infer = 'success',
             success_messages = { 185, 264 },
         },
@@ -6311,16 +6547,16 @@ return {
         [5261] = { -- bottle_of_psychoanima
             effect = 22,
             seconds = 32,
+            top = 32,
             infer = 'success',
             success_messages = { 0 },
-            top = 32,
         },
         [5262] = { -- bottle_of_hysteroanima
             effect = 804,
             seconds = 32,
+            top = 32,
             infer = 'success',
             success_messages = { 0 },
-            top = 32,
         },
         [5268] = { effect = 16, seconds = 60, infer = 'success', success_messages = { 0 } },  -- ccb_polymer_pump
     },

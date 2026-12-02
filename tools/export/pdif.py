@@ -9,7 +9,7 @@ PHYSICAL = 'scripts/combat/physical_utilities.lua'
 ERA = 'modules/era/lua/combat/pdif_caps.lua'
 LEVEL = 'scripts/data/level_correction.lua'
 NATIVE = 'src/map/entities/battle_entity.cpp'
-SOURCE_GUARD = '3577b4d1bb2e0ada1137c0b0b547f774e0f3f71097447702907606a77a8f45ce'
+SOURCE_GUARD = 'a880f28442edb984201a01979678e670965921c376d5bd3bf7c95adc09dd4203'
 
 
 def source_digest(tree):

@@ -41,6 +41,24 @@ target:addStatusEffect(xi.effect.POISON, { power = 1, duration = 30, tick = 3 })
         result = effects.move_effects(text, {'SLOW': 13, 'POISON': 3, 'NONE': 255}, 'test.lua')
         self.assertEqual(result, {13: {'effect': 13, 'seconds': 120}, 3: {'effect': 3, 'seconds': 30}})
 
+    def test_random_move_durations_keep_their_upper_marker(self):
+        cases = [
+            ('mountain_buster', 11, 60, "local effectTable = { [1] = { effectId = xi.effect.BIND, "
+             "power = 1, duration = math.randomInt(13, 60) } }\n"
+             "xi.combat.action.executeMobskillStatusEffect(pet, target, skill, effectTable)"),
+            ('yztarg_skillattack_02', 10, 10, "xi.mobskills.mobStatusEffectMove(mob, target, xi.effect.STUN, "
+             "1, 0, math.randomInt(5, 10))"),
+            ('local_duration', 11, 60, "local duration = math.randomInt(13, 60)\n"
+             "target:addStatusEffect(xi.effect.BIND, { power = 1, duration = duration })"),
+        ]
+        for name, effect, maximum, text in cases:
+            with self.subTest(move=name):
+                self.assertEqual(effects.move_effects(text, {'BIND': 11, 'STUN': 10, 'NONE': 0}, name + '.lua'),
+                                 {effect: {'effect': effect, 'seconds': maximum, 'top': maximum}})
+        fixed = 'xi.mobskills.mobStatusEffectMove(mob, target, xi.effect.DEFENSE_DOWN, 20, 0, 60)'
+        self.assertEqual(effects.move_effects(fixed, {'DEFENSE_DOWN': 149, 'NONE': 0}, 'yztarg_skillattack_03.lua'),
+                         {149: {'effect': 149, 'seconds': 60}})
+
     def test_unknown_move_duration_keeps_effect(self):
         text = 'mob:addStatusEffect(xi.effect.DEFENSE_BOOST, { power = 20, duration = mob:getMainLvl() })'
         self.assertEqual(effects.move_effects(text, {'DEFENSE_BOOST': 91, 'NONE': 255}, 'test.lua'),
@@ -183,6 +201,17 @@ class PhoenixTests(unittest.TestCase):
     def test_loaded_phoenix_mob_overrides(self):
         for number, seconds in [(305, 180), (310, 120), (345, 300), (371, 120)]:
             self.assertEqual(self.data['skills'][number]['seconds'], seconds)
+
+    def test_random_moves_keep_their_source_maximum(self):
+        for section, number, effect, maximum in [('pacts', 566, 11, 60), ('skills', 2920, 10, 10),
+                                                 ('charmed_skills', 2920, 10, 10)]:
+            with self.subTest(section=section, action=number):
+                row = self.data[section][number]
+                self.assertEqual((row['effect'], row['seconds'], row['top']), (effect, maximum, maximum))
+        for section in ('skills', 'charmed_skills'):
+            row = self.data[section][2921]
+            self.assertEqual((row['effect'], row['seconds']), (149, 60))
+            self.assertNotIn('top', row)
 
     def test_era_jugpet_duration_and_gaze_forwarding(self):
         for number, effect, seconds in [(673, 5, 120), (676, 2, 60), (678, 3, 90),

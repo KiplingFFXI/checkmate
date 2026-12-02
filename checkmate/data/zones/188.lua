@@ -1,5 +1,5 @@
 -- Dynamis-Jeuno (zone 188).
--- Built by tools\export_data.py from phoenix/live 9785020970.
+-- Built by tools\export_data.py from phoenix/live bad97fd681.
 -- It assumes RESTRICT_CONTENT on, rotz cop toau on, the rest off.
 -- Don't edit this file by hand.
 -- Identical tables are shared within this file.
@@ -14,7 +14,7 @@ danger[7] = { kind = 'attack', id = 0, name = 'Normal attacks', summary = 'Norma
 danger[8] = { danger[7] };
 danger[9] = { value = 'Normal attacks: HP drain', notes = danger[5], entries = danger[8], coverage = 'partial', incomplete = true, reasons = danger[2], general_notes = danger[3] };
 return {
-    built   = 'phoenix/live 9785020970',
+    built   = 'phoenix/live bad97fd681',
     content = 'RESTRICT_CONTENT on, rotz cop toau on, the rest off',
     -- Each list of link names by how they link, written once. A row's links is the number of its list.
     link_lists = {
@@ -612,7 +612,7 @@ return {
             nm     = true,
             job    = 'whm/whm',
             levels = {
-                [65] = { acc = 264, eva = 233, agi = 80, int = 80, mnd = 102, chr = 90, dex = 74, def = 264,
+                [65] = { acc = 264, eva = 233, agi = 80, int = 80, mnd = 102, chr = 90, dex = 74, def = 913,
                          attack_skill = 214 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -655,11 +655,11 @@ return {
             ids    = { 2, 39, 100, 132, 175, 186, 226, 266, 286, 305, 343, 357, 368, 391, 403, 472, 480, 505 },
             nm     = true,
             levels = {
-                [75] = { acc = 326, eva = 312, agi = 101, int = 82, mnd = 82, chr = 89, dex = 101, def = 327,
+                [75] = { acc = 326, eva = 312, agi = 101, int = 82, mnd = 82, chr = 89, dex = 101, def = 372,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 317, agi = 103, int = 82, mnd = 82, chr = 89, dex = 103, def = 331,
+                [76] = { acc = 332, eva = 317, agi = 103, int = 82, mnd = 82, chr = 89, dex = 103, def = 377,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 323, agi = 104, int = 84, mnd = 84, chr = 90, dex = 104, def = 337,
+                [77] = { acc = 338, eva = 323, agi = 104, int = 84, mnd = 84, chr = 90, dex = 104, def = 384,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -690,7 +690,7 @@ return {
                     { 18338, 1 },  -- relic horn
                     { 18344, 1 },  -- relic bow
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15102, 1 },  -- warriors mufflers
                     { 15144, 1 },  -- koga kyahan
                     { 15082, 1 },  -- scouts beret
@@ -731,11 +731,11 @@ return {
             nm     = true,
             job    = 'mnk/mnk',
             levels = {
-                [75] = { acc = 329, eva = 310, agi = 82, int = 76, mnd = 94, chr = 89, dex = 107, def = 327,
+                [75] = { acc = 329, eva = 310, agi = 82, int = 76, mnd = 94, chr = 89, dex = 107, def = 372,
                          attack_skill = 256 },
-                [76] = { acc = 334, eva = 315, agi = 82, int = 77, mnd = 95, chr = 89, dex = 107, def = 331,
+                [76] = { acc = 334, eva = 315, agi = 82, int = 77, mnd = 95, chr = 89, dex = 107, def = 377,
                          attack_skill = 261 },
-                [77] = { acc = 341, eva = 321, agi = 84, int = 78, mnd = 96, chr = 90, dex = 110, def = 337,
+                [77] = { acc = 341, eva = 321, agi = 84, int = 78, mnd = 96, chr = 90, dex = 110, def = 384,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -765,7 +765,7 @@ return {
                     { 18338, 1 },  -- relic horn
                     { 18344, 1 },  -- relic bow
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15102, 1 },  -- warriors mufflers
                     { 15144, 1 },  -- koga kyahan
                     { 15082, 1 },  -- scouts beret
@@ -806,11 +806,11 @@ return {
             nm     = true,
             job    = 'rdm/rdm',
             levels = {
-                [75] = { acc = 323, eva = 297, agi = 89, int = 101, mnd = 101, chr = 94, dex = 94, def = 314,
+                [75] = { acc = 323, eva = 297, agi = 89, int = 101, mnd = 101, chr = 94, dex = 94, def = 357,
                          attack_skill = 256 },
-                [76] = { acc = 328, eva = 302, agi = 89, int = 103, mnd = 103, chr = 95, dex = 95, def = 318,
+                [76] = { acc = 328, eva = 302, agi = 89, int = 103, mnd = 103, chr = 95, dex = 95, def = 362,
                          attack_skill = 261 },
-                [77] = { acc = 334, eva = 307, agi = 90, int = 104, mnd = 104, chr = 96, dex = 96, def = 324,
+                [77] = { acc = 334, eva = 307, agi = 90, int = 104, mnd = 104, chr = 96, dex = 96, def = 369,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -841,7 +841,7 @@ return {
                     { 18338, 1 },  -- relic horn
                     { 18344, 1 },  -- relic bow
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15102, 1 },  -- warriors mufflers
                     { 15144, 1 },  -- koga kyahan
                     { 15082, 1 },  -- scouts beret
@@ -882,11 +882,11 @@ return {
             nm     = true,
             job    = 'brd/brd',
             levels = {
-                [75] = { acc = 323, eva = 294, agi = 82, int = 94, mnd = 94, chr = 107, dex = 94, def = 317,
+                [75] = { acc = 323, eva = 294, agi = 82, int = 94, mnd = 94, chr = 107, dex = 94, def = 361,
                          attack_skill = 256 },
-                [76] = { acc = 328, eva = 299, agi = 82, int = 95, mnd = 95, chr = 107, dex = 95, def = 321,
+                [76] = { acc = 328, eva = 299, agi = 82, int = 95, mnd = 95, chr = 107, dex = 95, def = 365,
                          attack_skill = 261 },
-                [77] = { acc = 334, eva = 304, agi = 84, int = 96, mnd = 96, chr = 110, dex = 96, def = 327,
+                [77] = { acc = 334, eva = 304, agi = 84, int = 96, mnd = 96, chr = 110, dex = 96, def = 372,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -917,7 +917,7 @@ return {
                     { 18338, 1 },  -- relic horn
                     { 18344, 1 },  -- relic bow
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15102, 1 },  -- warriors mufflers
                     { 15144, 1 },  -- koga kyahan
                     { 15082, 1 },  -- scouts beret
@@ -958,11 +958,11 @@ return {
             nm     = true,
             job    = 'drk/drk',
             levels = {
-                [75] = { acc = 326, eva = 309, agi = 94, int = 101, mnd = 76, chr = 76, dex = 101, def = 320,
+                [75] = { acc = 326, eva = 309, agi = 94, int = 101, mnd = 76, chr = 76, dex = 101, def = 364,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 313, agi = 95, int = 103, mnd = 77, chr = 77, dex = 103, def = 325,
+                [76] = { acc = 332, eva = 313, agi = 95, int = 103, mnd = 77, chr = 77, dex = 103, def = 370,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 319, agi = 96, int = 104, mnd = 78, chr = 78, dex = 104, def = 331,
+                [77] = { acc = 338, eva = 319, agi = 96, int = 104, mnd = 78, chr = 78, dex = 104, def = 377,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -993,7 +993,7 @@ return {
                     { 18338, 1 },  -- relic horn
                     { 18344, 1 },  -- relic bow
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15102, 1 },  -- warriors mufflers
                     { 15144, 1 },  -- koga kyahan
                     { 15082, 1 },  -- scouts beret
@@ -1034,11 +1034,11 @@ return {
             nm     = true,
             job    = 'rng/rng',
             levels = {
-                [75] = { acc = 371, eva = 295, agi = 115, int = 89, mnd = 94, chr = 89, dex = 94, def = 317,
+                [75] = { acc = 371, eva = 295, agi = 115, int = 89, mnd = 94, chr = 89, dex = 94, def = 361,
                          attack_skill = 256 },
-                [76] = { acc = 376, eva = 300, agi = 115, int = 89, mnd = 95, chr = 89, dex = 95, def = 321,
+                [76] = { acc = 376, eva = 300, agi = 115, int = 89, mnd = 95, chr = 89, dex = 95, def = 365,
                          attack_skill = 261 },
-                [77] = { acc = 382, eva = 305, agi = 117, int = 90, mnd = 96, chr = 90, dex = 96, def = 327,
+                [77] = { acc = 382, eva = 305, agi = 117, int = 90, mnd = 96, chr = 90, dex = 96, def = 372,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -1069,7 +1069,7 @@ return {
                     { 18338, 1 },  -- relic horn
                     { 18344, 1 },  -- relic bow
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15102, 1 },  -- warriors mufflers
                     { 15144, 1 },  -- koga kyahan
                     { 15082, 1 },  -- scouts beret
@@ -1110,11 +1110,11 @@ return {
             nm     = true,
             job    = 'sam/sam',
             levels = {
-                [75] = { acc = 326, eva = 316, agi = 94, int = 89, mnd = 89, chr = 94, dex = 101, def = 320,
+                [75] = { acc = 326, eva = 316, agi = 94, int = 89, mnd = 89, chr = 94, dex = 101, def = 364,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 321, agi = 95, int = 89, mnd = 89, chr = 95, dex = 103, def = 325,
+                [76] = { acc = 332, eva = 321, agi = 95, int = 89, mnd = 89, chr = 95, dex = 103, def = 370,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 327, agi = 96, int = 90, mnd = 90, chr = 96, dex = 104, def = 331,
+                [77] = { acc = 338, eva = 327, agi = 96, int = 90, mnd = 90, chr = 96, dex = 104, def = 377,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -1145,7 +1145,7 @@ return {
                     { 18338, 1 },  -- relic horn
                     { 18344, 1 },  -- relic bow
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15102, 1 },  -- warriors mufflers
                     { 15144, 1 },  -- koga kyahan
                     { 15082, 1 },  -- scouts beret
@@ -1186,11 +1186,11 @@ return {
             nm     = true,
             job    = 'nin/nin',
             levels = {
-                [75] = { acc = 329, eva = 331, agi = 107, int = 94, mnd = 76, chr = 82, dex = 107, def = 320,
+                [75] = { acc = 329, eva = 331, agi = 107, int = 94, mnd = 76, chr = 82, dex = 107, def = 364,
                          attack_skill = 256 },
-                [76] = { acc = 334, eva = 336, agi = 107, int = 95, mnd = 77, chr = 82, dex = 107, def = 325,
+                [76] = { acc = 334, eva = 336, agi = 107, int = 95, mnd = 77, chr = 82, dex = 107, def = 370,
                          attack_skill = 261 },
-                [77] = { acc = 341, eva = 343, agi = 110, int = 96, mnd = 78, chr = 84, dex = 110, def = 331,
+                [77] = { acc = 341, eva = 343, agi = 110, int = 96, mnd = 78, chr = 84, dex = 110, def = 377,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -1221,7 +1221,7 @@ return {
                     { 18338, 1 },  -- relic horn
                     { 18344, 1 },  -- relic bow
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15102, 1 },  -- warriors mufflers
                     { 15144, 1 },  -- koga kyahan
                     { 15082, 1 },  -- scouts beret
@@ -1262,11 +1262,11 @@ return {
             nm     = true,
             job    = 'bst/bst',
             levels = {
-                [75] = { acc = 326, eva = 303, agi = 82, int = 89, mnd = 89, chr = 115, dex = 101, def = 317,
+                [75] = { acc = 326, eva = 303, agi = 82, int = 89, mnd = 89, chr = 115, dex = 101, def = 361,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 307, agi = 82, int = 89, mnd = 89, chr = 115, dex = 103, def = 321,
+                [76] = { acc = 332, eva = 307, agi = 82, int = 89, mnd = 89, chr = 115, dex = 103, def = 365,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 313, agi = 84, int = 90, mnd = 90, chr = 117, dex = 104, def = 327,
+                [77] = { acc = 338, eva = 313, agi = 84, int = 90, mnd = 90, chr = 117, dex = 104, def = 372,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -1297,7 +1297,7 @@ return {
                     { 18338, 1 },  -- relic horn
                     { 18344, 1 },  -- relic bow
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15102, 1 },  -- warriors mufflers
                     { 15144, 1 },  -- koga kyahan
                     { 15082, 1 },  -- scouts beret
@@ -1375,11 +1375,11 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [75] = { acc = 326, eva = 288, agi = 101, int = 115, mnd = 89, chr = 94, dex = 101, def = 311,
+                [75] = { acc = 326, eva = 288, agi = 101, int = 115, mnd = 89, chr = 94, dex = 101, def = 354,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 294, agi = 103, int = 115, mnd = 89, chr = 95, dex = 103, def = 315,
+                [76] = { acc = 332, eva = 294, agi = 103, int = 115, mnd = 89, chr = 95, dex = 103, def = 359,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 299, agi = 104, int = 117, mnd = 90, chr = 96, dex = 104, def = 321,
+                [77] = { acc = 338, eva = 299, agi = 104, int = 117, mnd = 90, chr = 96, dex = 104, def = 365,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -1409,7 +1409,7 @@ return {
                     { 18338, 1 },  -- relic horn
                     { 18344, 1 },  -- relic bow
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15102, 1 },  -- warriors mufflers
                     { 15144, 1 },  -- koga kyahan
                     { 15082, 1 },  -- scouts beret
@@ -1450,11 +1450,11 @@ return {
             nm     = true,
             job    = 'smn/smn',
             levels = {
-                [75] = { acc = 320, eva = 285, agi = 94, int = 107, mnd = 107, chr = 107, dex = 89, def = 311,
+                [75] = { acc = 320, eva = 285, agi = 94, int = 107, mnd = 107, chr = 107, dex = 89, def = 354,
                          attack_skill = 256 },
-                [76] = { acc = 325, eva = 290, agi = 95, int = 107, mnd = 107, chr = 107, dex = 89, def = 315,
+                [76] = { acc = 325, eva = 290, agi = 95, int = 107, mnd = 107, chr = 107, dex = 89, def = 359,
                          attack_skill = 261 },
-                [77] = { acc = 331, eva = 295, agi = 96, int = 110, mnd = 110, chr = 110, dex = 90, def = 321,
+                [77] = { acc = 331, eva = 295, agi = 96, int = 110, mnd = 110, chr = 110, dex = 90, def = 365,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -1485,7 +1485,7 @@ return {
                     { 18338, 1 },  -- relic horn
                     { 18344, 1 },  -- relic bow
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15102, 1 },  -- warriors mufflers
                     { 15144, 1 },  -- koga kyahan
                     { 15082, 1 },  -- scouts beret
@@ -1559,11 +1559,11 @@ return {
             nm     = true,
             job    = 'drg/drg',
             levels = {
-                [75] = { acc = 345, eva = 316, agi = 94, int = 82, mnd = 89, chr = 101, dex = 94, def = 320,
+                [75] = { acc = 345, eva = 316, agi = 94, int = 82, mnd = 89, chr = 101, dex = 94, def = 364,
                          attack_skill = 256 },
-                [76] = { acc = 350, eva = 321, agi = 95, int = 82, mnd = 89, chr = 103, dex = 95, def = 325,
+                [76] = { acc = 350, eva = 321, agi = 95, int = 82, mnd = 89, chr = 103, dex = 95, def = 370,
                          attack_skill = 261 },
-                [77] = { acc = 356, eva = 327, agi = 96, int = 84, mnd = 90, chr = 104, dex = 96, def = 331,
+                [77] = { acc = 356, eva = 327, agi = 96, int = 84, mnd = 90, chr = 104, dex = 96, def = 377,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -1593,7 +1593,7 @@ return {
                     { 18338, 1 },  -- relic horn
                     { 18344, 1 },  -- relic bow
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15102, 1 },  -- warriors mufflers
                     { 15144, 1 },  -- koga kyahan
                     { 15082, 1 },  -- scouts beret
@@ -1668,11 +1668,11 @@ return {
             nm     = true,
             job    = 'whm/whm',
             levels = {
-                [75] = { acc = 317, eva = 282, agi = 89, int = 89, mnd = 115, chr = 101, dex = 82, def = 317,
+                [75] = { acc = 317, eva = 282, agi = 89, int = 89, mnd = 115, chr = 101, dex = 82, def = 361,
                          attack_skill = 256 },
-                [76] = { acc = 322, eva = 287, agi = 89, int = 89, mnd = 115, chr = 103, dex = 82, def = 321,
+                [76] = { acc = 322, eva = 287, agi = 89, int = 89, mnd = 115, chr = 103, dex = 82, def = 365,
                          attack_skill = 261 },
-                [77] = { acc = 328, eva = 292, agi = 90, int = 90, mnd = 117, chr = 104, dex = 84, def = 327,
+                [77] = { acc = 328, eva = 292, agi = 90, int = 90, mnd = 117, chr = 104, dex = 84, def = 372,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -1702,7 +1702,7 @@ return {
                     { 18338, 1 },  -- relic horn
                     { 18344, 1 },  -- relic bow
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15102, 1 },  -- warriors mufflers
                     { 15144, 1 },  -- koga kyahan
                     { 15082, 1 },  -- scouts beret
@@ -1743,7 +1743,7 @@ return {
             nm     = true,
             job    = 'drk/drk',
             levels = {
-                [80] = { acc = 354, eva = 335, agi = 99, int = 106, mnd = 79, chr = 79, dex = 106, def = 347,
+                [80] = { acc = 354, eva = 335, agi = 99, int = 106, mnd = 79, chr = 79, dex = 106, def = 395,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -1815,11 +1815,11 @@ return {
             nm     = true,
             job    = 'thf/thf',
             levels = {
-                [75] = { acc = 333, eva = 379, agi = 107, int = 101, mnd = 76, chr = 76, dex = 115, def = 317,
+                [75] = { acc = 333, eva = 379, agi = 107, int = 101, mnd = 76, chr = 76, dex = 115, def = 361,
                          attack_skill = 256 },
-                [76] = { acc = 338, eva = 384, agi = 107, int = 103, mnd = 77, chr = 77, dex = 115, def = 321,
+                [76] = { acc = 338, eva = 384, agi = 107, int = 103, mnd = 77, chr = 77, dex = 115, def = 365,
                          attack_skill = 261 },
-                [77] = { acc = 344, eva = 391, agi = 110, int = 104, mnd = 78, chr = 78, dex = 117, def = 327,
+                [77] = { acc = 344, eva = 391, agi = 110, int = 104, mnd = 78, chr = 78, dex = 117, def = 372,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -1850,7 +1850,7 @@ return {
                     { 18338, 1 },  -- relic horn
                     { 18344, 1 },  -- relic bow
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15102, 1 },  -- warriors mufflers
                     { 15144, 1 },  -- koga kyahan
                     { 15082, 1 },  -- scouts beret
@@ -1891,7 +1891,7 @@ return {
             nm     = true,
             job    = 'pld/pld',
             levels = {
-                [80] = { acc = 347, eva = 325, agi = 79, int = 79, mnd = 106, chr = 106, dex = 93, def = 402,
+                [80] = { acc = 347, eva = 325, agi = 79, int = 79, mnd = 106, chr = 106, dex = 93, def = 458,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -1963,7 +1963,7 @@ return {
             nm     = true,
             job    = 'rdm/rdm',
             levels = {
-                [80] = { acc = 350, eva = 323, agi = 93, int = 106, mnd = 106, chr = 99, dex = 99, def = 340,
+                [80] = { acc = 350, eva = 323, agi = 93, int = 106, mnd = 106, chr = 99, dex = 99, def = 387,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -2035,7 +2035,7 @@ return {
             nm     = true,
             job    = 'whm/whm',
             levels = {
-                [80] = { acc = 343, eva = 307, agi = 93, int = 93, mnd = 120, chr = 106, dex = 85, def = 343,
+                [80] = { acc = 343, eva = 307, agi = 93, int = 93, mnd = 120, chr = 106, dex = 85, def = 1186,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -2075,11 +2075,11 @@ return {
             nm     = true,
             job    = 'pld/pld',
             levels = {
-                [75] = { acc = 320, eva = 300, agi = 76, int = 76, mnd = 101, chr = 101, dex = 89, def = 375,
+                [75] = { acc = 320, eva = 300, agi = 76, int = 76, mnd = 101, chr = 101, dex = 89, def = 427,
                          attack_skill = 256 },
-                [76] = { acc = 325, eva = 304, agi = 77, int = 77, mnd = 103, chr = 103, dex = 89, def = 379,
+                [76] = { acc = 325, eva = 304, agi = 77, int = 77, mnd = 103, chr = 103, dex = 89, def = 432,
                          attack_skill = 261 },
-                [77] = { acc = 331, eva = 310, agi = 78, int = 78, mnd = 104, chr = 104, dex = 90, def = 385,
+                [77] = { acc = 331, eva = 310, agi = 78, int = 78, mnd = 104, chr = 104, dex = 90, def = 438,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -2110,7 +2110,7 @@ return {
                     { 18338, 1 },  -- relic horn
                     { 18344, 1 },  -- relic bow
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15102, 1 },  -- warriors mufflers
                     { 15144, 1 },  -- koga kyahan
                     { 15082, 1 },  -- scouts beret
@@ -2150,7 +2150,7 @@ return {
             ids    = { 54 },
             nm     = true,
             levels = {
-                [80] = { acc = 354, eva = 339, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 353,
+                [80] = { acc = 354, eva = 339, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 402,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -2222,7 +2222,7 @@ return {
             nm     = true,
             job    = 'sam/sam',
             levels = {
-                [80] = { acc = 354, eva = 343, agi = 99, int = 93, mnd = 93, chr = 99, dex = 106, def = 347,
+                [80] = { acc = 354, eva = 343, agi = 99, int = 93, mnd = 93, chr = 99, dex = 106, def = 395,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -2294,7 +2294,7 @@ return {
             nm     = true,
             job    = 'mnk/war',
             levels = {
-                [80] = { acc = 356, eva = 340, agi = 92, int = 81, mnd = 94, chr = 93, dex = 110, def = 360,
+                [80] = { acc = 356, eva = 340, agi = 92, int = 81, mnd = 94, chr = 93, dex = 110, def = 410,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -2366,7 +2366,7 @@ return {
             nm     = true,
             job    = 'drg/drg',
             levels = {
-                [80] = { acc = 372, eva = 343, agi = 99, int = 85, mnd = 93, chr = 106, dex = 99, def = 347,
+                [80] = { acc = 372, eva = 343, agi = 99, int = 85, mnd = 93, chr = 106, dex = 99, def = 395,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -2437,7 +2437,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [80] = { acc = 354, eva = 314, agi = 106, int = 120, mnd = 93, chr = 99, dex = 106, def = 336,
+                [80] = { acc = 354, eva = 314, agi = 106, int = 120, mnd = 93, chr = 99, dex = 106, def = 383,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -2508,7 +2508,7 @@ return {
             nm     = true,
             job    = 'smn/smn',
             levels = {
-                [80] = { acc = 347, eva = 310, agi = 99, int = 112, mnd = 112, chr = 112, dex = 93, def = 336,
+                [80] = { acc = 347, eva = 310, agi = 99, int = 112, mnd = 112, chr = 112, dex = 93, def = 383,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -2579,7 +2579,7 @@ return {
             ids    = { 151 },
             nm     = true,
             levels = {
-                [80] = { acc = 354, eva = 339, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 353,
+                [80] = { acc = 354, eva = 339, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 402,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -2651,7 +2651,7 @@ return {
             nm     = true,
             job    = 'pld/pld',
             levels = {
-                [80] = { acc = 347, eva = 325, agi = 79, int = 79, mnd = 106, chr = 106, dex = 93, def = 402,
+                [80] = { acc = 347, eva = 325, agi = 79, int = 79, mnd = 106, chr = 106, dex = 93, def = 458,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -2723,7 +2723,7 @@ return {
             nm     = true,
             job    = 'brd/brd',
             levels = {
-                [80] = { acc = 350, eva = 319, agi = 85, int = 99, mnd = 99, chr = 112, dex = 99, def = 343,
+                [80] = { acc = 350, eva = 319, agi = 85, int = 99, mnd = 99, chr = 112, dex = 99, def = 391,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -2795,7 +2795,7 @@ return {
             nm     = true,
             job    = 'rdm/rdm',
             levels = {
-                [80] = { acc = 350, eva = 323, agi = 93, int = 106, mnd = 106, chr = 99, dex = 99, def = 340,
+                [80] = { acc = 350, eva = 323, agi = 93, int = 106, mnd = 106, chr = 99, dex = 99, def = 387,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -2867,7 +2867,7 @@ return {
             nm     = true,
             job    = 'bst/bst',
             levels = {
-                [80] = { acc = 354, eva = 328, agi = 85, int = 93, mnd = 93, chr = 120, dex = 106, def = 343,
+                [80] = { acc = 354, eva = 328, agi = 85, int = 93, mnd = 93, chr = 120, dex = 106, def = 391,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -2939,7 +2939,7 @@ return {
             nm     = true,
             job    = 'smn/smn',
             levels = {
-                [80] = { acc = 347, eva = 310, agi = 99, int = 112, mnd = 112, chr = 112, dex = 93, def = 336,
+                [80] = { acc = 347, eva = 310, agi = 99, int = 112, mnd = 112, chr = 112, dex = 93, def = 383,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -3011,7 +3011,7 @@ return {
             nm     = true,
             job    = 'thf/thf',
             levels = {
-                [80] = { acc = 361, eva = 407, agi = 112, int = 106, mnd = 79, chr = 79, dex = 120, def = 343,
+                [80] = { acc = 361, eva = 407, agi = 112, int = 106, mnd = 79, chr = 79, dex = 120, def = 391,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -3083,7 +3083,7 @@ return {
             nm     = true,
             job    = 'rng/rng',
             levels = {
-                [80] = { acc = 398, eva = 321, agi = 120, int = 93, mnd = 99, chr = 93, dex = 99, def = 343,
+                [80] = { acc = 398, eva = 321, agi = 120, int = 93, mnd = 99, chr = 93, dex = 99, def = 391,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -3155,7 +3155,7 @@ return {
             nm     = true,
             job    = 'drk/drk',
             levels = {
-                [80] = { acc = 354, eva = 335, agi = 99, int = 106, mnd = 79, chr = 79, dex = 106, def = 347,
+                [80] = { acc = 354, eva = 335, agi = 99, int = 106, mnd = 79, chr = 79, dex = 106, def = 395,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -3227,7 +3227,7 @@ return {
             nm     = true,
             job    = 'sam/sam',
             levels = {
-                [80] = { acc = 354, eva = 343, agi = 99, int = 93, mnd = 93, chr = 99, dex = 106, def = 347,
+                [80] = { acc = 354, eva = 343, agi = 99, int = 93, mnd = 93, chr = 99, dex = 106, def = 395,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -3299,7 +3299,7 @@ return {
             nm     = true,
             job    = 'bst/bst',
             levels = {
-                [80] = { acc = 354, eva = 328, agi = 85, int = 93, mnd = 93, chr = 120, dex = 106, def = 343,
+                [80] = { acc = 354, eva = 328, agi = 85, int = 93, mnd = 93, chr = 120, dex = 106, def = 391,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -3371,7 +3371,7 @@ return {
             nm     = true,
             job    = 'nin/nin',
             levels = {
-                [80] = { acc = 357, eva = 359, agi = 112, int = 99, mnd = 79, chr = 85, dex = 112, def = 347,
+                [80] = { acc = 357, eva = 359, agi = 112, int = 99, mnd = 79, chr = 85, dex = 112, def = 395,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -3442,7 +3442,7 @@ return {
             ids    = { 358 },
             nm     = true,
             levels = {
-                [80] = { acc = 354, eva = 339, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 353,
+                [80] = { acc = 354, eva = 339, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 402,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -3514,7 +3514,7 @@ return {
             nm     = true,
             job    = 'whm/blm',
             levels = {
-                [80] = { acc = 347, eva = 309, agi = 97, int = 102, mnd = 111, chr = 104, dex = 92, def = 341,
+                [80] = { acc = 347, eva = 309, agi = 97, int = 102, mnd = 111, chr = 104, dex = 92, def = 1179,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -3558,7 +3558,7 @@ return {
             nm     = true,
             job    = 'pld/pld',
             levels = {
-                [80] = { acc = 347, eva = 325, agi = 79, int = 79, mnd = 106, chr = 106, dex = 93, def = 402,
+                [80] = { acc = 347, eva = 325, agi = 79, int = 79, mnd = 106, chr = 106, dex = 93, def = 458,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -3630,7 +3630,7 @@ return {
             nm     = true,
             job    = 'thf/thf',
             levels = {
-                [80] = { acc = 361, eva = 407, agi = 112, int = 106, mnd = 79, chr = 79, dex = 120, def = 343,
+                [80] = { acc = 361, eva = 407, agi = 112, int = 106, mnd = 79, chr = 79, dex = 120, def = 391,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -3702,7 +3702,7 @@ return {
             nm     = true,
             job    = 'drk/drk',
             levels = {
-                [80] = { acc = 354, eva = 335, agi = 99, int = 106, mnd = 79, chr = 79, dex = 106, def = 347,
+                [80] = { acc = 354, eva = 335, agi = 99, int = 106, mnd = 79, chr = 79, dex = 106, def = 395,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -3774,7 +3774,7 @@ return {
             nm     = true,
             job    = 'nin/nin',
             levels = {
-                [80] = { acc = 357, eva = 359, agi = 112, int = 99, mnd = 79, chr = 85, dex = 112, def = 347,
+                [80] = { acc = 357, eva = 359, agi = 112, int = 99, mnd = 79, chr = 85, dex = 112, def = 395,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -3845,7 +3845,7 @@ return {
             ids    = { 457 },
             nm     = true,
             levels = {
-                [80] = { acc = 354, eva = 339, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 353,
+                [80] = { acc = 354, eva = 339, agi = 106, int = 85, mnd = 85, chr = 93, dex = 106, def = 402,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -3917,7 +3917,7 @@ return {
             nm     = true,
             job    = 'whm/whm',
             levels = {
-                [80] = { acc = 343, eva = 307, agi = 93, int = 93, mnd = 120, chr = 106, dex = 85, def = 343,
+                [80] = { acc = 343, eva = 307, agi = 93, int = 93, mnd = 120, chr = 106, dex = 85, def = 391,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -3988,7 +3988,7 @@ return {
             nm     = true,
             job    = 'mnk/mnk',
             levels = {
-                [80] = { acc = 357, eva = 336, agi = 85, int = 79, mnd = 99, chr = 93, dex = 112, def = 354,
+                [80] = { acc = 357, eva = 336, agi = 85, int = 79, mnd = 99, chr = 93, dex = 112, def = 403,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -4059,7 +4059,7 @@ return {
             nm     = true,
             job    = 'rng/rng',
             levels = {
-                [80] = { acc = 398, eva = 321, agi = 120, int = 93, mnd = 99, chr = 93, dex = 99, def = 343,
+                [80] = { acc = 398, eva = 321, agi = 120, int = 93, mnd = 99, chr = 93, dex = 99, def = 391,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -4131,7 +4131,7 @@ return {
             nm     = true,
             job    = 'rdm/rdm',
             levels = {
-                [80] = { acc = 350, eva = 323, agi = 93, int = 106, mnd = 106, chr = 99, dex = 99, def = 340,
+                [80] = { acc = 350, eva = 323, agi = 93, int = 106, mnd = 106, chr = 99, dex = 99, def = 387,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -4203,7 +4203,7 @@ return {
             nm     = true,
             job    = 'bst/bst',
             levels = {
-                [80] = { acc = 354, eva = 328, agi = 85, int = 93, mnd = 93, chr = 120, dex = 106, def = 343,
+                [80] = { acc = 354, eva = 328, agi = 85, int = 93, mnd = 93, chr = 120, dex = 106, def = 391,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -4275,7 +4275,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [80] = { acc = 354, eva = 314, agi = 106, int = 120, mnd = 93, chr = 99, dex = 106, def = 336,
+                [80] = { acc = 354, eva = 314, agi = 106, int = 120, mnd = 93, chr = 99, dex = 106, def = 383,
                          attack_skill = 281 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,

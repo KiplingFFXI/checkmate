@@ -1,5 +1,5 @@
 -- Ranguemont Pass (zone 166).
--- Built by tools\export_data.py from phoenix/live 9785020970.
+-- Built by tools\export_data.py from phoenix/live bad97fd681.
 -- It assumes RESTRICT_CONTENT on, rotz cop toau on, the rest off.
 -- Don't edit this file by hand.
 -- Identical tables are shared within this file.
@@ -154,7 +154,7 @@ danger[147] = { kind = 'spell', id = 273, name = 'Sleepga', summary = 'Sleepga: 
 danger[148] = { danger[128], danger[132], danger[138], danger[141], danger[144], danger[79], danger[87], danger[147] };
 danger[149] = { value = 'Blindeye: Blindness; Hypnosis: Sleep; Mind Break: Max MP down; Binding Wave: Bind; Level 5 Petrify: Petrification; Drain: HP drain; Bind: bind; Sleepga: area sleep', notes = danger[125], entries = danger[148], coverage = 'resolved', incomplete = false, reasons = {  }, general_notes = danger[43] };
 return {
-    built   = 'phoenix/live 9785020970',
+    built   = 'phoenix/live bad97fd681',
     content = 'RESTRICT_CONTENT on, rotz cop toau on, the rest off',
     -- Each list of link names by how they link, written once. A row's links is the number of its list.
     link_lists = {

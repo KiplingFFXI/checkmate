@@ -1,5 +1,5 @@
 -- Dynamis-Beaucedine (zone 134).
--- Built by tools\export_data.py from phoenix/live 9785020970.
+-- Built by tools\export_data.py from phoenix/live bad97fd681.
 -- It assumes RESTRICT_CONTENT on, rotz cop toau on, the rest off.
 -- Don't edit this file by hand.
 -- Identical tables are shared within this file.
@@ -14,7 +14,7 @@ danger[7] = { kind = 'attack', id = 0, name = 'Normal attacks', summary = 'Norma
 danger[8] = { danger[7] };
 danger[9] = { value = 'Normal attacks: HP drain', notes = danger[5], entries = danger[8], coverage = 'partial', incomplete = true, reasons = danger[2], general_notes = danger[3] };
 return {
-    built   = 'phoenix/live 9785020970',
+    built   = 'phoenix/live bad97fd681',
     content = 'RESTRICT_CONTENT on, rotz cop toau on, the rest off',
     -- Each list of link names by how they link, written once. A row's links is the number of its list.
     link_lists = {
@@ -3416,7 +3416,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [82] = { acc = 367, eva = 324, agi = 109, int = 122, mnd = 95, chr = 101, dex = 109, def = 347,
+                [82] = { acc = 367, eva = 324, agi = 109, int = 122, mnd = 95, chr = 101, dex = 109, def = 1200,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -3457,11 +3457,11 @@ return {
             nm     = true,
             job    = 'thf/thf',
             levels = {
-                [75] = { acc = 333, eva = 379, agi = 107, int = 101, mnd = 76, chr = 76, dex = 115, def = 317,
+                [75] = { acc = 333, eva = 379, agi = 107, int = 101, mnd = 76, chr = 76, dex = 115, def = 329,
                          attack_skill = 256 },
-                [76] = { acc = 338, eva = 384, agi = 107, int = 103, mnd = 77, chr = 77, dex = 115, def = 321,
+                [76] = { acc = 338, eva = 384, agi = 107, int = 103, mnd = 77, chr = 77, dex = 115, def = 333,
                          attack_skill = 261 },
-                [77] = { acc = 344, eva = 391, agi = 110, int = 104, mnd = 78, chr = 78, dex = 117, def = 327,
+                [77] = { acc = 344, eva = 391, agi = 110, int = 104, mnd = 78, chr = 78, dex = 117, def = 340,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -3475,7 +3475,7 @@ return {
                 { rate = 10, item = 1464 },  -- lancewood log
                 { rate = 10, item = 1466 },  -- pile of relic iron
                 { rate = 10, item = 1518 },  -- colossal skull
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -3523,11 +3523,11 @@ return {
             nm     = true,
             job    = 'rng/rng',
             levels = {
-                [75] = { acc = 371, eva = 295, agi = 115, int = 89, mnd = 94, chr = 89, dex = 94, def = 317,
+                [75] = { acc = 371, eva = 295, agi = 115, int = 89, mnd = 94, chr = 89, dex = 94, def = 329,
                          attack_skill = 256 },
-                [76] = { acc = 376, eva = 300, agi = 115, int = 89, mnd = 95, chr = 89, dex = 95, def = 321,
+                [76] = { acc = 376, eva = 300, agi = 115, int = 89, mnd = 95, chr = 89, dex = 95, def = 333,
                          attack_skill = 261 },
-                [77] = { acc = 382, eva = 305, agi = 117, int = 90, mnd = 96, chr = 90, dex = 96, def = 327,
+                [77] = { acc = 382, eva = 305, agi = 117, int = 90, mnd = 96, chr = 90, dex = 96, def = 340,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -3541,7 +3541,7 @@ return {
                 { rate = 10, item = 1464 },  -- lancewood log
                 { rate = 10, item = 1466 },  -- pile of relic iron
                 { rate = 10, item = 1518 },  -- colossal skull
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -3589,7 +3589,7 @@ return {
                        234, 239, 243, 246, 251, 328, 335 },
             nm     = true,
             levels = {
-                [65] = { acc = 272, eva = 259, agi = 90, int = 74, mnd = 74, chr = 80, dex = 90, def = 274,
+                [65] = { acc = 272, eva = 259, agi = 90, int = 74, mnd = 74, chr = 80, dex = 90, def = 1290,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -3630,11 +3630,11 @@ return {
             nm     = true,
             job    = 'whm/whm',
             levels = {
-                [75] = { acc = 317, eva = 282, agi = 89, int = 89, mnd = 115, chr = 101, dex = 82, def = 317,
+                [75] = { acc = 317, eva = 282, agi = 89, int = 89, mnd = 115, chr = 101, dex = 82, def = 421,
                          attack_skill = 256 },
-                [76] = { acc = 322, eva = 287, agi = 89, int = 89, mnd = 115, chr = 103, dex = 82, def = 321,
+                [76] = { acc = 322, eva = 287, agi = 89, int = 89, mnd = 115, chr = 103, dex = 82, def = 426,
                          attack_skill = 261 },
-                [77] = { acc = 328, eva = 292, agi = 90, int = 90, mnd = 117, chr = 104, dex = 84, def = 327,
+                [77] = { acc = 328, eva = 292, agi = 90, int = 90, mnd = 117, chr = 104, dex = 84, def = 434,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -3647,7 +3647,7 @@ return {
                 { rate = 10, item = 1469 },  -- chunk of wootz ore
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1521 },  -- vial of slime juice
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -3695,11 +3695,11 @@ return {
             nm     = true,
             job    = 'sam/sam',
             levels = {
-                [75] = { acc = 326, eva = 316, agi = 94, int = 89, mnd = 89, chr = 94, dex = 101, def = 320,
+                [75] = { acc = 326, eva = 316, agi = 94, int = 89, mnd = 89, chr = 94, dex = 101, def = 425,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 321, agi = 95, int = 89, mnd = 89, chr = 95, dex = 103, def = 325,
+                [76] = { acc = 332, eva = 321, agi = 95, int = 89, mnd = 89, chr = 95, dex = 103, def = 432,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 327, agi = 96, int = 90, mnd = 90, chr = 96, dex = 104, def = 331,
+                [77] = { acc = 338, eva = 327, agi = 96, int = 90, mnd = 90, chr = 96, dex = 104, def = 440,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -3713,7 +3713,7 @@ return {
                 { rate = 10, item = 1469 },  -- chunk of wootz ore
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1521 },  -- vial of slime juice
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -3762,7 +3762,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [65] = { acc = 272, eva = 238, agi = 90, int = 102, mnd = 80, chr = 84, dex = 90, def = 259,
+                [65] = { acc = 272, eva = 238, agi = 90, int = 102, mnd = 80, chr = 84, dex = 90, def = 896,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = 1, wind = -1, earth = -1, thunder = -1, water = -2, light = -1, dark = -1,
@@ -3821,7 +3821,7 @@ return {
                 { rate = 10, item = 1516 },  -- griffon hide
                 { rate = 10, item = 1517 },  -- giant frozen head
                 { rate = 10, item = 1519 },  -- fresh orc liver
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -3887,7 +3887,7 @@ return {
                 { rate = 10, item = 1516 },  -- griffon hide
                 { rate = 10, item = 1517 },  -- giant frozen head
                 { rate = 10, item = 1519 },  -- fresh orc liver
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -3936,7 +3936,7 @@ return {
             nm     = true,
             job    = 'whm/whm',
             levels = {
-                [65] = { acc = 264, eva = 233, agi = 80, int = 80, mnd = 102, chr = 90, dex = 74, def = 264,
+                [65] = { acc = 264, eva = 233, agi = 80, int = 80, mnd = 102, chr = 90, dex = 74, def = 913,
                          attack_skill = 214 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -3981,11 +3981,11 @@ return {
             nm     = true,
             job    = 'drk/drk',
             levels = {
-                [75] = { acc = 326, eva = 309, agi = 94, int = 101, mnd = 76, chr = 76, dex = 101, def = 320,
+                [75] = { acc = 326, eva = 309, agi = 94, int = 101, mnd = 76, chr = 76, dex = 101, def = 364,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 313, agi = 95, int = 103, mnd = 77, chr = 77, dex = 103, def = 325,
+                [76] = { acc = 332, eva = 313, agi = 95, int = 103, mnd = 77, chr = 77, dex = 103, def = 370,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 319, agi = 96, int = 104, mnd = 78, chr = 78, dex = 104, def = 331,
+                [77] = { acc = 338, eva = 319, agi = 96, int = 104, mnd = 78, chr = 78, dex = 104, def = 377,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -4010,7 +4010,7 @@ return {
                 } },
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1520 },  -- jar of goblin grease
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -4058,11 +4058,11 @@ return {
             nm     = true,
             job    = 'brd/brd',
             levels = {
-                [75] = { acc = 323, eva = 294, agi = 82, int = 94, mnd = 94, chr = 107, dex = 94, def = 317,
+                [75] = { acc = 323, eva = 294, agi = 82, int = 94, mnd = 94, chr = 107, dex = 94, def = 361,
                          attack_skill = 256 },
-                [76] = { acc = 328, eva = 299, agi = 82, int = 95, mnd = 95, chr = 107, dex = 95, def = 321,
+                [76] = { acc = 328, eva = 299, agi = 82, int = 95, mnd = 95, chr = 107, dex = 95, def = 365,
                          attack_skill = 261 },
-                [77] = { acc = 334, eva = 304, agi = 84, int = 96, mnd = 96, chr = 110, dex = 96, def = 327,
+                [77] = { acc = 334, eva = 304, agi = 84, int = 96, mnd = 96, chr = 110, dex = 96, def = 372,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -4087,7 +4087,7 @@ return {
                 } },
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1520 },  -- jar of goblin grease
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -4153,7 +4153,7 @@ return {
                 { rate = 10, item = 1516 },  -- griffon hide
                 { rate = 10, item = 1517 },  -- giant frozen head
                 { rate = 10, item = 1519 },  -- fresh orc liver
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -4219,7 +4219,7 @@ return {
                 { rate = 10, item = 1516 },  -- griffon hide
                 { rate = 10, item = 1517 },  -- giant frozen head
                 { rate = 10, item = 1519 },  -- fresh orc liver
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -4301,11 +4301,11 @@ return {
             nm     = true,
             job    = 'bst/bst',
             levels = {
-                [75] = { acc = 326, eva = 303, agi = 82, int = 89, mnd = 89, chr = 115, dex = 101, def = 317,
+                [75] = { acc = 326, eva = 303, agi = 82, int = 89, mnd = 89, chr = 115, dex = 101, def = 421,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 307, agi = 82, int = 89, mnd = 89, chr = 115, dex = 103, def = 321,
+                [76] = { acc = 332, eva = 307, agi = 82, int = 89, mnd = 89, chr = 115, dex = 103, def = 426,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 313, agi = 84, int = 90, mnd = 90, chr = 117, dex = 104, def = 327,
+                [77] = { acc = 338, eva = 313, agi = 84, int = 90, mnd = 90, chr = 117, dex = 104, def = 434,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -4319,7 +4319,7 @@ return {
                 { rate = 10, item = 1469 },  -- chunk of wootz ore
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1521 },  -- vial of slime juice
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -4401,11 +4401,11 @@ return {
             nm     = true,
             job    = 'pld/pld',
             levels = {
-                [75] = { acc = 320, eva = 300, agi = 76, int = 76, mnd = 101, chr = 101, dex = 89, def = 375,
+                [75] = { acc = 320, eva = 300, agi = 76, int = 76, mnd = 101, chr = 101, dex = 89, def = 498,
                          attack_skill = 256 },
-                [76] = { acc = 325, eva = 304, agi = 77, int = 77, mnd = 103, chr = 103, dex = 89, def = 379,
+                [76] = { acc = 325, eva = 304, agi = 77, int = 77, mnd = 103, chr = 103, dex = 89, def = 504,
                          attack_skill = 261 },
-                [77] = { acc = 331, eva = 310, agi = 78, int = 78, mnd = 104, chr = 104, dex = 90, def = 385,
+                [77] = { acc = 331, eva = 310, agi = 78, int = 78, mnd = 104, chr = 104, dex = 90, def = 512,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -4419,7 +4419,7 @@ return {
                 { rate = 10, item = 1469 },  -- chunk of wootz ore
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1521 },  -- vial of slime juice
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -4467,11 +4467,11 @@ return {
             nm     = true,
             job    = 'nin/war',
             levels = {
-                [75] = { acc = 328, eva = 330, agi = 105, int = 90, mnd = 78, chr = 84, dex = 105, def = 329,
+                [75] = { acc = 328, eva = 330, agi = 105, int = 90, mnd = 78, chr = 84, dex = 105, def = 342,
                          attack_skill = 256 },
-                [76] = { acc = 334, eva = 336, agi = 106, int = 91, mnd = 79, chr = 84, dex = 106, def = 334,
+                [76] = { acc = 334, eva = 336, agi = 106, int = 91, mnd = 79, chr = 84, dex = 106, def = 347,
                          attack_skill = 261 },
-                [77] = { acc = 340, eva = 342, agi = 108, int = 92, mnd = 80, chr = 86, dex = 108, def = 339,
+                [77] = { acc = 340, eva = 342, agi = 108, int = 92, mnd = 80, chr = 86, dex = 108, def = 352,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -4485,7 +4485,7 @@ return {
                 { rate = 10, item = 1464 },  -- lancewood log
                 { rate = 10, item = 1466 },  -- pile of relic iron
                 { rate = 10, item = 1518 },  -- colossal skull
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -4533,11 +4533,11 @@ return {
             nm     = true,
             job    = 'rdm/rdm',
             levels = {
-                [75] = { acc = 323, eva = 297, agi = 89, int = 101, mnd = 101, chr = 94, dex = 94, def = 314,
+                [75] = { acc = 323, eva = 297, agi = 89, int = 101, mnd = 101, chr = 94, dex = 94, def = 326,
                          attack_skill = 256 },
-                [76] = { acc = 328, eva = 302, agi = 89, int = 103, mnd = 103, chr = 95, dex = 95, def = 318,
+                [76] = { acc = 328, eva = 302, agi = 89, int = 103, mnd = 103, chr = 95, dex = 95, def = 330,
                          attack_skill = 261 },
-                [77] = { acc = 334, eva = 307, agi = 90, int = 104, mnd = 104, chr = 96, dex = 96, def = 324,
+                [77] = { acc = 334, eva = 307, agi = 90, int = 104, mnd = 104, chr = 96, dex = 96, def = 336,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -4551,7 +4551,7 @@ return {
                 { rate = 10, item = 1464 },  -- lancewood log
                 { rate = 10, item = 1466 },  -- pile of relic iron
                 { rate = 10, item = 1518 },  -- colossal skull
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -4599,11 +4599,11 @@ return {
             nm     = true,
             job    = 'smn/smn',
             levels = {
-                [75] = { acc = 320, eva = 285, agi = 94, int = 107, mnd = 107, chr = 107, dex = 89, def = 311,
+                [75] = { acc = 320, eva = 285, agi = 94, int = 107, mnd = 107, chr = 107, dex = 89, def = 354,
                          attack_skill = 256 },
-                [76] = { acc = 325, eva = 290, agi = 95, int = 107, mnd = 107, chr = 107, dex = 89, def = 315,
+                [76] = { acc = 325, eva = 290, agi = 95, int = 107, mnd = 107, chr = 107, dex = 89, def = 359,
                          attack_skill = 261 },
-                [77] = { acc = 331, eva = 295, agi = 96, int = 110, mnd = 110, chr = 110, dex = 90, def = 321,
+                [77] = { acc = 331, eva = 295, agi = 96, int = 110, mnd = 110, chr = 110, dex = 90, def = 365,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -4628,7 +4628,7 @@ return {
                 } },
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1520 },  -- jar of goblin grease
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -4708,11 +4708,11 @@ return {
             nm     = true,
             job    = 'thf/thf',
             levels = {
-                [75] = { acc = 333, eva = 379, agi = 107, int = 101, mnd = 76, chr = 76, dex = 115, def = 317,
+                [75] = { acc = 333, eva = 379, agi = 107, int = 101, mnd = 76, chr = 76, dex = 115, def = 361,
                          attack_skill = 256 },
-                [76] = { acc = 338, eva = 384, agi = 107, int = 103, mnd = 77, chr = 77, dex = 115, def = 321,
+                [76] = { acc = 338, eva = 384, agi = 107, int = 103, mnd = 77, chr = 77, dex = 115, def = 365,
                          attack_skill = 261 },
-                [77] = { acc = 344, eva = 391, agi = 110, int = 104, mnd = 78, chr = 78, dex = 117, def = 327,
+                [77] = { acc = 344, eva = 391, agi = 110, int = 104, mnd = 78, chr = 78, dex = 117, def = 372,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -4737,7 +4737,7 @@ return {
                 } },
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1520 },  -- jar of goblin grease
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -4785,11 +4785,11 @@ return {
             nm     = true,
             job    = 'whm/whm',
             levels = {
-                [75] = { acc = 317, eva = 282, agi = 89, int = 89, mnd = 115, chr = 101, dex = 82, def = 317,
+                [75] = { acc = 317, eva = 282, agi = 89, int = 89, mnd = 115, chr = 101, dex = 82, def = 329,
                          attack_skill = 256 },
-                [76] = { acc = 322, eva = 287, agi = 89, int = 89, mnd = 115, chr = 103, dex = 82, def = 321,
+                [76] = { acc = 322, eva = 287, agi = 89, int = 89, mnd = 115, chr = 103, dex = 82, def = 333,
                          attack_skill = 261 },
-                [77] = { acc = 328, eva = 292, agi = 90, int = 90, mnd = 117, chr = 104, dex = 84, def = 327,
+                [77] = { acc = 328, eva = 292, agi = 90, int = 90, mnd = 117, chr = 104, dex = 84, def = 340,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -4802,7 +4802,7 @@ return {
                 { rate = 10, item = 1464 },  -- lancewood log
                 { rate = 10, item = 1466 },  -- pile of relic iron
                 { rate = 10, item = 1518 },  -- colossal skull
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -4850,11 +4850,11 @@ return {
             nm     = true,
             job    = 'brd/brd',
             levels = {
-                [75] = { acc = 323, eva = 294, agi = 82, int = 94, mnd = 94, chr = 107, dex = 94, def = 317,
+                [75] = { acc = 323, eva = 294, agi = 82, int = 94, mnd = 94, chr = 107, dex = 94, def = 329,
                          attack_skill = 256 },
-                [76] = { acc = 328, eva = 299, agi = 82, int = 95, mnd = 95, chr = 107, dex = 95, def = 321,
+                [76] = { acc = 328, eva = 299, agi = 82, int = 95, mnd = 95, chr = 107, dex = 95, def = 333,
                          attack_skill = 261 },
-                [77] = { acc = 334, eva = 304, agi = 84, int = 96, mnd = 96, chr = 110, dex = 96, def = 327,
+                [77] = { acc = 334, eva = 304, agi = 84, int = 96, mnd = 96, chr = 110, dex = 96, def = 340,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -4868,7 +4868,7 @@ return {
                 { rate = 10, item = 1464 },  -- lancewood log
                 { rate = 10, item = 1466 },  -- pile of relic iron
                 { rate = 10, item = 1518 },  -- colossal skull
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -4916,7 +4916,7 @@ return {
             nm     = true,
             job    = 'mnk/mnk',
             levels = {
-                [82] = { acc = 370, eva = 347, agi = 88, int = 82, mnd = 101, chr = 95, dex = 115, def = 364,
+                [82] = { acc = 370, eva = 347, agi = 88, int = 82, mnd = 101, chr = 95, dex = 115, def = 378,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -4977,11 +4977,11 @@ return {
             nm     = true,
             job    = 'pld/pld',
             levels = {
-                [75] = { acc = 320, eva = 300, agi = 76, int = 76, mnd = 101, chr = 101, dex = 89, def = 375,
+                [75] = { acc = 320, eva = 300, agi = 76, int = 76, mnd = 101, chr = 101, dex = 89, def = 390,
                          attack_skill = 256 },
-                [76] = { acc = 325, eva = 304, agi = 77, int = 77, mnd = 103, chr = 103, dex = 89, def = 379,
+                [76] = { acc = 325, eva = 304, agi = 77, int = 77, mnd = 103, chr = 103, dex = 89, def = 394,
                          attack_skill = 261 },
-                [77] = { acc = 331, eva = 310, agi = 78, int = 78, mnd = 104, chr = 104, dex = 90, def = 385,
+                [77] = { acc = 331, eva = 310, agi = 78, int = 78, mnd = 104, chr = 104, dex = 90, def = 400,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -4995,7 +4995,7 @@ return {
                 { rate = 10, item = 1464 },  -- lancewood log
                 { rate = 10, item = 1466 },  -- pile of relic iron
                 { rate = 10, item = 1518 },  -- colossal skull
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -5043,11 +5043,11 @@ return {
             nm     = true,
             job    = 'drk/drk',
             levels = {
-                [75] = { acc = 326, eva = 309, agi = 94, int = 101, mnd = 76, chr = 76, dex = 101, def = 320,
+                [75] = { acc = 326, eva = 309, agi = 94, int = 101, mnd = 76, chr = 76, dex = 101, def = 332,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 313, agi = 95, int = 103, mnd = 77, chr = 77, dex = 103, def = 325,
+                [76] = { acc = 332, eva = 313, agi = 95, int = 103, mnd = 77, chr = 77, dex = 103, def = 338,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 319, agi = 96, int = 104, mnd = 78, chr = 78, dex = 104, def = 331,
+                [77] = { acc = 338, eva = 319, agi = 96, int = 104, mnd = 78, chr = 78, dex = 104, def = 344,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -5061,7 +5061,7 @@ return {
                 { rate = 10, item = 1464 },  -- lancewood log
                 { rate = 10, item = 1466 },  -- pile of relic iron
                 { rate = 10, item = 1518 },  -- colossal skull
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -5108,11 +5108,11 @@ return {
             ids    = { 37, 60, 88 },
             nm     = true,
             levels = {
-                [75] = { acc = 326, eva = 312, agi = 101, int = 82, mnd = 82, chr = 89, dex = 101, def = 327,
+                [75] = { acc = 326, eva = 312, agi = 101, int = 82, mnd = 82, chr = 89, dex = 101, def = 340,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 317, agi = 103, int = 82, mnd = 82, chr = 89, dex = 103, def = 331,
+                [76] = { acc = 332, eva = 317, agi = 103, int = 82, mnd = 82, chr = 89, dex = 103, def = 344,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 323, agi = 104, int = 84, mnd = 84, chr = 90, dex = 104, def = 337,
+                [77] = { acc = 338, eva = 323, agi = 104, int = 84, mnd = 84, chr = 90, dex = 104, def = 350,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -5126,7 +5126,7 @@ return {
                 { rate = 10, item = 1464 },  -- lancewood log
                 { rate = 10, item = 1466 },  -- pile of relic iron
                 { rate = 10, item = 1518 },  -- colossal skull
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -5174,11 +5174,11 @@ return {
             nm     = true,
             job    = 'bst/bst',
             levels = {
-                [75] = { acc = 326, eva = 303, agi = 82, int = 89, mnd = 89, chr = 115, dex = 101, def = 317,
+                [75] = { acc = 326, eva = 303, agi = 82, int = 89, mnd = 89, chr = 115, dex = 101, def = 329,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 307, agi = 82, int = 89, mnd = 89, chr = 115, dex = 103, def = 321,
+                [76] = { acc = 332, eva = 307, agi = 82, int = 89, mnd = 89, chr = 115, dex = 103, def = 333,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 313, agi = 84, int = 90, mnd = 90, chr = 117, dex = 104, def = 327,
+                [77] = { acc = 338, eva = 313, agi = 84, int = 90, mnd = 90, chr = 117, dex = 104, def = 340,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -5192,7 +5192,7 @@ return {
                 { rate = 10, item = 1464 },  -- lancewood log
                 { rate = 10, item = 1466 },  -- pile of relic iron
                 { rate = 10, item = 1518 },  -- colossal skull
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -5275,11 +5275,11 @@ return {
             nm     = true,
             job    = 'sam/sam',
             levels = {
-                [75] = { acc = 326, eva = 316, agi = 94, int = 89, mnd = 89, chr = 94, dex = 101, def = 320,
+                [75] = { acc = 326, eva = 316, agi = 94, int = 89, mnd = 89, chr = 94, dex = 101, def = 332,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 321, agi = 95, int = 89, mnd = 89, chr = 95, dex = 103, def = 325,
+                [76] = { acc = 332, eva = 321, agi = 95, int = 89, mnd = 89, chr = 95, dex = 103, def = 338,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 327, agi = 96, int = 90, mnd = 90, chr = 96, dex = 104, def = 331,
+                [77] = { acc = 338, eva = 327, agi = 96, int = 90, mnd = 90, chr = 96, dex = 104, def = 344,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -5293,7 +5293,7 @@ return {
                 { rate = 10, item = 1464 },  -- lancewood log
                 { rate = 10, item = 1466 },  -- pile of relic iron
                 { rate = 10, item = 1518 },  -- colossal skull
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -5341,11 +5341,11 @@ return {
             nm     = true,
             job    = 'smn/smn',
             levels = {
-                [75] = { acc = 320, eva = 285, agi = 94, int = 107, mnd = 107, chr = 107, dex = 89, def = 311,
+                [75] = { acc = 320, eva = 285, agi = 94, int = 107, mnd = 107, chr = 107, dex = 89, def = 323,
                          attack_skill = 256 },
-                [76] = { acc = 325, eva = 290, agi = 95, int = 107, mnd = 107, chr = 107, dex = 89, def = 315,
+                [76] = { acc = 325, eva = 290, agi = 95, int = 107, mnd = 107, chr = 107, dex = 89, def = 327,
                          attack_skill = 261 },
-                [77] = { acc = 331, eva = 295, agi = 96, int = 110, mnd = 110, chr = 110, dex = 90, def = 321,
+                [77] = { acc = 331, eva = 295, agi = 96, int = 110, mnd = 110, chr = 110, dex = 90, def = 333,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -5359,7 +5359,7 @@ return {
                 { rate = 10, item = 1464 },  -- lancewood log
                 { rate = 10, item = 1466 },  -- pile of relic iron
                 { rate = 10, item = 1518 },  -- colossal skull
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -5407,11 +5407,11 @@ return {
             nm     = true,
             job    = 'mnk/mnk',
             levels = {
-                [75] = { acc = 329, eva = 310, agi = 82, int = 76, mnd = 94, chr = 89, dex = 107, def = 327,
+                [75] = { acc = 329, eva = 310, agi = 82, int = 76, mnd = 94, chr = 89, dex = 107, def = 340,
                          attack_skill = 256 },
-                [76] = { acc = 334, eva = 315, agi = 82, int = 77, mnd = 95, chr = 89, dex = 107, def = 331,
+                [76] = { acc = 334, eva = 315, agi = 82, int = 77, mnd = 95, chr = 89, dex = 107, def = 344,
                          attack_skill = 261 },
-                [77] = { acc = 341, eva = 321, agi = 84, int = 78, mnd = 96, chr = 90, dex = 110, def = 337,
+                [77] = { acc = 341, eva = 321, agi = 84, int = 78, mnd = 96, chr = 90, dex = 110, def = 350,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -5424,7 +5424,7 @@ return {
                 { rate = 10, item = 1464 },  -- lancewood log
                 { rate = 10, item = 1466 },  -- pile of relic iron
                 { rate = 10, item = 1518 },  -- colossal skull
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -5472,7 +5472,7 @@ return {
             nm     = true,
             job    = 'bst/bst',
             levels = {
-                [82] = { acc = 367, eva = 339, agi = 88, int = 95, mnd = 95, chr = 122, dex = 109, def = 353,
+                [82] = { acc = 367, eva = 339, agi = 88, int = 95, mnd = 95, chr = 122, dex = 109, def = 367,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -5534,7 +5534,7 @@ return {
             nm     = true,
             job    = 'rng/rng',
             levels = {
-                [82] = { acc = 411, eva = 331, agi = 122, int = 95, mnd = 101, chr = 95, dex = 101, def = 353,
+                [82] = { acc = 411, eva = 331, agi = 122, int = 95, mnd = 101, chr = 95, dex = 101, def = 367,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -5596,11 +5596,11 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [75] = { acc = 326, eva = 288, agi = 101, int = 115, mnd = 89, chr = 94, dex = 101, def = 311,
+                [75] = { acc = 326, eva = 288, agi = 101, int = 115, mnd = 89, chr = 94, dex = 101, def = 323,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 294, agi = 103, int = 115, mnd = 89, chr = 95, dex = 103, def = 315,
+                [76] = { acc = 332, eva = 294, agi = 103, int = 115, mnd = 89, chr = 95, dex = 103, def = 327,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 299, agi = 104, int = 117, mnd = 90, chr = 96, dex = 104, def = 321,
+                [77] = { acc = 338, eva = 299, agi = 104, int = 117, mnd = 90, chr = 96, dex = 104, def = 333,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -5613,7 +5613,7 @@ return {
                 { rate = 10, item = 1464 },  -- lancewood log
                 { rate = 10, item = 1466 },  -- pile of relic iron
                 { rate = 10, item = 1518 },  -- colossal skull
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -5661,7 +5661,7 @@ return {
             nm     = true,
             job    = 'drg/drg',
             levels = {
-                [82] = { acc = 385, eva = 353, agi = 101, int = 88, mnd = 95, chr = 109, dex = 101, def = 357,
+                [82] = { acc = 385, eva = 353, agi = 101, int = 88, mnd = 95, chr = 109, dex = 101, def = 371,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -5722,7 +5722,7 @@ return {
             nm     = true,
             job    = 'brd/brd',
             levels = {
-                [82] = { acc = 363, eva = 330, agi = 88, int = 101, mnd = 101, chr = 115, dex = 101, def = 353,
+                [82] = { acc = 363, eva = 330, agi = 88, int = 101, mnd = 101, chr = 115, dex = 101, def = 367,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -5784,7 +5784,7 @@ return {
             nm     = true,
             job    = 'smn/smn',
             levels = {
-                [82] = { acc = 360, eva = 320, agi = 101, int = 115, mnd = 115, chr = 115, dex = 95, def = 347,
+                [82] = { acc = 360, eva = 320, agi = 101, int = 115, mnd = 115, chr = 115, dex = 95, def = 360,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -5845,7 +5845,7 @@ return {
             ids    = { 67 },
             nm     = true,
             levels = {
-                [82] = { acc = 367, eva = 349, agi = 109, int = 88, mnd = 88, chr = 95, dex = 109, def = 363,
+                [82] = { acc = 367, eva = 349, agi = 109, int = 88, mnd = 88, chr = 95, dex = 109, def = 377,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -5907,7 +5907,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [82] = { acc = 367, eva = 324, agi = 109, int = 122, mnd = 95, chr = 101, dex = 109, def = 347,
+                [82] = { acc = 367, eva = 324, agi = 109, int = 122, mnd = 95, chr = 101, dex = 109, def = 360,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -5968,7 +5968,7 @@ return {
             nm     = true,
             job    = 'rdm/rdm',
             levels = {
-                [82] = { acc = 363, eva = 333, agi = 95, int = 109, mnd = 109, chr = 101, dex = 101, def = 350,
+                [82] = { acc = 363, eva = 333, agi = 95, int = 109, mnd = 109, chr = 101, dex = 101, def = 364,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -6030,11 +6030,11 @@ return {
             nm     = true,
             job    = 'drg/drg',
             levels = {
-                [75] = { acc = 345, eva = 316, agi = 94, int = 82, mnd = 89, chr = 101, dex = 94, def = 320,
+                [75] = { acc = 345, eva = 316, agi = 94, int = 82, mnd = 89, chr = 101, dex = 94, def = 332,
                          attack_skill = 256 },
-                [76] = { acc = 350, eva = 321, agi = 95, int = 82, mnd = 89, chr = 103, dex = 95, def = 325,
+                [76] = { acc = 350, eva = 321, agi = 95, int = 82, mnd = 89, chr = 103, dex = 95, def = 338,
                          attack_skill = 261 },
-                [77] = { acc = 356, eva = 327, agi = 96, int = 84, mnd = 90, chr = 104, dex = 96, def = 331,
+                [77] = { acc = 356, eva = 327, agi = 96, int = 84, mnd = 90, chr = 104, dex = 96, def = 344,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -6047,7 +6047,7 @@ return {
                 { rate = 10, item = 1464 },  -- lancewood log
                 { rate = 10, item = 1466 },  -- pile of relic iron
                 { rate = 10, item = 1518 },  -- colossal skull
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -6095,7 +6095,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [82] = { acc = 367, eva = 324, agi = 109, int = 122, mnd = 95, chr = 101, dex = 109, def = 347,
+                [82] = { acc = 367, eva = 324, agi = 109, int = 122, mnd = 95, chr = 101, dex = 109, def = 1200,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -6131,7 +6131,7 @@ return {
             nm     = true,
             job    = 'whm/whm',
             levels = {
-                [82] = { acc = 357, eva = 317, agi = 95, int = 95, mnd = 122, chr = 109, dex = 88, def = 353,
+                [82] = { acc = 357, eva = 317, agi = 95, int = 95, mnd = 122, chr = 109, dex = 88, def = 367,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -6192,7 +6192,7 @@ return {
             nm     = true,
             job    = 'nin/nin',
             levels = {
-                [82] = { acc = 370, eva = 370, agi = 115, int = 101, mnd = 82, chr = 88, dex = 115, def = 357,
+                [82] = { acc = 370, eva = 370, agi = 115, int = 101, mnd = 82, chr = 88, dex = 115, def = 371,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -6254,7 +6254,7 @@ return {
             nm     = true,
             job    = 'pld/pld',
             levels = {
-                [82] = { acc = 360, eva = 336, agi = 82, int = 82, mnd = 109, chr = 109, dex = 95, def = 412,
+                [82] = { acc = 360, eva = 336, agi = 82, int = 82, mnd = 109, chr = 109, dex = 95, def = 428,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -6316,7 +6316,7 @@ return {
             nm     = true,
             job    = 'drk/drk',
             levels = {
-                [82] = { acc = 367, eva = 345, agi = 101, int = 109, mnd = 82, chr = 82, dex = 109, def = 357,
+                [82] = { acc = 367, eva = 345, agi = 101, int = 109, mnd = 82, chr = 82, dex = 109, def = 371,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -6378,11 +6378,11 @@ return {
             nm     = true,
             job    = 'bst/bst',
             levels = {
-                [75] = { acc = 326, eva = 303, agi = 82, int = 89, mnd = 89, chr = 115, dex = 101, def = 317,
+                [75] = { acc = 326, eva = 303, agi = 82, int = 89, mnd = 89, chr = 115, dex = 101, def = 361,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 307, agi = 82, int = 89, mnd = 89, chr = 115, dex = 103, def = 321,
+                [76] = { acc = 332, eva = 307, agi = 82, int = 89, mnd = 89, chr = 115, dex = 103, def = 365,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 313, agi = 84, int = 90, mnd = 90, chr = 117, dex = 104, def = 327,
+                [77] = { acc = 338, eva = 313, agi = 84, int = 90, mnd = 90, chr = 117, dex = 104, def = 372,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -6407,7 +6407,7 @@ return {
                 } },
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1520 },  -- jar of goblin grease
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -6491,7 +6491,7 @@ return {
             nm     = true,
             job    = 'mnk/mnk',
             levels = {
-                [82] = { acc = 370, eva = 347, agi = 88, int = 82, mnd = 101, chr = 95, dex = 115, def = 364,
+                [82] = { acc = 370, eva = 347, agi = 88, int = 82, mnd = 101, chr = 95, dex = 115, def = 414,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -6563,11 +6563,11 @@ return {
             nm     = true,
             job    = 'whm/whm',
             levels = {
-                [75] = { acc = 317, eva = 282, agi = 89, int = 89, mnd = 115, chr = 101, dex = 82, def = 317,
+                [75] = { acc = 317, eva = 282, agi = 89, int = 89, mnd = 115, chr = 101, dex = 82, def = 361,
                          attack_skill = 256 },
-                [76] = { acc = 322, eva = 287, agi = 89, int = 89, mnd = 115, chr = 103, dex = 82, def = 321,
+                [76] = { acc = 322, eva = 287, agi = 89, int = 89, mnd = 115, chr = 103, dex = 82, def = 365,
                          attack_skill = 261 },
-                [77] = { acc = 328, eva = 292, agi = 90, int = 90, mnd = 117, chr = 104, dex = 84, def = 327,
+                [77] = { acc = 328, eva = 292, agi = 90, int = 90, mnd = 117, chr = 104, dex = 84, def = 372,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -6591,7 +6591,7 @@ return {
                 } },
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1520 },  -- jar of goblin grease
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -6639,11 +6639,11 @@ return {
             nm     = true,
             job    = 'rng/rng',
             levels = {
-                [75] = { acc = 371, eva = 295, agi = 115, int = 89, mnd = 94, chr = 89, dex = 94, def = 317,
+                [75] = { acc = 371, eva = 295, agi = 115, int = 89, mnd = 94, chr = 89, dex = 94, def = 361,
                          attack_skill = 256 },
-                [76] = { acc = 376, eva = 300, agi = 115, int = 89, mnd = 95, chr = 89, dex = 95, def = 321,
+                [76] = { acc = 376, eva = 300, agi = 115, int = 89, mnd = 95, chr = 89, dex = 95, def = 365,
                          attack_skill = 261 },
-                [77] = { acc = 382, eva = 305, agi = 117, int = 90, mnd = 96, chr = 90, dex = 96, def = 327,
+                [77] = { acc = 382, eva = 305, agi = 117, int = 90, mnd = 96, chr = 90, dex = 96, def = 372,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -6668,7 +6668,7 @@ return {
                 } },
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1520 },  -- jar of goblin grease
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -6716,11 +6716,11 @@ return {
             nm     = true,
             job    = 'rdm/rdm',
             levels = {
-                [75] = { acc = 323, eva = 297, agi = 89, int = 101, mnd = 101, chr = 94, dex = 94, def = 314,
+                [75] = { acc = 323, eva = 297, agi = 89, int = 101, mnd = 101, chr = 94, dex = 94, def = 357,
                          attack_skill = 256 },
-                [76] = { acc = 328, eva = 302, agi = 89, int = 103, mnd = 103, chr = 95, dex = 95, def = 318,
+                [76] = { acc = 328, eva = 302, agi = 89, int = 103, mnd = 103, chr = 95, dex = 95, def = 362,
                          attack_skill = 261 },
-                [77] = { acc = 334, eva = 307, agi = 90, int = 104, mnd = 104, chr = 96, dex = 96, def = 324,
+                [77] = { acc = 334, eva = 307, agi = 90, int = 104, mnd = 104, chr = 96, dex = 96, def = 369,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -6745,7 +6745,7 @@ return {
                 } },
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1520 },  -- jar of goblin grease
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -6793,11 +6793,11 @@ return {
             nm     = true,
             job    = 'sam/sam',
             levels = {
-                [75] = { acc = 326, eva = 316, agi = 94, int = 89, mnd = 89, chr = 94, dex = 101, def = 320,
+                [75] = { acc = 326, eva = 316, agi = 94, int = 89, mnd = 89, chr = 94, dex = 101, def = 364,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 321, agi = 95, int = 89, mnd = 89, chr = 95, dex = 103, def = 325,
+                [76] = { acc = 332, eva = 321, agi = 95, int = 89, mnd = 89, chr = 95, dex = 103, def = 370,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 327, agi = 96, int = 90, mnd = 90, chr = 96, dex = 104, def = 331,
+                [77] = { acc = 338, eva = 327, agi = 96, int = 90, mnd = 90, chr = 96, dex = 104, def = 377,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -6822,7 +6822,7 @@ return {
                 } },
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1520 },  -- jar of goblin grease
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -6870,7 +6870,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [82] = { acc = 367, eva = 324, agi = 109, int = 122, mnd = 95, chr = 101, dex = 109, def = 347,
+                [82] = { acc = 367, eva = 324, agi = 109, int = 122, mnd = 95, chr = 101, dex = 109, def = 395,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -6942,11 +6942,11 @@ return {
             nm     = true,
             job    = 'nin/nin',
             levels = {
-                [75] = { acc = 329, eva = 331, agi = 107, int = 94, mnd = 76, chr = 82, dex = 107, def = 320,
+                [75] = { acc = 329, eva = 331, agi = 107, int = 94, mnd = 76, chr = 82, dex = 107, def = 364,
                          attack_skill = 256 },
-                [76] = { acc = 334, eva = 336, agi = 107, int = 95, mnd = 77, chr = 82, dex = 107, def = 325,
+                [76] = { acc = 334, eva = 336, agi = 107, int = 95, mnd = 77, chr = 82, dex = 107, def = 370,
                          attack_skill = 261 },
-                [77] = { acc = 341, eva = 343, agi = 110, int = 96, mnd = 78, chr = 84, dex = 110, def = 331,
+                [77] = { acc = 341, eva = 343, agi = 110, int = 96, mnd = 78, chr = 84, dex = 110, def = 377,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -6971,7 +6971,7 @@ return {
                 } },
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1520 },  -- jar of goblin grease
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -7018,11 +7018,11 @@ return {
             ids    = { 116, 152 },
             nm     = true,
             levels = {
-                [75] = { acc = 326, eva = 312, agi = 101, int = 82, mnd = 82, chr = 89, dex = 101, def = 327,
+                [75] = { acc = 326, eva = 312, agi = 101, int = 82, mnd = 82, chr = 89, dex = 101, def = 372,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 317, agi = 103, int = 82, mnd = 82, chr = 89, dex = 103, def = 331,
+                [76] = { acc = 332, eva = 317, agi = 103, int = 82, mnd = 82, chr = 89, dex = 103, def = 377,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 323, agi = 104, int = 84, mnd = 84, chr = 90, dex = 104, def = 337,
+                [77] = { acc = 338, eva = 323, agi = 104, int = 84, mnd = 84, chr = 90, dex = 104, def = 384,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -7047,7 +7047,7 @@ return {
                 } },
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1520 },  -- jar of goblin grease
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -7095,7 +7095,7 @@ return {
             nm     = true,
             job    = 'thf/thf',
             levels = {
-                [82] = { acc = 374, eva = 418, agi = 115, int = 109, mnd = 82, chr = 82, dex = 122, def = 353,
+                [82] = { acc = 374, eva = 418, agi = 115, int = 109, mnd = 82, chr = 82, dex = 122, def = 402,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -7168,11 +7168,11 @@ return {
             nm     = true,
             job    = 'pld/pld',
             levels = {
-                [75] = { acc = 320, eva = 300, agi = 76, int = 76, mnd = 101, chr = 101, dex = 89, def = 375,
+                [75] = { acc = 320, eva = 300, agi = 76, int = 76, mnd = 101, chr = 101, dex = 89, def = 427,
                          attack_skill = 256 },
-                [76] = { acc = 325, eva = 304, agi = 77, int = 77, mnd = 103, chr = 103, dex = 89, def = 379,
+                [76] = { acc = 325, eva = 304, agi = 77, int = 77, mnd = 103, chr = 103, dex = 89, def = 432,
                          attack_skill = 261 },
-                [77] = { acc = 331, eva = 310, agi = 78, int = 78, mnd = 104, chr = 104, dex = 90, def = 385,
+                [77] = { acc = 331, eva = 310, agi = 78, int = 78, mnd = 104, chr = 104, dex = 90, def = 438,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -7197,7 +7197,7 @@ return {
                 } },
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1520 },  -- jar of goblin grease
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -7245,11 +7245,11 @@ return {
             nm     = true,
             job    = 'drg/drg',
             levels = {
-                [75] = { acc = 345, eva = 316, agi = 94, int = 82, mnd = 89, chr = 101, dex = 94, def = 320,
+                [75] = { acc = 345, eva = 316, agi = 94, int = 82, mnd = 89, chr = 101, dex = 94, def = 364,
                          attack_skill = 256 },
-                [76] = { acc = 350, eva = 321, agi = 95, int = 82, mnd = 89, chr = 103, dex = 95, def = 325,
+                [76] = { acc = 350, eva = 321, agi = 95, int = 82, mnd = 89, chr = 103, dex = 95, def = 370,
                          attack_skill = 261 },
-                [77] = { acc = 356, eva = 327, agi = 96, int = 84, mnd = 90, chr = 104, dex = 96, def = 331,
+                [77] = { acc = 356, eva = 327, agi = 96, int = 84, mnd = 90, chr = 104, dex = 96, def = 377,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -7273,7 +7273,7 @@ return {
                 } },
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1520 },  -- jar of goblin grease
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -7321,11 +7321,11 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [75] = { acc = 326, eva = 288, agi = 101, int = 115, mnd = 89, chr = 94, dex = 101, def = 311,
+                [75] = { acc = 326, eva = 288, agi = 101, int = 115, mnd = 89, chr = 94, dex = 101, def = 354,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 294, agi = 103, int = 115, mnd = 89, chr = 95, dex = 103, def = 315,
+                [76] = { acc = 332, eva = 294, agi = 103, int = 115, mnd = 89, chr = 95, dex = 103, def = 359,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 299, agi = 104, int = 117, mnd = 90, chr = 96, dex = 104, def = 321,
+                [77] = { acc = 338, eva = 299, agi = 104, int = 117, mnd = 90, chr = 96, dex = 104, def = 365,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -7349,7 +7349,7 @@ return {
                 } },
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1520 },  -- jar of goblin grease
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -7397,11 +7397,11 @@ return {
             nm     = true,
             job    = 'mnk/mnk',
             levels = {
-                [75] = { acc = 329, eva = 310, agi = 82, int = 76, mnd = 94, chr = 89, dex = 107, def = 327,
+                [75] = { acc = 329, eva = 310, agi = 82, int = 76, mnd = 94, chr = 89, dex = 107, def = 372,
                          attack_skill = 256 },
-                [76] = { acc = 334, eva = 315, agi = 82, int = 77, mnd = 95, chr = 89, dex = 107, def = 331,
+                [76] = { acc = 334, eva = 315, agi = 82, int = 77, mnd = 95, chr = 89, dex = 107, def = 377,
                          attack_skill = 261 },
-                [77] = { acc = 341, eva = 321, agi = 84, int = 78, mnd = 96, chr = 90, dex = 110, def = 337,
+                [77] = { acc = 341, eva = 321, agi = 84, int = 78, mnd = 96, chr = 90, dex = 110, def = 384,
                          attack_skill = 266 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -7425,7 +7425,7 @@ return {
                 } },
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1520 },  -- jar of goblin grease
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -7473,7 +7473,7 @@ return {
             nm     = true,
             job    = 'bst/bst',
             levels = {
-                [82] = { acc = 367, eva = 339, agi = 88, int = 95, mnd = 95, chr = 122, dex = 109, def = 353,
+                [82] = { acc = 367, eva = 339, agi = 88, int = 95, mnd = 95, chr = 122, dex = 109, def = 402,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -7546,7 +7546,7 @@ return {
             nm     = true,
             job    = 'brd/brd',
             levels = {
-                [82] = { acc = 363, eva = 330, agi = 88, int = 101, mnd = 101, chr = 115, dex = 101, def = 353,
+                [82] = { acc = 363, eva = 330, agi = 88, int = 101, mnd = 101, chr = 115, dex = 101, def = 402,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -7619,7 +7619,7 @@ return {
             nm     = true,
             job    = 'whm/whm',
             levels = {
-                [82] = { acc = 357, eva = 317, agi = 95, int = 95, mnd = 122, chr = 109, dex = 88, def = 353,
+                [82] = { acc = 357, eva = 317, agi = 95, int = 95, mnd = 122, chr = 109, dex = 88, def = 1221,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -7659,7 +7659,7 @@ return {
             nm     = true,
             job    = 'smn/smn',
             levels = {
-                [82] = { acc = 360, eva = 320, agi = 101, int = 115, mnd = 115, chr = 115, dex = 95, def = 347,
+                [82] = { acc = 360, eva = 320, agi = 101, int = 115, mnd = 115, chr = 115, dex = 95, def = 395,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -7731,7 +7731,7 @@ return {
             ids    = { 148 },
             nm     = true,
             levels = {
-                [82] = { acc = 367, eva = 349, agi = 109, int = 88, mnd = 88, chr = 95, dex = 109, def = 363,
+                [82] = { acc = 367, eva = 349, agi = 109, int = 88, mnd = 88, chr = 95, dex = 109, def = 413,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -7804,7 +7804,7 @@ return {
             nm     = true,
             job    = 'rng/rng',
             levels = {
-                [82] = { acc = 411, eva = 331, agi = 122, int = 95, mnd = 101, chr = 95, dex = 101, def = 353,
+                [82] = { acc = 411, eva = 331, agi = 122, int = 95, mnd = 101, chr = 95, dex = 101, def = 402,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -7877,7 +7877,7 @@ return {
             nm     = true,
             job    = 'pld/pld',
             levels = {
-                [82] = { acc = 360, eva = 336, agi = 82, int = 82, mnd = 109, chr = 109, dex = 95, def = 412,
+                [82] = { acc = 360, eva = 336, agi = 82, int = 82, mnd = 109, chr = 109, dex = 95, def = 469,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -7950,7 +7950,7 @@ return {
             nm     = true,
             job    = 'nin/nin',
             levels = {
-                [82] = { acc = 370, eva = 370, agi = 115, int = 101, mnd = 82, chr = 88, dex = 115, def = 357,
+                [82] = { acc = 370, eva = 370, agi = 115, int = 101, mnd = 82, chr = 88, dex = 115, def = 406,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -8023,7 +8023,7 @@ return {
             nm     = true,
             job    = 'drg/drg',
             levels = {
-                [82] = { acc = 385, eva = 353, agi = 101, int = 88, mnd = 95, chr = 109, dex = 101, def = 357,
+                [82] = { acc = 385, eva = 353, agi = 101, int = 88, mnd = 95, chr = 109, dex = 101, def = 406,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -8095,7 +8095,7 @@ return {
             nm     = true,
             job    = 'sam/sam',
             levels = {
-                [82] = { acc = 367, eva = 353, agi = 101, int = 95, mnd = 95, chr = 101, dex = 109, def = 357,
+                [82] = { acc = 367, eva = 353, agi = 101, int = 95, mnd = 95, chr = 101, dex = 109, def = 406,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -8168,7 +8168,7 @@ return {
             nm     = true,
             job    = 'rdm/rdm',
             levels = {
-                [82] = { acc = 363, eva = 333, agi = 95, int = 109, mnd = 109, chr = 101, dex = 101, def = 350,
+                [82] = { acc = 363, eva = 333, agi = 95, int = 109, mnd = 109, chr = 101, dex = 101, def = 399,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -8240,11 +8240,11 @@ return {
             ids    = { 180, 203, 230, 252 },
             nm     = true,
             levels = {
-                [75] = { acc = 326, eva = 312, agi = 101, int = 82, mnd = 82, chr = 89, dex = 101, def = 327,
+                [75] = { acc = 326, eva = 312, agi = 101, int = 82, mnd = 82, chr = 89, dex = 101, def = 434,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 317, agi = 103, int = 82, mnd = 82, chr = 89, dex = 103, def = 331,
+                [76] = { acc = 332, eva = 317, agi = 103, int = 82, mnd = 82, chr = 89, dex = 103, def = 440,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 323, agi = 104, int = 84, mnd = 84, chr = 90, dex = 104, def = 337,
+                [77] = { acc = 338, eva = 323, agi = 104, int = 84, mnd = 84, chr = 90, dex = 104, def = 448,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -8258,7 +8258,7 @@ return {
                 { rate = 10, item = 1469 },  -- chunk of wootz ore
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1521 },  -- vial of slime juice
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -8306,11 +8306,11 @@ return {
             nm     = true,
             job    = 'rdm/rdm',
             levels = {
-                [75] = { acc = 323, eva = 297, agi = 89, int = 101, mnd = 101, chr = 94, dex = 94, def = 314,
+                [75] = { acc = 323, eva = 297, agi = 89, int = 101, mnd = 101, chr = 94, dex = 94, def = 417,
                          attack_skill = 256 },
-                [76] = { acc = 328, eva = 302, agi = 89, int = 103, mnd = 103, chr = 95, dex = 95, def = 318,
+                [76] = { acc = 328, eva = 302, agi = 89, int = 103, mnd = 103, chr = 95, dex = 95, def = 422,
                          attack_skill = 261 },
-                [77] = { acc = 334, eva = 307, agi = 90, int = 104, mnd = 104, chr = 96, dex = 96, def = 324,
+                [77] = { acc = 334, eva = 307, agi = 90, int = 104, mnd = 104, chr = 96, dex = 96, def = 430,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -8324,7 +8324,7 @@ return {
                 { rate = 10, item = 1469 },  -- chunk of wootz ore
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1521 },  -- vial of slime juice
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -8372,11 +8372,11 @@ return {
             nm     = true,
             job    = 'nin/nin',
             levels = {
-                [75] = { acc = 329, eva = 331, agi = 107, int = 94, mnd = 76, chr = 82, dex = 107, def = 320,
+                [75] = { acc = 329, eva = 331, agi = 107, int = 94, mnd = 76, chr = 82, dex = 107, def = 425,
                          attack_skill = 256 },
-                [76] = { acc = 334, eva = 336, agi = 107, int = 95, mnd = 77, chr = 82, dex = 107, def = 325,
+                [76] = { acc = 334, eva = 336, agi = 107, int = 95, mnd = 77, chr = 82, dex = 107, def = 432,
                          attack_skill = 261 },
-                [77] = { acc = 341, eva = 343, agi = 110, int = 96, mnd = 78, chr = 84, dex = 110, def = 331,
+                [77] = { acc = 341, eva = 343, agi = 110, int = 96, mnd = 78, chr = 84, dex = 110, def = 440,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -8390,7 +8390,7 @@ return {
                 { rate = 10, item = 1469 },  -- chunk of wootz ore
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1521 },  -- vial of slime juice
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -8438,7 +8438,7 @@ return {
             nm     = true,
             job    = 'thf/thf',
             levels = {
-                [82] = { acc = 374, eva = 418, agi = 115, int = 109, mnd = 82, chr = 82, dex = 122, def = 353,
+                [82] = { acc = 374, eva = 418, agi = 115, int = 109, mnd = 82, chr = 82, dex = 122, def = 469,
                          attack_skill = 293 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -8501,11 +8501,11 @@ return {
             nm     = true,
             job    = 'rng/rng',
             levels = {
-                [75] = { acc = 371, eva = 295, agi = 115, int = 89, mnd = 94, chr = 89, dex = 94, def = 317,
+                [75] = { acc = 371, eva = 295, agi = 115, int = 89, mnd = 94, chr = 89, dex = 94, def = 421,
                          attack_skill = 256 },
-                [76] = { acc = 376, eva = 300, agi = 115, int = 89, mnd = 95, chr = 89, dex = 95, def = 321,
+                [76] = { acc = 376, eva = 300, agi = 115, int = 89, mnd = 95, chr = 89, dex = 95, def = 426,
                          attack_skill = 261 },
-                [77] = { acc = 382, eva = 305, agi = 117, int = 90, mnd = 96, chr = 90, dex = 96, def = 327,
+                [77] = { acc = 382, eva = 305, agi = 117, int = 90, mnd = 96, chr = 90, dex = 96, def = 434,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -8519,7 +8519,7 @@ return {
                 { rate = 10, item = 1469 },  -- chunk of wootz ore
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1521 },  -- vial of slime juice
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -8567,7 +8567,7 @@ return {
             nm     = true,
             job    = 'drk/drk',
             levels = {
-                [82] = { acc = 367, eva = 345, agi = 101, int = 109, mnd = 82, chr = 82, dex = 109, def = 357,
+                [82] = { acc = 367, eva = 345, agi = 101, int = 109, mnd = 82, chr = 82, dex = 109, def = 474,
                          attack_skill = 293 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -8630,11 +8630,11 @@ return {
             nm     = true,
             job    = 'brd/brd',
             levels = {
-                [75] = { acc = 323, eva = 294, agi = 82, int = 94, mnd = 94, chr = 107, dex = 94, def = 317,
+                [75] = { acc = 323, eva = 294, agi = 82, int = 94, mnd = 94, chr = 107, dex = 94, def = 421,
                          attack_skill = 256 },
-                [76] = { acc = 328, eva = 299, agi = 82, int = 95, mnd = 95, chr = 107, dex = 95, def = 321,
+                [76] = { acc = 328, eva = 299, agi = 82, int = 95, mnd = 95, chr = 107, dex = 95, def = 426,
                          attack_skill = 261 },
-                [77] = { acc = 334, eva = 304, agi = 84, int = 96, mnd = 96, chr = 110, dex = 96, def = 327,
+                [77] = { acc = 334, eva = 304, agi = 84, int = 96, mnd = 96, chr = 110, dex = 96, def = 434,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -8648,7 +8648,7 @@ return {
                 { rate = 10, item = 1469 },  -- chunk of wootz ore
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1521 },  -- vial of slime juice
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -8696,11 +8696,11 @@ return {
             nm     = true,
             job    = 'drg/drg',
             levels = {
-                [75] = { acc = 345, eva = 316, agi = 94, int = 82, mnd = 89, chr = 101, dex = 94, def = 320,
+                [75] = { acc = 345, eva = 316, agi = 94, int = 82, mnd = 89, chr = 101, dex = 94, def = 425,
                          attack_skill = 256 },
-                [76] = { acc = 350, eva = 321, agi = 95, int = 82, mnd = 89, chr = 103, dex = 95, def = 325,
+                [76] = { acc = 350, eva = 321, agi = 95, int = 82, mnd = 89, chr = 103, dex = 95, def = 432,
                          attack_skill = 261 },
-                [77] = { acc = 356, eva = 327, agi = 96, int = 84, mnd = 90, chr = 104, dex = 96, def = 331,
+                [77] = { acc = 356, eva = 327, agi = 96, int = 84, mnd = 90, chr = 104, dex = 96, def = 440,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -8713,7 +8713,7 @@ return {
                 { rate = 10, item = 1469 },  -- chunk of wootz ore
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1521 },  -- vial of slime juice
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -8761,7 +8761,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [65] = { acc = 272, eva = 238, agi = 90, int = 102, mnd = 80, chr = 84, dex = 90, def = 259,
+                [65] = { acc = 272, eva = 238, agi = 90, int = 102, mnd = 80, chr = 84, dex = 90, def = 1219,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -8797,7 +8797,7 @@ return {
             nm     = true,
             job    = 'mnk/mnk',
             levels = {
-                [82] = { acc = 370, eva = 347, agi = 88, int = 82, mnd = 101, chr = 95, dex = 115, def = 364,
+                [82] = { acc = 370, eva = 347, agi = 88, int = 82, mnd = 101, chr = 95, dex = 115, def = 484,
                          attack_skill = 293 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -8859,7 +8859,7 @@ return {
             nm     = true,
             job    = 'whm/whm',
             levels = {
-                [82] = { acc = 357, eva = 317, agi = 95, int = 95, mnd = 122, chr = 109, dex = 88, def = 353,
+                [82] = { acc = 357, eva = 317, agi = 95, int = 95, mnd = 122, chr = 109, dex = 88, def = 469,
                          attack_skill = 293 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -8921,7 +8921,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [82] = { acc = 367, eva = 324, agi = 109, int = 122, mnd = 95, chr = 101, dex = 109, def = 347,
+                [82] = { acc = 367, eva = 324, agi = 109, int = 122, mnd = 95, chr = 101, dex = 109, def = 461,
                          attack_skill = 293 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -8983,7 +8983,7 @@ return {
             nm     = true,
             job    = 'bst/bst',
             levels = {
-                [82] = { acc = 367, eva = 339, agi = 88, int = 95, mnd = 95, chr = 122, dex = 109, def = 353,
+                [82] = { acc = 367, eva = 339, agi = 88, int = 95, mnd = 95, chr = 122, dex = 109, def = 469,
                          attack_skill = 293 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -9046,11 +9046,11 @@ return {
             nm     = true,
             job    = 'smn/smn',
             levels = {
-                [75] = { acc = 320, eva = 285, agi = 94, int = 107, mnd = 107, chr = 107, dex = 89, def = 311,
+                [75] = { acc = 320, eva = 285, agi = 94, int = 107, mnd = 107, chr = 107, dex = 89, def = 413,
                          attack_skill = 256 },
-                [76] = { acc = 325, eva = 290, agi = 95, int = 107, mnd = 107, chr = 107, dex = 89, def = 315,
+                [76] = { acc = 325, eva = 290, agi = 95, int = 107, mnd = 107, chr = 107, dex = 89, def = 418,
                          attack_skill = 261 },
-                [77] = { acc = 331, eva = 295, agi = 96, int = 110, mnd = 110, chr = 110, dex = 90, def = 321,
+                [77] = { acc = 331, eva = 295, agi = 96, int = 110, mnd = 110, chr = 110, dex = 90, def = 426,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -9064,7 +9064,7 @@ return {
                 { rate = 10, item = 1469 },  -- chunk of wootz ore
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1521 },  -- vial of slime juice
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -9112,7 +9112,7 @@ return {
             nm     = true,
             job    = 'sam/sam',
             levels = {
-                [82] = { acc = 367, eva = 353, agi = 101, int = 95, mnd = 95, chr = 101, dex = 109, def = 357,
+                [82] = { acc = 367, eva = 353, agi = 101, int = 95, mnd = 95, chr = 101, dex = 109, def = 474,
                          attack_skill = 293 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -9175,7 +9175,7 @@ return {
             nm     = true,
             job    = 'drg/drg',
             levels = {
-                [82] = { acc = 385, eva = 353, agi = 101, int = 88, mnd = 95, chr = 109, dex = 101, def = 357,
+                [82] = { acc = 385, eva = 353, agi = 101, int = 88, mnd = 95, chr = 109, dex = 101, def = 474,
                          attack_skill = 293 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -9237,11 +9237,11 @@ return {
             nm     = true,
             job    = 'thf/thf',
             levels = {
-                [75] = { acc = 333, eva = 379, agi = 107, int = 101, mnd = 76, chr = 76, dex = 115, def = 317,
+                [75] = { acc = 333, eva = 379, agi = 107, int = 101, mnd = 76, chr = 76, dex = 115, def = 421,
                          attack_skill = 256 },
-                [76] = { acc = 338, eva = 384, agi = 107, int = 103, mnd = 77, chr = 77, dex = 115, def = 321,
+                [76] = { acc = 338, eva = 384, agi = 107, int = 103, mnd = 77, chr = 77, dex = 115, def = 426,
                          attack_skill = 261 },
-                [77] = { acc = 344, eva = 391, agi = 110, int = 104, mnd = 78, chr = 78, dex = 117, def = 327,
+                [77] = { acc = 344, eva = 391, agi = 110, int = 104, mnd = 78, chr = 78, dex = 117, def = 434,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -9255,7 +9255,7 @@ return {
                 { rate = 10, item = 1469 },  -- chunk of wootz ore
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1521 },  -- vial of slime juice
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -9303,11 +9303,11 @@ return {
             nm     = true,
             job    = 'drk/drk',
             levels = {
-                [75] = { acc = 326, eva = 309, agi = 94, int = 101, mnd = 76, chr = 76, dex = 101, def = 320,
+                [75] = { acc = 326, eva = 309, agi = 94, int = 101, mnd = 76, chr = 76, dex = 101, def = 425,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 313, agi = 95, int = 103, mnd = 77, chr = 77, dex = 103, def = 325,
+                [76] = { acc = 332, eva = 313, agi = 95, int = 103, mnd = 77, chr = 77, dex = 103, def = 432,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 319, agi = 96, int = 104, mnd = 78, chr = 78, dex = 104, def = 331,
+                [77] = { acc = 338, eva = 319, agi = 96, int = 104, mnd = 78, chr = 78, dex = 104, def = 440,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -9321,7 +9321,7 @@ return {
                 { rate = 10, item = 1469 },  -- chunk of wootz ore
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1521 },  -- vial of slime juice
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -9369,11 +9369,11 @@ return {
             nm     = true,
             job    = 'mnk/mnk',
             levels = {
-                [75] = { acc = 329, eva = 310, agi = 82, int = 76, mnd = 94, chr = 89, dex = 107, def = 327,
+                [75] = { acc = 329, eva = 310, agi = 82, int = 76, mnd = 94, chr = 89, dex = 107, def = 434,
                          attack_skill = 256 },
-                [76] = { acc = 334, eva = 315, agi = 82, int = 77, mnd = 95, chr = 89, dex = 107, def = 331,
+                [76] = { acc = 334, eva = 315, agi = 82, int = 77, mnd = 95, chr = 89, dex = 107, def = 440,
                          attack_skill = 261 },
-                [77] = { acc = 341, eva = 321, agi = 84, int = 78, mnd = 96, chr = 90, dex = 110, def = 337,
+                [77] = { acc = 341, eva = 321, agi = 84, int = 78, mnd = 96, chr = 90, dex = 110, def = 448,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -9386,7 +9386,7 @@ return {
                 { rate = 10, item = 1469 },  -- chunk of wootz ore
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1521 },  -- vial of slime juice
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -9434,7 +9434,7 @@ return {
             nm     = true,
             job    = 'pld/pld',
             levels = {
-                [82] = { acc = 360, eva = 336, agi = 82, int = 82, mnd = 109, chr = 109, dex = 95, def = 412,
+                [82] = { acc = 360, eva = 336, agi = 82, int = 82, mnd = 109, chr = 109, dex = 95, def = 547,
                          attack_skill = 293 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -9497,11 +9497,11 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [75] = { acc = 326, eva = 288, agi = 101, int = 115, mnd = 89, chr = 94, dex = 101, def = 311,
+                [75] = { acc = 326, eva = 288, agi = 101, int = 115, mnd = 89, chr = 94, dex = 101, def = 413,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 294, agi = 103, int = 115, mnd = 89, chr = 95, dex = 103, def = 315,
+                [76] = { acc = 332, eva = 294, agi = 103, int = 115, mnd = 89, chr = 95, dex = 103, def = 418,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 299, agi = 104, int = 117, mnd = 90, chr = 96, dex = 104, def = 321,
+                [77] = { acc = 338, eva = 299, agi = 104, int = 117, mnd = 90, chr = 96, dex = 104, def = 426,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -9514,7 +9514,7 @@ return {
                 { rate = 10, item = 1469 },  -- chunk of wootz ore
                 { rate = 10, item = 1470 },  -- sparkling stone
                 { rate = 10, item = 1521 },  -- vial of slime juice
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -9562,7 +9562,7 @@ return {
             nm     = true,
             job    = 'nin/nin',
             levels = {
-                [82] = { acc = 370, eva = 370, agi = 115, int = 101, mnd = 82, chr = 88, dex = 115, def = 357,
+                [82] = { acc = 370, eva = 370, agi = 115, int = 101, mnd = 82, chr = 88, dex = 115, def = 474,
                          attack_skill = 293 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -9625,7 +9625,7 @@ return {
             nm     = true,
             job    = 'brd/brd',
             levels = {
-                [82] = { acc = 363, eva = 330, agi = 88, int = 101, mnd = 101, chr = 115, dex = 101, def = 353,
+                [82] = { acc = 363, eva = 330, agi = 88, int = 101, mnd = 101, chr = 115, dex = 101, def = 469,
                          attack_skill = 293 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -9688,7 +9688,7 @@ return {
             nm     = true,
             job    = 'smn/smn',
             levels = {
-                [82] = { acc = 360, eva = 320, agi = 101, int = 115, mnd = 115, chr = 115, dex = 95, def = 347,
+                [82] = { acc = 360, eva = 320, agi = 101, int = 115, mnd = 115, chr = 115, dex = 95, def = 461,
                          attack_skill = 293 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -9751,7 +9751,7 @@ return {
             nm     = true,
             job    = 'rdm/rdm',
             levels = {
-                [82] = { acc = 363, eva = 333, agi = 95, int = 109, mnd = 109, chr = 101, dex = 101, def = 350,
+                [82] = { acc = 363, eva = 333, agi = 95, int = 109, mnd = 109, chr = 101, dex = 101, def = 465,
                          attack_skill = 293 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -9814,7 +9814,7 @@ return {
             nm     = true,
             job    = 'rdm/rdm',
             levels = {
-                [65] = { acc = 269, eva = 246, agi = 80, int = 90, mnd = 90, chr = 84, dex = 84, def = 262,
+                [65] = { acc = 269, eva = 246, agi = 80, int = 90, mnd = 90, chr = 84, dex = 84, def = 906,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = 1, wind = -1, earth = -1, thunder = -1, water = -2, light = -1, dark = -1,
@@ -10213,7 +10213,7 @@ return {
                 { rate = 10, item = 1516 },  -- griffon hide
                 { rate = 10, item = 1517 },  -- giant frozen head
                 { rate = 10, item = 1519 },  -- fresh orc liver
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -10280,7 +10280,7 @@ return {
                 { rate = 10, item = 1516 },  -- griffon hide
                 { rate = 10, item = 1517 },  -- giant frozen head
                 { rate = 10, item = 1519 },  -- fresh orc liver
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -10347,7 +10347,7 @@ return {
                 { rate = 10, item = 1516 },  -- griffon hide
                 { rate = 10, item = 1517 },  -- giant frozen head
                 { rate = 10, item = 1519 },  -- fresh orc liver
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -10414,7 +10414,7 @@ return {
                 { rate = 10, item = 1516 },  -- griffon hide
                 { rate = 10, item = 1517 },  -- giant frozen head
                 { rate = 10, item = 1519 },  -- fresh orc liver
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -10542,7 +10542,7 @@ return {
                 { rate = 10, item = 1516 },  -- griffon hide
                 { rate = 10, item = 1517 },  -- giant frozen head
                 { rate = 10, item = 1519 },  -- fresh orc liver
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -10609,7 +10609,7 @@ return {
                 { rate = 10, item = 1516 },  -- griffon hide
                 { rate = 10, item = 1517 },  -- giant frozen head
                 { rate = 10, item = 1519 },  -- fresh orc liver
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -10676,7 +10676,7 @@ return {
                 { rate = 10, item = 1516 },  -- griffon hide
                 { rate = 10, item = 1517 },  -- giant frozen head
                 { rate = 10, item = 1519 },  -- fresh orc liver
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -10742,7 +10742,7 @@ return {
                 { rate = 10, item = 1516 },  -- griffon hide
                 { rate = 10, item = 1517 },  -- giant frozen head
                 { rate = 10, item = 1519 },  -- fresh orc liver
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -10809,7 +10809,7 @@ return {
                 { rate = 10, item = 1516 },  -- griffon hide
                 { rate = 10, item = 1517 },  -- giant frozen head
                 { rate = 10, item = 1519 },  -- fresh orc liver
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -10876,7 +10876,7 @@ return {
                 { rate = 10, item = 1516 },  -- griffon hide
                 { rate = 10, item = 1517 },  -- giant frozen head
                 { rate = 10, item = 1519 },  -- fresh orc liver
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -11005,7 +11005,7 @@ return {
                 { rate = 10, item = 1516 },  -- griffon hide
                 { rate = 10, item = 1517 },  -- giant frozen head
                 { rate = 10, item = 1519 },  -- fresh orc liver
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -11422,7 +11422,7 @@ return {
             ids    = { 336 },
             nm     = true,
             levels = {
-                [82] = { acc = 367, eva = 349, agi = 109, int = 88, mnd = 88, chr = 95, dex = 109, def = 363,
+                [82] = { acc = 367, eva = 349, agi = 109, int = 88, mnd = 88, chr = 95, dex = 109, def = 482,
                          attack_skill = 293 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -11485,7 +11485,7 @@ return {
             nm     = true,
             job    = 'rng/rng',
             levels = {
-                [82] = { acc = 411, eva = 331, agi = 122, int = 95, mnd = 101, chr = 95, dex = 101, def = 353,
+                [82] = { acc = 411, eva = 331, agi = 122, int = 95, mnd = 101, chr = 95, dex = 101, def = 469,
                          attack_skill = 293 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -11548,7 +11548,7 @@ return {
             nm     = true,
             job    = 'whm/whm',
             levels = {
-                [82] = { acc = 357, eva = 317, agi = 95, int = 95, mnd = 122, chr = 109, dex = 88, def = 353,
+                [82] = { acc = 357, eva = 317, agi = 95, int = 95, mnd = 122, chr = 109, dex = 88, def = 402,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -11620,7 +11620,7 @@ return {
             nm     = true,
             job    = 'drk/drk',
             levels = {
-                [82] = { acc = 367, eva = 345, agi = 101, int = 109, mnd = 82, chr = 82, dex = 109, def = 357,
+                [82] = { acc = 367, eva = 345, agi = 101, int = 109, mnd = 82, chr = 82, dex = 109, def = 406,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -1, wind = -1, earth = -1, thunder = -1, water = -1, light = -2, dark = 1,
@@ -11817,7 +11817,7 @@ return {
             nm     = true,
             job    = 'thf/thf',
             levels = {
-                [82] = { acc = 374, eva = 418, agi = 115, int = 109, mnd = 82, chr = 82, dex = 122, def = 353,
+                [82] = { acc = 374, eva = 418, agi = 115, int = 109, mnd = 82, chr = 82, dex = 122, def = 367,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -11879,7 +11879,7 @@ return {
             nm     = true,
             job    = 'sam/sam',
             levels = {
-                [82] = { acc = 367, eva = 353, agi = 101, int = 95, mnd = 95, chr = 101, dex = 109, def = 357,
+                [82] = { acc = 367, eva = 353, agi = 101, int = 95, mnd = 95, chr = 101, dex = 109, def = 371,
                          attack_skill = 293 },
             },
             ranks  = { fire = -1, ice = -2, wind = 1, earth = 1, thunder = -1, water = -1, light = -1, dark = -1,
@@ -11943,7 +11943,7 @@ return {
             nm     = true,
             job    = 'blm/rdm',
             levels = {
-                [70] = { acc = 297, eva = 275, agi = 91, int = 103, mnd = 87, chr = 89, dex = 93, def = 285,
+                [70] = { acc = 297, eva = 275, agi = 91, int = 103, mnd = 87, chr = 89, dex = 93, def = 589,
                          attack_skill = 233 },
             },
             ranks  = { fire = 1, ice = 1, wind = 1, earth = 1, thunder = 1, water = 1, light = -1, dark = 7,
@@ -11983,7 +11983,7 @@ return {
             nm     = true,
             job    = 'mnk/mnk',
             levels = {
-                [82] = { acc = 370, eva = 347, agi = 88, int = 82, mnd = 101, chr = 95, dex = 115, def = 364,
+                [82] = { acc = 370, eva = 347, agi = 88, int = 82, mnd = 101, chr = 95, dex = 115, def = 527,
                          attack_skill = 293 },
             },
             ranks  = { fire = -2, ice = 4, light = -2, dark = 4, paralyze = 4, bind = 4, light_sleep = -2,
@@ -12005,7 +12005,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -12053,7 +12053,7 @@ return {
             nm     = true,
             job    = 'brd/brd',
             levels = {
-                [82] = { acc = 363, eva = 330, agi = 88, int = 101, mnd = 101, chr = 115, dex = 101, def = 353,
+                [82] = { acc = 363, eva = 330, agi = 88, int = 101, mnd = 101, chr = 115, dex = 101, def = 511,
                          attack_skill = 293 },
             },
             ranks  = { fire = -2, ice = 4, light = -2, dark = 4, paralyze = 4, bind = 4, light_sleep = -2,
@@ -12075,7 +12075,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -12123,7 +12123,7 @@ return {
             nm     = true,
             job    = 'rng/rng',
             levels = {
-                [82] = { acc = 411, eva = 331, agi = 122, int = 95, mnd = 101, chr = 95, dex = 101, def = 353,
+                [82] = { acc = 411, eva = 331, agi = 122, int = 95, mnd = 101, chr = 95, dex = 101, def = 511,
                          attack_skill = 293 },
             },
             ranks  = { fire = -2, ice = 4, light = -2, dark = 4, paralyze = 4, bind = 4, light_sleep = -2,
@@ -12145,7 +12145,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -12193,7 +12193,7 @@ return {
             nm     = true,
             job    = 'whm/whm',
             levels = {
-                [82] = { acc = 357, eva = 317, agi = 95, int = 95, mnd = 122, chr = 109, dex = 88, def = 353,
+                [82] = { acc = 357, eva = 317, agi = 95, int = 95, mnd = 122, chr = 109, dex = 88, def = 511,
                          attack_skill = 293 },
             },
             ranks  = { fire = -2, ice = 4, light = -2, dark = 4, paralyze = 4, bind = 4, light_sleep = -2,
@@ -12215,7 +12215,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -12263,7 +12263,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [82] = { acc = 367, eva = 324, agi = 109, int = 122, mnd = 95, chr = 101, dex = 109, def = 347,
+                [82] = { acc = 367, eva = 324, agi = 109, int = 122, mnd = 95, chr = 101, dex = 109, def = 503,
                          attack_skill = 293 },
             },
             ranks  = { fire = -2, ice = 4, light = -2, dark = 4, paralyze = 4, bind = 4, light_sleep = -2,
@@ -12285,7 +12285,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -12333,7 +12333,7 @@ return {
             nm     = true,
             job    = 'nin/nin',
             levels = {
-                [82] = { acc = 370, eva = 370, agi = 115, int = 101, mnd = 82, chr = 88, dex = 115, def = 357,
+                [82] = { acc = 370, eva = 370, agi = 115, int = 101, mnd = 82, chr = 88, dex = 115, def = 517,
                          attack_skill = 293 },
             },
             ranks  = { fire = -2, ice = 4, light = -2, dark = 4, paralyze = 4, bind = 4, light_sleep = -2,
@@ -12355,7 +12355,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -12403,7 +12403,7 @@ return {
             nm     = true,
             job    = 'drg/drg',
             levels = {
-                [82] = { acc = 385, eva = 353, agi = 101, int = 88, mnd = 95, chr = 109, dex = 101, def = 357,
+                [82] = { acc = 385, eva = 353, agi = 101, int = 88, mnd = 95, chr = 109, dex = 101, def = 517,
                          attack_skill = 293 },
             },
             ranks  = { fire = -2, ice = 4, light = -2, dark = 4, paralyze = 4, bind = 4, light_sleep = -2,
@@ -12425,7 +12425,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -12503,7 +12503,7 @@ return {
             nm     = true,
             job    = 'pld/pld',
             levels = {
-                [82] = { acc = 360, eva = 336, agi = 82, int = 82, mnd = 109, chr = 109, dex = 95, def = 412,
+                [82] = { acc = 360, eva = 336, agi = 82, int = 82, mnd = 109, chr = 109, dex = 95, def = 597,
                          attack_skill = 293 },
             },
             ranks  = { fire = -2, ice = 4, light = -2, dark = 4, paralyze = 4, bind = 4, light_sleep = -2,
@@ -12525,7 +12525,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -12572,7 +12572,7 @@ return {
             ids    = { 361, 375, 400, 452, 490, 491 },
             nm     = true,
             levels = {
-                [82] = { acc = 367, eva = 349, agi = 109, int = 88, mnd = 88, chr = 95, dex = 109, def = 363,
+                [82] = { acc = 367, eva = 349, agi = 109, int = 88, mnd = 88, chr = 95, dex = 109, def = 526,
                          attack_skill = 293 },
             },
             ranks  = { fire = -2, ice = 4, light = -2, dark = 4, paralyze = 4, bind = 4, light_sleep = -2,
@@ -12594,7 +12594,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -12642,7 +12642,7 @@ return {
             nm     = true,
             job    = 'rdm/rdm',
             levels = {
-                [82] = { acc = 363, eva = 333, agi = 95, int = 109, mnd = 109, chr = 101, dex = 101, def = 350,
+                [82] = { acc = 363, eva = 333, agi = 95, int = 109, mnd = 109, chr = 101, dex = 101, def = 507,
                          attack_skill = 293 },
             },
             ranks  = { fire = -2, ice = 4, light = -2, dark = 4, paralyze = 4, bind = 4, light_sleep = -2,
@@ -12664,7 +12664,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -12712,7 +12712,7 @@ return {
             nm     = true,
             job    = 'sam/sam',
             levels = {
-                [82] = { acc = 367, eva = 353, agi = 101, int = 95, mnd = 95, chr = 101, dex = 109, def = 357,
+                [82] = { acc = 367, eva = 353, agi = 101, int = 95, mnd = 95, chr = 101, dex = 109, def = 517,
                          attack_skill = 293 },
             },
             ranks  = { fire = -2, ice = 4, light = -2, dark = 4, paralyze = 4, bind = 4, light_sleep = -2,
@@ -12734,7 +12734,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -12782,7 +12782,7 @@ return {
             nm     = true,
             job    = 'thf/thf',
             levels = {
-                [82] = { acc = 374, eva = 418, agi = 115, int = 109, mnd = 82, chr = 82, dex = 122, def = 353,
+                [82] = { acc = 374, eva = 418, agi = 115, int = 109, mnd = 82, chr = 82, dex = 122, def = 511,
                          attack_skill = 293 },
             },
             ranks  = { fire = -2, ice = 4, light = -2, dark = 4, paralyze = 4, bind = 4, light_sleep = -2,
@@ -12804,7 +12804,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -12852,7 +12852,7 @@ return {
             nm     = true,
             job    = 'smn/smn',
             levels = {
-                [82] = { acc = 360, eva = 320, agi = 101, int = 115, mnd = 115, chr = 115, dex = 95, def = 347,
+                [82] = { acc = 360, eva = 320, agi = 101, int = 115, mnd = 115, chr = 115, dex = 95, def = 503,
                          attack_skill = 293 },
             },
             ranks  = { fire = -2, ice = 4, light = -2, dark = 4, paralyze = 4, bind = 4, light_sleep = -2,
@@ -12874,7 +12874,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -12950,7 +12950,7 @@ return {
             nm     = true,
             job    = 'drk/drk',
             levels = {
-                [82] = { acc = 367, eva = 345, agi = 101, int = 109, mnd = 82, chr = 82, dex = 109, def = 357,
+                [82] = { acc = 367, eva = 345, agi = 101, int = 109, mnd = 82, chr = 82, dex = 109, def = 517,
                          attack_skill = 293 },
             },
             ranks  = { fire = -2, ice = 4, light = -2, dark = 4, paralyze = 4, bind = 4, light_sleep = -2,
@@ -12972,7 +12972,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -13020,7 +13020,7 @@ return {
             nm     = true,
             job    = 'bst/bst',
             levels = {
-                [82] = { acc = 367, eva = 339, agi = 88, int = 95, mnd = 95, chr = 122, dex = 109, def = 353,
+                [82] = { acc = 367, eva = 339, agi = 88, int = 95, mnd = 95, chr = 122, dex = 109, def = 511,
                          attack_skill = 293 },
             },
             ranks  = { fire = -2, ice = 4, light = -2, dark = 4, paralyze = 4, bind = 4, light_sleep = -2,
@@ -13042,7 +13042,7 @@ return {
                     { 1452, 1 },  -- ordelle bronzepiece
                     { 1455, 1 },  -- one byne bill
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15088, 1 },  -- melee cyclas
                     { 15089, 1 },  -- clerics bliaut
                     { 15090, 1 },  -- sorcerers coat
@@ -13123,7 +13123,7 @@ return {
             ids    = { 485 },
             nm     = true,
             levels = {
-                [82] = { acc = 367, eva = 349, agi = 109, int = 88, mnd = 88, chr = 95, dex = 109, def = 363,
+                [82] = { acc = 367, eva = 349, agi = 109, int = 88, mnd = 88, chr = 95, dex = 109, def = 526,
                          attack_skill = 293 },
             },
             ranks  = { fire = -2, ice = 4, light = -2, dark = 4, paralyze = 4, bind = 4, light_sleep = -2,
@@ -13166,7 +13166,7 @@ return {
             ids    = { 492 },
             nm     = true,
             levels = {
-                [82] = { acc = 367, eva = 349, agi = 109, int = 88, mnd = 88, chr = 95, dex = 109, def = 363,
+                [82] = { acc = 367, eva = 349, agi = 109, int = 88, mnd = 88, chr = 95, dex = 109, def = 526,
                          attack_skill = 293 },
             },
             ranks  = { fire = -2, ice = 4, light = -2, dark = 4, paralyze = 4, bind = 4, light_sleep = -2,
@@ -13208,7 +13208,7 @@ return {
             ids    = { 499 },
             nm     = true,
             levels = {
-                [82] = { acc = 367, eva = 349, agi = 109, int = 88, mnd = 88, chr = 95, dex = 109, def = 363,
+                [82] = { acc = 367, eva = 349, agi = 109, int = 88, mnd = 88, chr = 95, dex = 109, def = 526,
                          attack_skill = 293 },
             },
             ranks  = { fire = -2, ice = 4, light = -2, dark = 4, paralyze = 4, bind = 4, light_sleep = -2,
@@ -13250,7 +13250,7 @@ return {
             ids    = { 506 },
             nm     = true,
             levels = {
-                [82] = { acc = 367, eva = 349, agi = 109, int = 88, mnd = 88, chr = 95, dex = 109, def = 363,
+                [82] = { acc = 367, eva = 349, agi = 109, int = 88, mnd = 88, chr = 95, dex = 109, def = 526,
                          attack_skill = 293 },
             },
             ranks  = { fire = -2, ice = 4, light = -2, dark = 4, paralyze = 4, bind = 4, light_sleep = -2,
@@ -13349,7 +13349,7 @@ return {
             ids    = { 521 },
             nm     = true,
             levels = {
-                [82] = { acc = 367, eva = 349, agi = 109, int = 88, mnd = 88, chr = 95, dex = 109, def = 363,
+                [82] = { acc = 367, eva = 349, agi = 109, int = 88, mnd = 88, chr = 95, dex = 109, def = 526,
                          attack_skill = 293 },
             },
             ranks  = { fire = -2, ice = 4, light = -2, dark = 4, paralyze = 4, bind = 4, light_sleep = -2,
@@ -13392,7 +13392,7 @@ return {
             nm     = true,
             job    = 'rdm/blm',
             levels = {
-                [82] = { acc = 365, eva = 336, agi = 100, int = 113, mnd = 104, chr = 101, dex = 104, def = 349,
+                [82] = { acc = 365, eva = 336, agi = 100, int = 113, mnd = 104, chr = 101, dex = 104, def = 722,
                          attack_skill = 293 },
             },
             ranks  = { fire = 1, ice = 1, wind = 1, earth = 1, thunder = 1, water = 1, light = -1, dark = 7,

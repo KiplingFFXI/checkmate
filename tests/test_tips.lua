@@ -63,7 +63,7 @@ expect('and less with the rank\'s half on top, which still says what the rank do
     .. 'too. With its own water damage taken on top, water nukes do 75% less damage to it.');
 expect('more damage', element({ magic_dmg = { ice = 100 } }, 'ice'), 'Ice. Ice nukes do 100% more damage to it.');
 expect('extra magic evasion', element({ meva = { water = 10 } }, 'water'),
-    'Water. It has extra magic evasion against water, so water spells land less often.');
+    'Water. It has extra magic evasion against water. Status spells tied to a resist trait skip this bonus.');
 local LOWEST = 'Its resistance rank to ice is its lowest, so ice nukes and effects that go by ice land on it more '
     .. 'often than those of an element with a higher rank.';
 local alone = { ranks = { fire = -2, ice = -3, wind = -2, earth = -2, thunder = -2, water = -2, light = -2,

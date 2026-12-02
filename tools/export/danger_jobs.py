@@ -18,14 +18,14 @@ GUARDS = {
     'scripts/mixins/job_special.lua': '6e578870a225d6a8900de4a4861137f14c02a7c7f46d4257fa9b41587d354557',
     'scripts/enum/mob_skill.lua': 'c0ebdf3978847aa2e94a99224202e140506b956ba87934b30d310208bb0b5187',
     'scripts/globals/dynamis/dynamis_mobinfo.lua': 'cb01a238320f744784bb38478d0f516a5e6bd7b4956e44d6ab86c96f9972d176',
-    'scripts/zones/AlTaieu/mobs/Absolute_Virtue.lua': '3d2464d301b360f3b0ace6cb508429ca0c15749fa0eefbbfbd6492bd3f46cc36',
-    'scripts/zones/Dynamis-Xarcabard/mobs/Dynamis_Lord.lua': '1920e35de7eaafc99cf7d92465c38156f804b5396f2411a4a108b1f6337aee6d',
+    'scripts/zones/AlTaieu/mobs/Absolute_Virtue.lua': '98c772a879ce0d9b72bfd766d58839e6560c3fe02f41185df33262eba544ea45',
+    'scripts/zones/Dynamis-Xarcabard/mobs/Dynamis_Lord.lua': '21f063e9f02b0dc804f560b5a53fbbfea4fcbbffee31f2eedfd7a89d803d8b54',
     'scripts/zones/Grand_Palace_of_HuXzoi/mobs/Ixghrah.lua': '3d16f2bdb0ab84321f5fa0dd0227bf33db5bc33fefba6f01ca70da098aba19c4',
     'scripts/zones/Monarch_Linn/mobs/Hotupuku.lua': 'cbf01706e74caa071332d1c7629f812c766a0f296afa30a4856bedacd3fc6bbe',
     'scripts/zones/Waughroon_Shrine/mobs/Osschaart.lua': '9c6b6fea8a7903bae528880e1611f3437c8a58f187e66bc4d4a6b04a9547b7a6',
     'scripts/zones/Mine_Shaft_2716/mobs/Fantoccini.lua': '8255cc0df3b660802bcecef52368785f45264e88d677512b8bbb255245d302a9',
     'scripts/globals/dynamis/zonemechs/buburimu.lua': '65d2fd3dd8438643e54dd2bff6d6907208db0fc1034d09ec9586ebb86392926b',
-    'modules/phoenix/dynamis/lua/dynamis_overrides.lua': '40a7f3dac6b13789d48a036f19c61f2db9061211526646ad641cfdf78a067b5b',
+    'modules/phoenix/dynamis/lua/dynamis_overrides.lua': '4797a61fd022d63a528fd09ab2407e55a1d4791f3a1fa9641c6f8605f1aeb1af',
 }
 
 # Each path has a reviewed table-to-useMobAbility route. The effective callback must retain that route.

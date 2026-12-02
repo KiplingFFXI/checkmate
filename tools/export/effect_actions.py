@@ -8,20 +8,21 @@ from . import lua_source
 HELPERS = {
     'modules/module_utils.lua': 'e6a96f7f7a73e02a53a436440524b67ae94735e3488ac1466455a18a19919b5c',
     'scripts/globals/bluemagic.lua': 'a3031bafea601c1a2acf83bf8fa0a32b969e566bab2b9688093e30ed41eee46a',
-    'scripts/globals/weaponskills.lua': '2934a6720464b53e5a80f45198b6165df5461be378af7726d6635e3501e81d61',
-    'scripts/globals/spells/absorb_spell.lua': 'ab296eede4669210021dfb043bd951c1392934c670416b07eddee9cec46e5037',
-    'src/map/action/action.h': '6013e5670f23c0d2b631fe16afb39e983251fa6654dc7b8cff7792ed3cf2ca3c',
+    'scripts/globals/weaponskills.lua': '44b9775eeb5b57142b044eb01859f5fa8e0202fccfb19a5614a782a9d218ed1b',
+    'scripts/globals/spells/absorb_spell.lua': 'eb7620af62e397b3467b9798ab9f1cec952d16328a0730b9ddf4a1c01a5647d4',
+    'src/map/action/action.h': 'be7f8dae416291189713caaeead7752371fba205b1d90abd2147e10c6625da68',
     'src/map/enums/action/react_kind.h': '452e4a905923fca0826cfee8c12847da8602adab3854b5f2729cb0ec43a7211c',
-    'src/map/utils/messageutils.cpp': 'c72873a032924975eaf58d7fab209e4945991d57d528ec420020b20e7496e3d3',
-    'src/map/utils/messageutils.h': '5972e4d1f00bd8fe2b842985f7498710afe3194440cb12175a9a2eab681fd1c2',
-    'src/map/ai/states/item_state.cpp': 'cc21468e41ddbd63047182c439dcaaea5b0a49d280e21619f61bcf80c0a5c402',
+    'src/map/utils/messageutils.cpp': '4088bc8449214cc5308ee34425847c64507c6c058dd97146be82518278552f10',
+    'src/map/utils/messageutils.h': '69495e1feaf503acdf1ec906ad9002f4970406185005df62394db467098061d3',
+    'src/map/ai/states/item_state.cpp': 'ce2cd6968637d9226c236de138eacc475cddc99d7a2dbff66738250d010b985d',
     'scripts/items/bottle_of_psychoanima.lua': 'e082eed36c9e035eb47d6887e5c3795d756b9a163c916fb51a8f2feaddeb9191',
     'scripts/items/bottle_of_hysteroanima.lua': '06e74783db97094297d7ed01f3b49a6803daf69e2421c47f9dedad5e7cf6848e',
     'scripts/items/ccb_polymer_pump.lua': '65555714957c34b49ea1dd1bf0bdead61a67bd9acb3978bfe00c79ccaae6c333',
     'scripts/effects/tomahawk.lua': '0dd0db89f80863b0247d7bf0545cea0e34edbbb9575816d61c4b28d43b99c104',
-    'scripts/enum/msg.lua': '4fbd7753ff4c7215bf86b3bc1472e1a51e43d696b66aee125a8c5d569dc29546',
+    'scripts/enum/msg.lua': 'ea910dc5d3be2ca869d5d958184c6c7f9c1c5546d07e56ae2097553f325000c8',
+    'data/enums/msg_basic.yaml': 'cbd4061fa43164cda642c86a9212bde1b58b180b014f4428da747d46b40d3647',
 }
-MODULES = '64edcdebd757691673389f99bd5dd0cee2f60af06f20383f3d8d14d8e406bcdf'
+MODULES = '6e60ae4be365e486eeaa7753a1837909d3b0850cfc35d7b687948be02982095f'
 NATIVE = {
     ('src/map/data/datasets/weapon_skills/dataset.cpp', 'Dataset::decode'):
         '27adae6e7df9c1d335385ce7fbca228affad7580a7fe2235e782fe7773c2761e',
@@ -30,27 +31,27 @@ NATIVE = {
     ('src/map/packets/entity_update.cpp', 'CEntityUpdatePacket::updateWith'):
         'd8d8c8ff6598479391d43356ce514b55e9ebdc0ef8c2b01bded33261d95cfdd2',
     ('src/map/entities/pet_entity.cpp', 'CPetEntity::OnPetSkillFinished'):
-        '97327a2093a2dac9dd7fbc4faf3d23e9d03ff0225583ce725067e28a28f5566d',
+        '99c4fe8b2c4157a5d095e8c81c18ecd02d391b4aae08e52a6557aa9084946c8c',
     ('src/map/entities/battle_entity.cpp', 'CBattleEntity::OnMobSkillFinished'):
-        '665f5b70e8806b8926619adbcee9bb195093920ac001a24707ba49b352c75260',
+        '623b18ff07d74e3cc1228a60d2816ff0ae60466f2ceb07dab574e4f4cb512ce0',
     ('src/map/petskill.cpp', 'CPetSkill::getSkillFinishCategory'):
         '5553c31dee7f3258ee814d02709df777e74b558f4a2e405a8f67a3ac39c09864',
     ('src/map/entities/char_entity.cpp', 'CCharEntity::OnItemFinish'):
-        'ccdd97505b65ff9a93036a27f09f016b7f65666f0b02ca23b4dfed9f4dbe7af7',
+        '7cc21d79efac80b533b55eb148ab7022746fcd625e01d12d05796419e49df928',
     ('src/map/entities/char_entity.cpp', 'CCharEntity::OnAbility'):
-        '8b873ee56df1d09abbf49daba683e6175ddca5660ef7d5cb3dbd38c87508b9a8',
+        'f954a7197b162248755846163f248322570610d8c99b266c047c2b341834471b',
     ('src/map/entities/battle_entity.cpp', 'CBattleEntity::OnAttack'):
-        'daac9597a371fe00d0dd6637f6c51b232850c0e0a52a1b72a34b54c5a07bbea3',
+        'bf1ce8ebadf89fb578af0be070aebdeedd603c7b212f0c8151f5b028b4ecdb8a',
     ('src/map/utils/battleutils.cpp', 'HandleSpikesStatusEffect'):
         'c74146269ae1f2303d14ab1e32c971b9a62608731ee70ab2f7fa265fbb7f38f7',
     ('src/map/utils/battleutils.cpp', 'HandleSpikesDamage'):
-        '8a42a4aeefeb0ef9f4cb75f18ed582ea69f642668ebf444725517899ef9a2627',
+        'c9dcab4343f54ee3846de6d1c87cfb3525e48055963380b27affd87e95164f90',
     ('src/map/utils/battleutils.cpp', 'HandleSpikesEquip'):
-        '2a483e09829c6d0c321d1d3909c6533ff0aa2bb293d60360d78867b0e32ed2ef',
+        '348d45bd1fe47b829e76eda75d956120890a21d0b3331aba61ee2ed28fb192fa',
     ('src/map/lua/luautils.cpp', 'OnItemUse'):
         '407d1afdc51f0bc3c7d29ece4c9318f6481af6d9154f29951d22e825a024ef1d',
 }
-INFERENCE_GUARD = 'd52d92386500dbd9c45fdb03214613b5e0c0f9eef2b88f45868248db361fdf46'
+INFERENCE_GUARD = 'e10ad1cbb5d9a1a57ee4068c9d139b89d134aace3bd9541302733a7a72b6f178'
 
 NAMESPACE_GUARDS = {
     'src/map/data/yaml/enum_token.h':
@@ -58,7 +59,7 @@ NAMESPACE_GUARDS = {
     'src/common/enum_traits.h':
         '3c8b708b52defe7a84301f3117127455a64d5de4f144c363339418b307425094',
     'tools/codegen/enum_codegen.py':
-        'e87e2a7354bf5faadd0fe06007c82660e6d8fa567d4e2fe18a14522808286286',
+        '1081cf93d004686925c20c5f9044423498af74e1937b4e37b5a46c5672269a5d',
     'tools/codegen/common.py':
         '38296a284ff0494b87f465c07d489290c6d56f226e9c350eae96d223c97a08f6',
     'tools/codegen/templates/enum.h.j2':

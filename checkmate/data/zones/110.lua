@@ -1,5 +1,5 @@
 -- Rolanberry Fields (zone 110).
--- Built by tools\export_data.py from phoenix/live 9785020970.
+-- Built by tools\export_data.py from phoenix/live bad97fd681.
 -- It assumes RESTRICT_CONTENT on, rotz cop toau on, the rest off.
 -- Don't edit this file by hand.
 -- Identical tables are shared within this file.
@@ -200,7 +200,7 @@ danger[193] = { kind = 'skill', id = 401, name = 'Dread Dive', summary = 'Dread 
 danger[194] = { danger[192], danger[193] };
 danger[195] = { value = 'Blind Vortex: Blindness; Dread Dive: Stun', notes = danger[191], entries = danger[194], coverage = 'resolved', incomplete = false, reasons = {  }, general_notes = danger[12] };
 return {
-    built   = 'phoenix/live 9785020970',
+    built   = 'phoenix/live bad97fd681',
     content = 'RESTRICT_CONTENT on, rotz cop toau on, the rest off',
     -- Each list of link names by how they link, written once. A row's links is the number of its list.
     link_lists = {

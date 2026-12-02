@@ -69,17 +69,12 @@ function modifiers.read(me)
     end
     local job = me.main_job or player.main_job();
     for key, merit in pairs(data.merits) do
-        if (job == merit.job and me.level >= merit.level
-            and (key ~= 'troubadour' or buffs[data.buffs.troubadour])) then
+        if (job == merit.job and me.level >= merit.level) then
             local rank, school = merits.selected(key), merit.school;
             if (rank == nil) then
                 out.unknown_merits[school] = true;
             else
                 local bonus = rank * merit.per_rank;
-                if (key == 'troubadour') then
-                    -- This is the server formula with the merged era merit value, not the retail value.
-                    bonus = 64 * (bonus / 25 - 1);
-                end
                 out.magic_merits[school] = (out.magic_merits[school] or 0) + bonus;
             end
         end

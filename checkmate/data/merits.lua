@@ -1,9 +1,9 @@
 -- Merits used by the displayed estimates. Client skills and server stats already include their merits.
--- Built by tools\export_data.py from phoenix/live 9785020970.
+-- Built by tools\export_data.py from phoenix/live bad97fd681.
 -- It assumes RESTRICT_CONTENT on, rotz cop toau on, the rest off.
 -- Don't edit this file by hand.
 return {
-    built = 'phoenix/live 9785020970',
+    built = 'phoenix/live bad97fd681',
     content = 'RESTRICT_CONTENT on, rotz cop toau on, the rest off',
     level_caps = { { 0, 0 }, { 10, 1 }, { 20, 2 }, { 30, 3 }, { 40, 4 }, { 50, 5 }, { 55, 6 }, { 60, 7 }, { 65, 8 }, { 70, 9 }, { 75, 10 }, { 80, 15 } },
     entries = {
@@ -43,7 +43,7 @@ return {
         crit_hit_rate = { id = 324, name = 'Critical Hit Rate', category = 'Other', most = 4, per_rank = 1, kind = 'direct' },
         enemy_crit_rate = { id = 326, name = 'Enemy Critical Hit Rate', category = 'Other', most = 4, per_rank = 1, kind = 'direct' },
         magical_accuracy = { id = 1352, name = 'Magical Accuracy', category = 'Job merits', most = 5, per_rank = 2, kind = 'direct', job = 16, level = 75, school = 'blue' },
-        troubadour = { id = 2626, name = 'Troubadour', category = 'Job merits', most = 3, per_rank = 150, kind = 'direct', job = 10, level = 75, school = 'singing', conditions = { 'Applies to singing while Troubadour is active. The source converts its merit value to accuracy.' } },
+        troubadour = { id = 2626, name = 'Troubadour', category = 'Job merits', most = 3, per_rank = 150, kind = 'parameter', job = 10, level = 75, conditions = { 'Changes Troubadour recast time. It adds no song magic accuracy on Phoenix.' } },
         dia_iii = { id = 2304, name = 'Dia III', category = 'Job merits', most = 3, per_rank = 30, kind = 'direct', job = 5, level = 75, conditions = { 'Changes the estimated duration of your Dia III.' } },
         bio_iii = { id = 2312, name = 'Bio III', category = 'Job merits', most = 3, per_rank = 30, kind = 'direct', job = 5, level = 75, conditions = { 'Changes the estimated duration of your Bio III.' } },
         angon = { id = 2882, name = 'Angon', category = 'Job merits', most = 3, per_rank = 15, kind = 'direct', job = 14, level = 75, conditions = { 'Changes the estimated duration of your Angon.' } },

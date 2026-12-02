@@ -1,7 +1,7 @@
 -- Current job traits and equipped Treasure Hunter bonuses.
--- Built from phoenix/live 9785020970. Conditional bonuses need a manual value.
+-- Built from phoenix/live bad97fd681. Conditional bonuses need a manual value.
 return {
-    built = 'phoenix/live 9785020970',
+    built = 'phoenix/live bad97fd681',
     conditional_items = {},
     content = 'RESTRICT_CONTENT on, rotz cop toau on, the rest off',
     items = {

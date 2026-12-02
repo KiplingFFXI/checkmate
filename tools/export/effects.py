@@ -33,15 +33,15 @@ CORE_GUARDS = {
     'scripts/globals/spells/enfeebling_song.lua':
         'fd4b793d68fd12dc355b5fea584f2b36a1d087fa1c31543cffa4e1e74a032e9a',
     'scripts/globals/spells/enhancing_spell.lua':
-        '88bbe018a4569a088ca3186148d348108aaf54c80a05b7358148256f4421ec9b',
+        'e4cedf51686d7735356025b8b61b1328b5c39996f0d01c367cdf42f6885b297b',
     'scripts/globals/spells/enhancing_song.lua':
         'b78e39e3380f5bd75c283cd10300a591b0e96dd9223225a23d0b3658ce036719',
     'scripts/globals/job_utils/ranger.lua':
-        'b6034bfc3d759723ef5d674109a6cfe8530298583679424102de97ba9b20fa42',
+        '8ca98d0715422ce2a6e0d27a505428a617574c7c3d7a4b9e3d51a9611785d2fb',
     'scripts/globals/job_utils/dragoon.lua':
         '005bb3cee7a8c410f88616e5b2325db67f003746f23529d94931f36bae09e991',
     'scripts/globals/job_utils/corsair.lua':
-        'bc718ec50145cca4a6484ce3bcdaeba813d9c3582a8ef25755b15655705959c0',
+        'c212c5db41ede0d29541f1e3f4de38dfa555ce51b2dad3eb51db150350d10555',
     'scripts/actions/abilities/pets/nightmare.lua':
         '6c3b35149bcdf2a1a36b56ef053c04487ff1eb9a2d4fbbd0ca636b41c98d50ef',
     'scripts/items/nadrs.lua':
@@ -55,9 +55,9 @@ KNOWN_MODULES = {
     'modules/phoenix/lua/globals/spells/enhancing_song.lua':
         'e741e5349313f64e99e62c4f534a5eaad07dc073a4c94a21baa9ad7a1072982b',
     'modules/era/lua/actions/abilities/pets/bloodpact_rage.lua':
-        '613287b396125b15e4969065e352f44aaf5a807927e4858329f7be941392ca72',
+        '1bc37a04dd1d024fa0def03a4295b313308493661e1422835004d33866da84f3',
     'modules/era/lua/actions/abilities/pets/bloodpact_ward.lua':
-        '4d491a27835b695681c2ccc01761fb39f1c9f11931c3c1195a54e6dfa398bc5c',
+        'b5aae544e9431839a7096d9da0b1a10aca3bb631c0b131d1c7e6f3b6976a9d5f',
     'modules/era/lua/actions/abilities/pets/automaton/attachments.lua':
         '3b375400f2b806977ff49f206455bf3d1c233662be122c8dc87ce7489a509c0c',
     'modules/era/lua/actions/spells/spell_adjustments.lua':
@@ -79,7 +79,7 @@ KNOWN_MODULES = {
     'modules/era/lua/effects/weight.lua':
         '70b7f57d099b709b4cfd5b9f78d5b9433f2ae8a8cea37daa841279f6781b92b7',
     'modules/era/lua/globals/job_utils/corsair.lua':
-        'ae9e3bb86db9f21235f19a1ad529f988fca9395dba9bbfaa049e6eba8693c20f',
+        '3107ad1016c0c88c93bf281c2cca7043d1406fe779a4b9b550e498c85cf3b2ce',
     'modules/era/lua/globals/job_utils/dark_knight.lua':
         '6e5715fb8d991c33e5a91ba5915f8685960216cc28a3ca3c6dc874668b079f64',
     'modules/era/lua/globals/job_utils/dragoon.lua':
@@ -89,7 +89,7 @@ KNOWN_MODULES = {
     'modules/era/lua/globals/job_utils/ninja.lua':
         '6e87568f012cb3d86bcc97d6169b275977e0b7b7fef75300ca5da1faa17e6686',
     'modules/era/lua/globals/job_utils/paladin.lua':
-        'dc22a6f34ce4e04e49918d822ba20ad645bd4cbf76cd21510b7bdb073eb07a51',
+        'f9b2cb0a218a5426a9b58a71a167ada124e692ddeee23ef4ee9bee7ca4027f5d',
     'modules/era/lua/globals/job_utils/ranger.lua':
         '5f74cfff6ce9fd98c7d27c113466902bf3181ac6025178ef599d279ab7eb0b4b',
     'modules/era/lua/globals/job_utils/samurai.lua':
@@ -101,7 +101,7 @@ KNOWN_MODULES = {
     'modules/phoenix/lua/actions/mobskills/final_sting_pre_2013.lua':
         'a237aabe1a3d390e39c66c4a6bc6b1b702e356354abbd3ac4ad851e9b5bba7bd',
     'modules/era/lua/actions/mobskills/era_jugpet_mobskills.lua':
-        'cbf9dcf24d55f793124cc3d32c30041c2a2a0fc77689870447160da9a92cd89b',
+        '8c4dd934ae9dd789cc32ebc41aa66d2f4e0e593695cc4cd6f4e677c8e621c18d',
     'modules/phoenix/lua/actions/mobskills/leaf_dagger_pre_wotg.lua':
         '2a80d21fef781f2c5d19f8174ceec140b4487b1083f51c53b1432ad7c1bcaf17',
     'modules/phoenix/lua/actions/mobskills/plague_breath_pre_wotg.lua':
@@ -113,7 +113,7 @@ KNOWN_MODULES = {
     'modules/phoenix/lua/custom/level_sync_penalty.lua':
         'b80c86b33f9341b20696e82da03f88ef3cf73506cc68030bf5e1ae92ac15fe71',
     'modules/phoenix/lua/custom/pernicious_presents_event.lua':
-        '9da1df942e47ad794ac2add235c9f6e449caeb7fcf3227e87597d39cc8fae7f6',
+        '999514cd71c6ae314e91f819e4f9702c9a80c3d41113ad5073d576d7a12a0379',
     'modules/phoenix/lua/effects/bio.lua':
         '8f34b87c6d75beef6c4faa3e62a57be49bab0ba8ab1d89a42b36e80cde593214',
     'modules/phoenix/lua/effects/dia.lua':
@@ -180,7 +180,8 @@ def weapon_skill_enums(tree):
     selected = [block for block in blocks if isinstance(block, dict) and isinstance(block.get('cpp'), dict)
                 and block['cpp'].get('class') == 'WeaponSkill']
     if (len(selected) != 1 or selected[0].get('section', 'weapon_skills') != 'weapon_skills'
-            or selected[0].get('name_from') is not None or selected[0]['cpp'].get('underlying') != 'uint8_t'):
+            or selected[0].get('name_from') is not None or selected[0].get('values')
+            or selected[0]['cpp'].get('underlying') != 'uint8_t'):
         raise RuntimeError('The weapon-skill enum declaration changed. Review its YAML namespace.')
     entries = document.get('weapon_skills')
     if not isinstance(entries, dict):
@@ -392,7 +393,15 @@ def duration_value(expression, text, seen=()):
 
 def move_effects(text, ids, where):
     """Explicit applied effects; a hidden companion status is handled separately for Nightmare."""
+    from . import effect_actions
     effects = defaultdict(list)
+    randomized = set()
+
+    def add(effect, expression):
+        effects[effect].append(duration_value(expression, text))
+        if effect_actions.random_duration(expression, text):
+            randomized.add(effect)
+
     call = re.compile(r'(?:xi\.mobskills\.(mobBuffMove|mobStatusEffectMove|mobGazeMove)|\w+:(addStatusEffect))\s*\(')
     for match in call.finditer(text):
         args = lua_source.call_arguments(text, match.end() - 1)
@@ -410,18 +419,18 @@ def move_effects(text, ids, where):
                 raise RuntimeError('%s: short %s call' % (where, match[1]))
             effect, expression = args[index], args[index + 3]
         if re.fullmatch(r'xi\.effect\.\w+', effect):
-            effects[effect_name(effect, ids, where)].append(duration_value(expression, text))
+            add(effect_name(effect, ids, where), expression)
         else:
             # A locally named effect still identifies what landed, even if its time is calculated.
             values = re.findall(r'\blocal\s+' + re.escape(effect) + r'\s*=\s*(xi\.effect\.\w+)', text)
             for value in set(values):
-                effects[effect_name(value, ids, where)].append(duration_value(expression, text))
+                add(effect_name(value, ids, where), expression)
     # Newer scripts give executeMobskillStatusEffect a table instead of calling mobStatusEffectMove.
     if 'executeMobskillStatusEffect' in text:
         for payload in re.findall(r'\{\s*effectId\s*=\s*xi\.effect\.\w+[^{}]*}', text, re.S):
             effect = re.search(r'effectId\s*=\s*(xi\.effect\.\w+)', payload)[1]
             duration = re.search(r'\bduration\s*=\s*(.*?)(?:,\s*\w+\s*=|\s*}\s*$)', payload, re.S)
-            effects[effect_name(effect, ids, where)].append(duration_value(duration[1], text) if duration else None)
+            add(effect_name(effect, ids, where), duration[1] if duration else '')
     found = {}
     for effect, values in effects.items():
         if effect == ids['NONE']:
@@ -431,6 +440,8 @@ def move_effects(text, ids, where):
         known = {value for value in values if value is not None and value > 0}
         if len(known) == 1 and all(value is not None for value in values):
             row['seconds'] = known.pop()
+            if effect in randomized:
+                row['top'] = row['seconds']
         found[effect] = row
     return found
 

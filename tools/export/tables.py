@@ -1,8 +1,8 @@
 """
 Reads the skill caps, skill ranks, job grades, job traits and enums the monster math needs from the server tables.
 
-Skill data uses the loaded YAML overlays. SQL traits and older skill tables get the UPDATE lines of every
-SQL module in modules/init.txt applied first, because dbtool runs those on the live database.
+Skill and trait data use the loaded YAML overlays. Older SQL tables get the UPDATE lines of every SQL
+module in modules/init.txt applied first, because dbtool runs those on the live database.
 """
 from pathlib import Path
 import glob
@@ -200,10 +200,106 @@ def read_skill_tables(tree, sql_ranks=None):
     return caps, ranks
 
 
+def trait_rank_map(value, where):
+    if not isinstance(value, dict):
+        raise RuntimeError('Unreadable trait ranks: %s.' % where)
+    found = {}
+    for key, entry in value.items():
+        if type(key) is not int and not (isinstance(key, str) and re.fullmatch(r'\d+', key)):
+            raise RuntimeError('Unreadable trait rank: %s/%s.' % (where, key))
+        rank = int(key)
+        if not 0 <= rank <= 255 or rank in found:
+            raise RuntimeError('Invalid or duplicate trait rank: %s/%s.' % (where, key))
+        found[rank] = entry
+    return found
+
+
+def read_trait_tables(tree):
+    """Flatten native trait ranks into the rows used by the monster and player readers."""
+    path = Path(tree) / 'data/traits.yaml'
+    base = overlays.load_yaml(path)
+    if not isinstance(base, dict) or not isinstance(base.get('traits'), dict):
+        raise RuntimeError('traits.yaml needs one traits block.')
+    ids = {}
+    for name, entry in base['traits'].items():
+        number = entry.get('id') if isinstance(entry, dict) else None
+        if not isinstance(name, str) or type(number) is not int or not 0 <= number < 144:
+            raise RuntimeError('Invalid trait name or ID: %s.' % name)
+        if name.upper() in ids or number in ids.values():
+            raise RuntimeError('Duplicate trait name or ID: %s.' % name)
+        ids[name.upper()] = number
+    for module, table, _ in module_statements(tree):
+        if table == 'traits':
+            raise RuntimeError('%s changes traits after its move to YAML. Review the trait data module.' % module)
+    document = overlays.merge_overlays(base, overlays.data_roots(str(tree)), 'traits')
+    if not isinstance(document, dict) or set(document) - {'meta', 'traits'} or not isinstance(document.get('traits'), dict):
+        raise RuntimeError('traits.yaml needs one traits block.')
+    mod_ids, job_ids, content_ids = (read_enum(tree, name) for name in ('mod', 'job', 'content'))
+    merit_ids = {'none': 0}
+    merits = overlays.load_yaml(Path(tree) / 'data/merits.yaml')['merits']['categories']
+    for category in merits.values():
+        for name, merit in category.get('merits', {}).items():
+            merit_ids[name] = merit['id']
+    rows = []
+    for name, entry in document['traits'].items():
+        if (not isinstance(name, str) or name.upper() not in ids or not isinstance(entry, dict)
+                or set(entry) - {'id', 'merit', 'ranks', 'jobs'} or type(entry.get('id')) is not int
+                or entry['id'] != ids[name.upper()]):
+            raise RuntimeError('Unknown or unreadable trait: %s.' % name)
+        merit = entry.get('merit')
+        if merit is None:
+            merit = 'none'
+        if not isinstance(merit, str) or merit not in merit_ids:
+            raise RuntimeError('Unknown trait merit: %s/%s.' % (name, merit))
+        ranks = None if entry.get('ranks') is None else trait_rank_map(entry['ranks'], name)
+        jobs = entry.get('jobs')
+        if jobs is None:
+            jobs = {}
+        if not isinstance(jobs, dict):
+            raise RuntimeError('Unreadable trait jobs: %s.' % name)
+        used = set()
+        for job, levels in jobs.items():
+            if job not in job_ids or job_ids[job] == 0:
+                raise RuntimeError('Unknown trait job: %s/%s.' % (name, job))
+            for rank, source in trait_rank_map(levels, name + '/' + job).items():
+                gate = None
+                if isinstance(source, dict):
+                    if set(source) - {'level', 'content'}:
+                        raise RuntimeError('Unknown trait level field: %s/%s.' % (name, job))
+                    level, gate = source.get('level'), source.get('content')
+                else:
+                    level = source
+                if type(level) is not int or not 1 <= level <= 255:
+                    raise RuntimeError('Invalid trait level: %s/%s.' % (name, job))
+                if gate is not None and (not isinstance(gate, str) or gate not in content_ids):
+                    raise RuntimeError('Unknown trait content: %s/%s.' % (name, gate))
+                used.add(rank)
+                if ranks is None:
+                    bonuses = {'none': 0}
+                elif rank not in ranks:
+                    raise RuntimeError('Trait rank has no modifier entry: %s/%s/%s.' % (name, job, rank))
+                else:
+                    bonuses = ranks[rank]
+                if not isinstance(bonuses, dict):
+                    raise RuntimeError('Unreadable trait modifiers: %s/%s.' % (name, rank))
+                for mod, value in (bonuses or {'none': 0}).items():
+                    if mod not in mod_ids or type(value) is not int or not -32768 <= value <= 32767:
+                        raise RuntimeError('Unknown or invalid trait modifier: %s/%s.' % (name, mod))
+                    rows.append(dict(traitid=entry['id'], name=name.replace('_', ' '), job=job_ids[job],
+                                     level=level, rank=rank, modifier=mod_ids[mod], value=value,
+                                     meritid=merit_ids[merit], content_tag=gate))
+        if ranks is not None and set(ranks) - used:
+            raise RuntimeError('Trait rank is not given to a job: %s.' % name)
+    rows.sort(key=lambda row: (row['job'], row['traitid'], -row['rank'], row['modifier']))
+    return ids, rows
+
+
 class Tables:
     def __init__(self, tree, content):
         sql = os.path.join(tree, 'sql')
-        names = ('traits',) if (Path(tree) / 'data/skills.yaml').is_file() else UPDATED_TABLES
+        trait_yaml = (Path(tree) / 'data/traits.yaml').is_file()
+        names = [name for name in UPDATED_TABLES if not (name == 'traits' and trait_yaml)
+                 and not (name == 'skill_ranks' and (Path(tree) / 'data/skills.yaml').is_file())]
         sql_tables = {name: sqlfile.rows(os.path.join(sql, name + '.sql'), name) for name in names}
         apply_module_sql(tree, sql_tables)
 
@@ -227,14 +323,18 @@ class Tables:
         self.behaviors = read_enum(tree, 'behavior')
         self.roam_flags = read_enum(tree, 'roam_flag')
 
-        trait_ids = lua_enum(os.path.join(tree, 'scripts', 'enum', 'trait.lua'), 'xi.trait')
+        if trait_yaml:
+            trait_ids, all_traits = read_trait_tables(tree)
+        else:
+            trait_ids = lua_enum(os.path.join(tree, 'scripts', 'enum', 'trait.lua'), 'xi.trait')
+            all_traits = sql_tables['traits']
         traits_lua = os.path.join(tree, 'scripts', 'globals', 'traits.lua')
         self.resist_traits = {trait_ids[name] for name in lua_true_set(traits_lua, 'resistTraits')}
         self.mob_excluded_traits = {trait_ids[name] for name in lua_true_set(traits_lua, 'mobExcludedTraits')}
 
         # trait.cpp LoadTraitsList drops content-gated rows and orders by job, traitid, then rank high to low.
         self.traits_by_job = {}
-        trait_rows = [row for row in sql_tables['traits'] if content.allows(row['content_tag'])]
+        trait_rows = [row for row in all_traits if content.allows(row['content_tag'])]
         trait_rows.sort(key=lambda r: (r['job'], r['traitid'], -r['rank'], r['level'], r['modifier']))
         for row in trait_rows:
             if row['job'] >= len(JOBS):

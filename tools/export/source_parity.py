@@ -15,8 +15,12 @@ MAGIC = 'scripts/combat/basic/magic_hit_rate.lua'
 TH = 'scripts/combat/basic/treasure_hunter.lua'
 STATUS = 'scripts/data/status_effect_tables.lua'
 GUARDS = {
+    'scripts/globals/job_utils/bard.lua':
+        '6ca77a4774209438567cb3258122a63ef1d28dd4cc5fe55472ea9724aaed990a',
+    'scripts/effects/troubadour.lua':
+        '970cf4d015899b8424766c288d4534a228fc78ab7247762fba2059214f9d85ab',
     'scripts/combat/basic/magic_hit_rate.lua':
-        'fbc693800ada2b1c59f24329007a6f29ffb5a143da6c5d610c96a12f54bd70ad',
+        'a603af042606bfeb5607a9596c47be617aba832dae45bd04e8e9738b171bde22',
     'scripts/combat/basic/treasure_hunter.lua':
         'a56ad444745473dbdb75ae52f7f57e7d1cfe5088b85fe412a8f2359083c06e0c',
     'scripts/data/status_effect_tables.lua':
@@ -28,7 +32,7 @@ GUARDS = {
     'scripts/globals/spells/enfeebling_song.lua':
         'fd4b793d68fd12dc355b5fea584f2b36a1d087fa1c31543cffa4e1e74a032e9a',
     'scripts/globals/spells/absorb_spell.lua':
-        'ab296eede4669210021dfb043bd951c1392934c670416b07eddee9cec46e5037',
+        'eb7620af62e397b3467b9798ab9f1cec952d16328a0730b9ddf4a1c01a5647d4',
     'scripts/globals/bluemagic.lua':
         'a3031bafea601c1a2acf83bf8fa0a32b969e566bab2b9688093e30ed41eee46a',
     'scripts/actions/spells/blue/firespit.lua':
@@ -45,6 +49,8 @@ GUARDS = {
         '7ddb53e2392271c660d10eb39ae9ce05a3ffb1c7cca02aab8e08d8ae7557fe15',
 }
 MODULE_GUARDS = {
+    'modules/era/lua/globals/job_utils/bard.lua':
+        'ea3dacc1d5a3246403dfecbf6bcb095cbb949e84d4fd8061a13a45276c7b2367',
     'modules/era/lua/combat/magic_burst.lua':
         '2ebc2acb2c14b42117c64680f9cfc0a2d9b7de00d0b6573e26a96479de32fe22',
     'modules/phoenix/lua/actions/spells/ninjutsu/damage_ninjutsu.lua':
@@ -100,7 +106,7 @@ def check_guards(tree):
             raise RuntimeError('Source parity module is no longer loaded: ' + path)
         same(effects.fingerprint(effects.source(tree, path)), expected, path + ' behavior guard')
     # Calls to these helpers are fine. Overrides or direct assignments must be reviewed.
-    targets = r'xi\.(?:combat\.(?:magicHitRate|treasureHunter)|data\.statusEffect|spells\.(?:damage|enfeebling|absorb))\.'
+    targets = r'xi\.(?:combat\.(?:magicHitRate|treasureHunter)|data\.statusEffect|spells\.(?:damage|enfeebling|absorb)|job_utils\.bard)\.'
     for path in loaded - set(MODULE_GUARDS):
         text = effects.source(tree, path)
         if re.search(r"['\"]" + targets, text) or re.search(targets + r'[\w.\[\]]+\s*=(?!=)', text):
@@ -122,7 +128,7 @@ def check_math(tree, addon=ADDON):
                     'xi = {data={levelCorrection={isLevelCorrectedZone=function() return true end}}}')
     source = effects.source(tree, MAGIC)
     native = runtime.execute(source + '\nreturn {stat=magicAccuracyFromStatDifference, hit=calculateMagicHitRate, '
-                             'ranks=resistRankMultiplier}')
+                             'ranks=resistRankMultiplier, evasion=calculateTargetMagicEvasion}')
     addon_ranks = numeric_table(runtime, (Path(addon) / 'core/magic.lua').read_text(encoding='utf8'), 'RANK_MULTIPLIER')
     for rank in range(-3, 10):
         same(addon_ranks[rank], native['ranks'][rank], 'magic resistance rank %d' % rank)
@@ -139,6 +145,35 @@ def check_math(tree, addon=ADDON):
                 expected = native['hit'](actor(0), target(0, gap), params) * 100
                 if abs(magic.hit_percent(accuracy, evasion, gap) - expected) > 1e-9:
                     raise RuntimeError('Source parity failed for magic hit rate at %s.' % ((accuracy, evasion, gap),))
+    addon_source = (Path(addon) / 'core/magic.lua').read_text(encoding='utf8')
+    if addon_source.count('return magic;') != 1:
+        raise RuntimeError('Source parity cannot expose the addon magic-evasion helper.')
+    addon_evasion = runtime.execute(addon_source.replace('return magic;', 'return evasion;'))
+    spells = runtime.eval("require('data.spells')")
+    runtime.execute('xi.mod = {NONE=0, MEVA=1, STATUS_MEVA=2}; xi.element = {NONE=0}; '
+                    'xi.data.element = {getElementalMEVAModifier=function() return 3 end}; '
+                    'xi.data.statusEffect = {getAssociatedResistTraitModifier=function(id) return id==1 and 4 or 0 end, '
+                    'getAssociatedMagicEvasionModifier=function(id) return id==1 and 5 or 0 end}')
+    evasion_target = runtime.eval("""function(base, element, status, effect)
+        local mods = {[1]=base, [2]=status, [3]=element, [4]=0, [5]=effect};
+        return {getMod=function(_, id) return mods[id] or 0 end, isMob=function() return true end};
+    end""")
+    for school, selection, element, effect in (('enfeebling', 'slow', 'earth', 1),
+                                              ('singing', 'requiem', 'light', 2),
+                                              ('elemental', 'tier1', 'fire', 0)):
+        spell = spells.find(school, selection)
+        for level in (1, 75, 99):
+            for extra in (0, 73):
+                meva = {'all': 12, 'status': 11, element: extra}
+                if spell.effect:
+                    meva[spell.effect] = 17
+                target = evasion_target(spells.MEVA_BY_LEVEL[level] + 12, extra, 11, 17)
+                for rank in (-3, 0, 5):
+                    params = runtime.table_from({'magicalElement': 1, 'effectId': effect, 'resistanceRank': rank})
+                    expected = native['evasion'](actor(0), target, params)
+                    same(addon_evasion(level, runtime.table_from(meva), spell, element, rank), expected,
+                         'target magic evasion %s at level %d, rank %d, elemental bonus %d'
+                         % (selection, level, rank, extra))
     runtime.execute(effects.source(tree, TH))
     native_drop = runtime.globals().xi.combat.treasureHunter.getDropRate
     for th in range(5):

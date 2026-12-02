@@ -39,6 +39,15 @@ class WeaponSkillNamespaceTests(unittest.TestCase):
             with self.subTest(entries=entries), self.assertRaisesRegex(RuntimeError, 'None member reserves'):
                 effects.weapon_skill_rows(self.tree(entries, native_none=True))
 
+    def test_extra_metadata_enum_values_require_review(self):
+        folder = self.tree({'shield_break': {'id': 80}})
+        path = folder / 'data/weapon_skills.yaml'
+        document = yaml.safe_load(path.read_text(encoding='ascii'))
+        document['meta']['enum'][0]['values'] = {'other_move': 81}
+        path.write_text(yaml.safe_dump(document), encoding='ascii')
+        with self.assertRaisesRegex(RuntimeError, 'weapon-skill enum declaration changed'):
+            effects.weapon_skill_rows(folder)
+
     def test_loaded_overlays_follow_order_and_delete_rows(self):
         folder = self.tree({'shield_break': {'id': 80}, 'removed': {'id': 90}})
         (folder / 'modules/init.txt').write_text('first/data/extra\nsecond/data/extra\n', encoding='ascii')

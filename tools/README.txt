@@ -53,9 +53,9 @@ reading modules on Windows. File paths that Windows would overwrite because only
 the extraction instead.
 
 Automatic Treasure Hunter reads the client's current trait bits and equipped item ids. Its metadata comes
-from the enabled trait rows and loaded item-modifier SQL changes. Conditional equipment bonuses and augments
-need a manual TH value. The source guard covers the native equipment-scaling function and scripts or loaded
-native modules that touch Treasure Hunter. An unrelated native combat-function change does not invalidate it.
+from traits.yaml after loaded overlays and the loaded item-modifier SQL changes. Conditional equipment bonuses
+and augments need a manual TH value. Source guards cover the native trait loader, schema, equipment scaling
+and scripts or loaded native modules that touch Treasure Hunter. Unrelated combat changes do not invalidate it.
 
 The other scripts here show what changed between two builds of the data and get a new version ready to release.
 A weekly job on GitHub runs them for you and opens a pull request when Phoenix changed a monster.
@@ -144,8 +144,10 @@ What goes into a row
   from the same tables. Nyzul Isle Investigation is left out, because Phoenix hides it.
 - The template's loot, with nonzero despoil weights added as extra kill rolls, since the server rolls them.
 - The template's steal items from its loot block, one name or a list, kept even when a script turns its drops off.
-- Job traits after the UPDATE lines of the SQL modules in init.txt. Skill caps and job ranks come from
-  data/skills.yaml after the ordered module YAML overlays. The native table covers levels 1 to 99,
+- Job traits from data/traits.yaml after ordered module overlays, with native client IDs, every modifier in
+  a rank, job levels, content gates and merit requirements. Unsupported trait entries or stale SQL updates
+  stop the export. Older pinned source and fixtures can still use the SQL trait table.
+- Skill caps and job ranks from data/skills.yaml after the ordered module YAML overlays. The native table covers levels 1 to 99,
   with a zero row for level 0 and 13 rank columns: None plus A+ through G. Missing levels, extra columns
   and unknown jobs or ranks stop the export. Older pinned source and fixtures can still use the old SQL tables.
 - Aggro from the same chain: aggressive, true_detection and the behavior flags, the detects list, and the
@@ -618,7 +620,7 @@ What's here
   export\overlays.py      init.txt data roots and the YAML merge
   export\content.py       content gating
   export\sqlfile.py       reads SQL dump rows
-  export\tables.py        merged YAML skill caps/ranks, job grades, SQL job traits and enums
+  export\tables.py        merged YAML skills and traits, job grades and enums, with legacy SQL support
   export\species.py       the ecosystem, family and species chain
   export\stats.py         the spawn math
   export\lua_source.py    reads Lua handlers and the calls in them
@@ -769,7 +771,9 @@ raise SystemExit(result.returncode)
 The final test summary should have no skips. A source mismatch still needs review before any data refresh.
 
 The parity gate compares the hand-kept spell choices, effect resistance fields, classic staff fallback and
-level-based magic evasion with source tables. It executes Phoenix's own magic, Treasure Hunter and physical damage functions
+level-based magic evasion with source tables. Status spells tied to a resist trait skip elemental MEVA,
+including when that trait's value is zero. Other evasion and resistance rules still apply.
+The gate executes Phoenix's own magic, Treasure Hunter and physical damage functions
 against the addon over boundary and range cases. Tests change source values and formulas to
 confirm these mismatches stop the build. Comment-free guards cover the surrounding helpers and reviewed
 module overrides. A changed guard requires reading the new behavior, not just accepting a new hash.
@@ -966,8 +970,8 @@ on their menu entries are not calculation gates. Job merits require their main j
 The catalogue covers STR, DEX, AGI, INT, MND and CHR; weapon, Evasion, Shield and Parry skills; the magic
 and instrument skills read by the estimates; both critical-rate merits; the supported direct magic-accuracy
 merits; Dia III, Bio III and Angon duration; and Beast Affinity. Guard, Enhancing, Summoning, unused stats,
-weapon-skill unlocks and unrelated ability merits are left out. Troubadour's source value is converted by
-its existing accuracy rule, so it is not a flat accuracy bonus per rank.
+weapon-skill unlocks and unrelated ability merits are left out. Troubadour is reference only: its merits
+reduce the recast, and Phoenix's era effect grants no magic accuracy.
 
 Client skills and attributes already include their active merits. Editable estimates use the difference
 between a selected rank and an observed rank, with the source level cap applied to both. Weapon skills,

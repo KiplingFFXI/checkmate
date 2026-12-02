@@ -1,5 +1,5 @@
 -- Dynamis-Bastok (zone 186).
--- Built by tools\export_data.py from phoenix/live 9785020970.
+-- Built by tools\export_data.py from phoenix/live bad97fd681.
 -- It assumes RESTRICT_CONTENT on, rotz cop toau on, the rest off.
 -- Don't edit this file by hand.
 -- Identical tables are shared within this file.
@@ -14,7 +14,7 @@ danger[7] = { kind = 'attack', id = 0, name = 'Normal attacks', summary = 'Norma
 danger[8] = { danger[7] };
 danger[9] = { value = 'Normal attacks: HP drain', notes = danger[5], entries = danger[8], coverage = 'partial', incomplete = true, reasons = danger[2], general_notes = danger[3] };
 return {
-    built   = 'phoenix/live 9785020970',
+    built   = 'phoenix/live bad97fd681',
     content = 'RESTRICT_CONTENT on, rotz cop toau on, the rest off',
     -- Each list of link names by how they link, written once. A row's links is the number of its list.
     link_lists = {
@@ -125,7 +125,7 @@ return {
                        495, 498, 501, 505, 512, 516, 519, 522, 526, 531 },
             nm     = true,
             levels = {
-                [65] = { acc = 272, eva = 259, agi = 90, int = 74, mnd = 74, chr = 80, dex = 90, def = 274,
+                [65] = { acc = 272, eva = 259, agi = 90, int = 74, mnd = 74, chr = 80, dex = 90, def = 1290,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -165,7 +165,7 @@ return {
             nm     = true,
             job    = 'drk/drk',
             levels = {
-                [80] = { acc = 354, eva = 335, agi = 99, int = 106, mnd = 79, chr = 79, dex = 106, def = 347,
+                [80] = { acc = 354, eva = 335, agi = 99, int = 106, mnd = 79, chr = 79, dex = 106, def = 461,
                          attack_skill = 281 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -228,11 +228,11 @@ return {
             nm     = true,
             job    = 'whm/whm',
             levels = {
-                [75] = { acc = 317, eva = 282, agi = 89, int = 89, mnd = 115, chr = 101, dex = 82, def = 317,
+                [75] = { acc = 317, eva = 282, agi = 89, int = 89, mnd = 115, chr = 101, dex = 82, def = 421,
                          attack_skill = 256 },
-                [76] = { acc = 322, eva = 287, agi = 89, int = 89, mnd = 115, chr = 103, dex = 82, def = 321,
+                [76] = { acc = 322, eva = 287, agi = 89, int = 89, mnd = 115, chr = 103, dex = 82, def = 426,
                          attack_skill = 261 },
-                [77] = { acc = 328, eva = 292, agi = 90, int = 90, mnd = 117, chr = 104, dex = 84, def = 327,
+                [77] = { acc = 328, eva = 292, agi = 90, int = 90, mnd = 117, chr = 104, dex = 84, def = 434,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -251,7 +251,7 @@ return {
                     { 18302, 1 },  -- relic scythe
                     { 18314, 1 },  -- ito
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15078, 1 },  -- valor coronet
                     { 15092, 1 },  -- assassins vest
                     { 15095, 1 },  -- monster jackcoat
@@ -292,11 +292,11 @@ return {
             nm     = true,
             job    = 'pld/pld',
             levels = {
-                [75] = { acc = 320, eva = 300, agi = 76, int = 76, mnd = 101, chr = 101, dex = 89, def = 375,
+                [75] = { acc = 320, eva = 300, agi = 76, int = 76, mnd = 101, chr = 101, dex = 89, def = 498,
                          attack_skill = 256 },
-                [76] = { acc = 325, eva = 304, agi = 77, int = 77, mnd = 103, chr = 103, dex = 89, def = 379,
+                [76] = { acc = 325, eva = 304, agi = 77, int = 77, mnd = 103, chr = 103, dex = 89, def = 504,
                          attack_skill = 261 },
-                [77] = { acc = 331, eva = 310, agi = 78, int = 78, mnd = 104, chr = 104, dex = 90, def = 385,
+                [77] = { acc = 331, eva = 310, agi = 78, int = 78, mnd = 104, chr = 104, dex = 90, def = 512,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -316,7 +316,7 @@ return {
                     { 18302, 1 },  -- relic scythe
                     { 18314, 1 },  -- ito
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15078, 1 },  -- valor coronet
                     { 15092, 1 },  -- assassins vest
                     { 15095, 1 },  -- monster jackcoat
@@ -356,11 +356,11 @@ return {
             nm     = true,
             job    = 'drg/drg',
             levels = {
-                [75] = { acc = 345, eva = 316, agi = 94, int = 82, mnd = 89, chr = 101, dex = 94, def = 320,
+                [75] = { acc = 345, eva = 316, agi = 94, int = 82, mnd = 89, chr = 101, dex = 94, def = 425,
                          attack_skill = 256 },
-                [76] = { acc = 350, eva = 321, agi = 95, int = 82, mnd = 89, chr = 103, dex = 95, def = 325,
+                [76] = { acc = 350, eva = 321, agi = 95, int = 82, mnd = 89, chr = 103, dex = 95, def = 432,
                          attack_skill = 261 },
-                [77] = { acc = 356, eva = 327, agi = 96, int = 84, mnd = 90, chr = 104, dex = 96, def = 331,
+                [77] = { acc = 356, eva = 327, agi = 96, int = 84, mnd = 90, chr = 104, dex = 96, def = 440,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -379,7 +379,7 @@ return {
                     { 18302, 1 },  -- relic scythe
                     { 18314, 1 },  -- ito
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15078, 1 },  -- valor coronet
                     { 15092, 1 },  -- assassins vest
                     { 15095, 1 },  -- monster jackcoat
@@ -457,11 +457,11 @@ return {
             nm     = true,
             job    = 'thf/thf',
             levels = {
-                [75] = { acc = 333, eva = 379, agi = 107, int = 101, mnd = 76, chr = 76, dex = 115, def = 317,
+                [75] = { acc = 333, eva = 379, agi = 107, int = 101, mnd = 76, chr = 76, dex = 115, def = 421,
                          attack_skill = 256 },
-                [76] = { acc = 338, eva = 384, agi = 107, int = 103, mnd = 77, chr = 77, dex = 115, def = 321,
+                [76] = { acc = 338, eva = 384, agi = 107, int = 103, mnd = 77, chr = 77, dex = 115, def = 426,
                          attack_skill = 261 },
-                [77] = { acc = 344, eva = 391, agi = 110, int = 104, mnd = 78, chr = 78, dex = 117, def = 327,
+                [77] = { acc = 344, eva = 391, agi = 110, int = 104, mnd = 78, chr = 78, dex = 117, def = 434,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -481,7 +481,7 @@ return {
                     { 18302, 1 },  -- relic scythe
                     { 18314, 1 },  -- ito
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15078, 1 },  -- valor coronet
                     { 15092, 1 },  -- assassins vest
                     { 15095, 1 },  -- monster jackcoat
@@ -522,11 +522,11 @@ return {
             nm     = true,
             job    = 'mnk/mnk',
             levels = {
-                [75] = { acc = 329, eva = 310, agi = 82, int = 76, mnd = 94, chr = 89, dex = 107, def = 327,
+                [75] = { acc = 329, eva = 310, agi = 82, int = 76, mnd = 94, chr = 89, dex = 107, def = 434,
                          attack_skill = 256 },
-                [76] = { acc = 334, eva = 315, agi = 82, int = 77, mnd = 95, chr = 89, dex = 107, def = 331,
+                [76] = { acc = 334, eva = 315, agi = 82, int = 77, mnd = 95, chr = 89, dex = 107, def = 440,
                          attack_skill = 261 },
-                [77] = { acc = 341, eva = 321, agi = 84, int = 78, mnd = 96, chr = 90, dex = 110, def = 337,
+                [77] = { acc = 341, eva = 321, agi = 84, int = 78, mnd = 96, chr = 90, dex = 110, def = 448,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -545,7 +545,7 @@ return {
                     { 18302, 1 },  -- relic scythe
                     { 18314, 1 },  -- ito
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15078, 1 },  -- valor coronet
                     { 15092, 1 },  -- assassins vest
                     { 15095, 1 },  -- monster jackcoat
@@ -586,11 +586,11 @@ return {
             nm     = true,
             job    = 'drk/drk',
             levels = {
-                [75] = { acc = 326, eva = 309, agi = 94, int = 101, mnd = 76, chr = 76, dex = 101, def = 320,
+                [75] = { acc = 326, eva = 309, agi = 94, int = 101, mnd = 76, chr = 76, dex = 101, def = 425,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 313, agi = 95, int = 103, mnd = 77, chr = 77, dex = 103, def = 325,
+                [76] = { acc = 332, eva = 313, agi = 95, int = 103, mnd = 77, chr = 77, dex = 103, def = 432,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 319, agi = 96, int = 104, mnd = 78, chr = 78, dex = 104, def = 331,
+                [77] = { acc = 338, eva = 319, agi = 96, int = 104, mnd = 78, chr = 78, dex = 104, def = 440,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -610,7 +610,7 @@ return {
                     { 18302, 1 },  -- relic scythe
                     { 18314, 1 },  -- ito
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15078, 1 },  -- valor coronet
                     { 15092, 1 },  -- assassins vest
                     { 15095, 1 },  -- monster jackcoat
@@ -650,11 +650,11 @@ return {
                        502, 535 },
             nm     = true,
             levels = {
-                [75] = { acc = 326, eva = 312, agi = 101, int = 82, mnd = 82, chr = 89, dex = 101, def = 327,
+                [75] = { acc = 326, eva = 312, agi = 101, int = 82, mnd = 82, chr = 89, dex = 101, def = 434,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 317, agi = 103, int = 82, mnd = 82, chr = 89, dex = 103, def = 331,
+                [76] = { acc = 332, eva = 317, agi = 103, int = 82, mnd = 82, chr = 89, dex = 103, def = 440,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 323, agi = 104, int = 84, mnd = 84, chr = 90, dex = 104, def = 337,
+                [77] = { acc = 338, eva = 323, agi = 104, int = 84, mnd = 84, chr = 90, dex = 104, def = 448,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -674,7 +674,7 @@ return {
                     { 18302, 1 },  -- relic scythe
                     { 18314, 1 },  -- ito
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15078, 1 },  -- valor coronet
                     { 15092, 1 },  -- assassins vest
                     { 15095, 1 },  -- monster jackcoat
@@ -714,11 +714,11 @@ return {
             nm     = true,
             job    = 'rng/rng',
             levels = {
-                [75] = { acc = 371, eva = 295, agi = 115, int = 89, mnd = 94, chr = 89, dex = 94, def = 317,
+                [75] = { acc = 371, eva = 295, agi = 115, int = 89, mnd = 94, chr = 89, dex = 94, def = 421,
                          attack_skill = 256 },
-                [76] = { acc = 376, eva = 300, agi = 115, int = 89, mnd = 95, chr = 89, dex = 95, def = 321,
+                [76] = { acc = 376, eva = 300, agi = 115, int = 89, mnd = 95, chr = 89, dex = 95, def = 426,
                          attack_skill = 261 },
-                [77] = { acc = 382, eva = 305, agi = 117, int = 90, mnd = 96, chr = 90, dex = 96, def = 327,
+                [77] = { acc = 382, eva = 305, agi = 117, int = 90, mnd = 96, chr = 90, dex = 96, def = 434,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -738,7 +738,7 @@ return {
                     { 18302, 1 },  -- relic scythe
                     { 18314, 1 },  -- ito
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15078, 1 },  -- valor coronet
                     { 15092, 1 },  -- assassins vest
                     { 15095, 1 },  -- monster jackcoat
@@ -779,11 +779,11 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [75] = { acc = 326, eva = 288, agi = 101, int = 115, mnd = 89, chr = 94, dex = 101, def = 311,
+                [75] = { acc = 326, eva = 288, agi = 101, int = 115, mnd = 89, chr = 94, dex = 101, def = 413,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 294, agi = 103, int = 115, mnd = 89, chr = 95, dex = 103, def = 315,
+                [76] = { acc = 332, eva = 294, agi = 103, int = 115, mnd = 89, chr = 95, dex = 103, def = 418,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 299, agi = 104, int = 117, mnd = 90, chr = 96, dex = 104, def = 321,
+                [77] = { acc = 338, eva = 299, agi = 104, int = 117, mnd = 90, chr = 96, dex = 104, def = 426,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -802,7 +802,7 @@ return {
                     { 18302, 1 },  -- relic scythe
                     { 18314, 1 },  -- ito
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15078, 1 },  -- valor coronet
                     { 15092, 1 },  -- assassins vest
                     { 15095, 1 },  -- monster jackcoat
@@ -843,11 +843,11 @@ return {
             nm     = true,
             job    = 'sam/sam',
             levels = {
-                [75] = { acc = 326, eva = 316, agi = 94, int = 89, mnd = 89, chr = 94, dex = 101, def = 320,
+                [75] = { acc = 326, eva = 316, agi = 94, int = 89, mnd = 89, chr = 94, dex = 101, def = 425,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 321, agi = 95, int = 89, mnd = 89, chr = 95, dex = 103, def = 325,
+                [76] = { acc = 332, eva = 321, agi = 95, int = 89, mnd = 89, chr = 95, dex = 103, def = 432,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 327, agi = 96, int = 90, mnd = 90, chr = 96, dex = 104, def = 331,
+                [77] = { acc = 338, eva = 327, agi = 96, int = 90, mnd = 90, chr = 96, dex = 104, def = 440,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -867,7 +867,7 @@ return {
                     { 18302, 1 },  -- relic scythe
                     { 18314, 1 },  -- ito
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15078, 1 },  -- valor coronet
                     { 15092, 1 },  -- assassins vest
                     { 15095, 1 },  -- monster jackcoat
@@ -908,11 +908,11 @@ return {
             nm     = true,
             job    = 'brd/brd',
             levels = {
-                [75] = { acc = 323, eva = 294, agi = 82, int = 94, mnd = 94, chr = 107, dex = 94, def = 317,
+                [75] = { acc = 323, eva = 294, agi = 82, int = 94, mnd = 94, chr = 107, dex = 94, def = 421,
                          attack_skill = 256 },
-                [76] = { acc = 328, eva = 299, agi = 82, int = 95, mnd = 95, chr = 107, dex = 95, def = 321,
+                [76] = { acc = 328, eva = 299, agi = 82, int = 95, mnd = 95, chr = 107, dex = 95, def = 426,
                          attack_skill = 261 },
-                [77] = { acc = 334, eva = 304, agi = 84, int = 96, mnd = 96, chr = 110, dex = 96, def = 327,
+                [77] = { acc = 334, eva = 304, agi = 84, int = 96, mnd = 96, chr = 110, dex = 96, def = 434,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -932,7 +932,7 @@ return {
                     { 18302, 1 },  -- relic scythe
                     { 18314, 1 },  -- ito
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15078, 1 },  -- valor coronet
                     { 15092, 1 },  -- assassins vest
                     { 15095, 1 },  -- monster jackcoat
@@ -973,11 +973,11 @@ return {
             nm     = true,
             job    = 'nin/nin',
             levels = {
-                [75] = { acc = 329, eva = 331, agi = 107, int = 94, mnd = 76, chr = 82, dex = 107, def = 320,
+                [75] = { acc = 329, eva = 331, agi = 107, int = 94, mnd = 76, chr = 82, dex = 107, def = 425,
                          attack_skill = 256 },
-                [76] = { acc = 334, eva = 336, agi = 107, int = 95, mnd = 77, chr = 82, dex = 107, def = 325,
+                [76] = { acc = 334, eva = 336, agi = 107, int = 95, mnd = 77, chr = 82, dex = 107, def = 432,
                          attack_skill = 261 },
-                [77] = { acc = 341, eva = 343, agi = 110, int = 96, mnd = 78, chr = 84, dex = 110, def = 331,
+                [77] = { acc = 341, eva = 343, agi = 110, int = 96, mnd = 78, chr = 84, dex = 110, def = 440,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -997,7 +997,7 @@ return {
                     { 18302, 1 },  -- relic scythe
                     { 18314, 1 },  -- ito
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15078, 1 },  -- valor coronet
                     { 15092, 1 },  -- assassins vest
                     { 15095, 1 },  -- monster jackcoat
@@ -1037,11 +1037,11 @@ return {
             nm     = true,
             job    = 'bst/bst',
             levels = {
-                [75] = { acc = 326, eva = 303, agi = 82, int = 89, mnd = 89, chr = 115, dex = 101, def = 317,
+                [75] = { acc = 326, eva = 303, agi = 82, int = 89, mnd = 89, chr = 115, dex = 101, def = 421,
                          attack_skill = 256 },
-                [76] = { acc = 332, eva = 307, agi = 82, int = 89, mnd = 89, chr = 115, dex = 103, def = 321,
+                [76] = { acc = 332, eva = 307, agi = 82, int = 89, mnd = 89, chr = 115, dex = 103, def = 426,
                          attack_skill = 261 },
-                [77] = { acc = 338, eva = 313, agi = 84, int = 90, mnd = 90, chr = 117, dex = 104, def = 327,
+                [77] = { acc = 338, eva = 313, agi = 84, int = 90, mnd = 90, chr = 117, dex = 104, def = 434,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -1061,7 +1061,7 @@ return {
                     { 18302, 1 },  -- relic scythe
                     { 18314, 1 },  -- ito
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15078, 1 },  -- valor coronet
                     { 15092, 1 },  -- assassins vest
                     { 15095, 1 },  -- monster jackcoat
@@ -1139,7 +1139,7 @@ return {
             nm     = true,
             job    = 'mnk/mnk',
             levels = {
-                [80] = { acc = 357, eva = 336, agi = 85, int = 79, mnd = 99, chr = 93, dex = 112, def = 354,
+                [80] = { acc = 357, eva = 336, agi = 85, int = 79, mnd = 99, chr = 93, dex = 112, def = 470,
                          attack_skill = 281 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -1201,11 +1201,11 @@ return {
             nm     = true,
             job    = 'rdm/rdm',
             levels = {
-                [75] = { acc = 323, eva = 297, agi = 89, int = 101, mnd = 101, chr = 94, dex = 94, def = 314,
+                [75] = { acc = 323, eva = 297, agi = 89, int = 101, mnd = 101, chr = 94, dex = 94, def = 417,
                          attack_skill = 256 },
-                [76] = { acc = 328, eva = 302, agi = 89, int = 103, mnd = 103, chr = 95, dex = 95, def = 318,
+                [76] = { acc = 328, eva = 302, agi = 89, int = 103, mnd = 103, chr = 95, dex = 95, def = 422,
                          attack_skill = 261 },
-                [77] = { acc = 334, eva = 307, agi = 90, int = 104, mnd = 104, chr = 96, dex = 96, def = 324,
+                [77] = { acc = 334, eva = 307, agi = 90, int = 104, mnd = 104, chr = 96, dex = 96, def = 430,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -1225,7 +1225,7 @@ return {
                     { 18302, 1 },  -- relic scythe
                     { 18314, 1 },  -- ito
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15078, 1 },  -- valor coronet
                     { 15092, 1 },  -- assassins vest
                     { 15095, 1 },  -- monster jackcoat
@@ -1265,7 +1265,7 @@ return {
             nm     = true,
             job    = 'drk/drk',
             levels = {
-                [80] = { acc = 354, eva = 335, agi = 99, int = 106, mnd = 79, chr = 79, dex = 106, def = 347,
+                [80] = { acc = 354, eva = 335, agi = 99, int = 106, mnd = 79, chr = 79, dex = 106, def = 461,
                          attack_skill = 281 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -1327,11 +1327,11 @@ return {
             nm     = true,
             job    = 'smn/smn',
             levels = {
-                [75] = { acc = 320, eva = 285, agi = 94, int = 107, mnd = 107, chr = 107, dex = 89, def = 311,
+                [75] = { acc = 320, eva = 285, agi = 94, int = 107, mnd = 107, chr = 107, dex = 89, def = 413,
                          attack_skill = 256 },
-                [76] = { acc = 325, eva = 290, agi = 95, int = 107, mnd = 107, chr = 107, dex = 89, def = 315,
+                [76] = { acc = 325, eva = 290, agi = 95, int = 107, mnd = 107, chr = 107, dex = 89, def = 418,
                          attack_skill = 261 },
-                [77] = { acc = 331, eva = 295, agi = 96, int = 110, mnd = 110, chr = 110, dex = 90, def = 321,
+                [77] = { acc = 331, eva = 295, agi = 96, int = 110, mnd = 110, chr = 110, dex = 90, def = 426,
                          attack_skill = 266 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -1351,7 +1351,7 @@ return {
                     { 18302, 1 },  -- relic scythe
                     { 18314, 1 },  -- ito
                 } },
-                { rate = 50, group = {  -- one of
+                { rate = 10, group = {  -- one of
                     { 15078, 1 },  -- valor coronet
                     { 15092, 1 },  -- assassins vest
                     { 15095, 1 },  -- monster jackcoat
@@ -1426,7 +1426,7 @@ return {
             nm     = true,
             job    = 'bst/war',
             levels = {
-                [80] = { acc = 354, eva = 332, agi = 92, int = 90, mnd = 90, chr = 111, dex = 106, def = 353,
+                [80] = { acc = 354, eva = 332, agi = 92, int = 90, mnd = 90, chr = 111, dex = 106, def = 469,
                          attack_skill = 281 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -1488,7 +1488,7 @@ return {
             nm     = true,
             job    = 'smn/smn',
             levels = {
-                [80] = { acc = 347, eva = 310, agi = 99, int = 112, mnd = 112, chr = 112, dex = 93, def = 336,
+                [80] = { acc = 347, eva = 310, agi = 99, int = 112, mnd = 112, chr = 112, dex = 93, def = 446,
                          attack_skill = 281 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -1550,7 +1550,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [80] = { acc = 354, eva = 314, agi = 106, int = 120, mnd = 93, chr = 99, dex = 106, def = 336,
+                [80] = { acc = 354, eva = 314, agi = 106, int = 120, mnd = 93, chr = 99, dex = 106, def = 446,
                          attack_skill = 281 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -1611,7 +1611,7 @@ return {
             nm     = true,
             job    = 'blm/blm',
             levels = {
-                [65] = { acc = 272, eva = 238, agi = 90, int = 102, mnd = 80, chr = 84, dex = 90, def = 259,
+                [65] = { acc = 272, eva = 238, agi = 90, int = 102, mnd = 80, chr = 84, dex = 90, def = 1219,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -1651,7 +1651,7 @@ return {
             ids    = { 378 },
             nm     = true,
             levels = {
-                [65] = { acc = 272, eva = 259, agi = 90, int = 74, mnd = 74, chr = 80, dex = 90, def = 274,
+                [65] = { acc = 272, eva = 259, agi = 90, int = 74, mnd = 74, chr = 80, dex = 90, def = 364,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -1713,7 +1713,7 @@ return {
             nm     = true,
             job    = 'whm/war',
             levels = {
-                [65] = { acc = 266, eva = 255, agi = 83, int = 78, mnd = 93, chr = 87, dex = 79, def = 274,
+                [65] = { acc = 266, eva = 255, agi = 83, int = 78, mnd = 93, chr = 87, dex = 79, def = 364,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -1775,7 +1775,7 @@ return {
             nm     = true,
             job    = 'mnk/war',
             levels = {
-                [65] = { acc = 273, eva = 259, agi = 79, int = 70, mnd = 81, chr = 80, dex = 93, def = 280,
+                [65] = { acc = 273, eva = 259, agi = 79, int = 70, mnd = 81, chr = 80, dex = 93, def = 372,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -1821,7 +1821,7 @@ return {
             info = {
                 family = { value = 'Quadav / Beastmen', notes = { 'Source species: Dynamis Quadav (ID 149); family ID 67.', 'Species names can be internal variants of the same visible family.' } },
                 charm = { value = 'Not charm eligible', notes = { 'This tells you whether Charm is allowed. It does not predict success or duration.', 'An existing master, encounter restrictions and current states can prevent Charm.' } },
-                vitals = { value = 'Estimated maximum HP / MP', notes = { 'Estimated maximum at the stored level, not current HP or MP.', 'Uses the source default server HP/MP multipliers. Private server setting overrides are unknown.', 'Encounter setup or participant scaling can change these base estimates.', 'Scripts, jobs or battle state can change the maximum; this is a stored baseline.' }, hp = { [65] = 7308 }, mp = { [65] = 0 }, uncertain = true, hp_uncertain = true, mp_uncertain = true, hp_unknown = false, mp_unknown = false },
+                vitals = { value = 'Estimated maximum HP / MP', notes = { 'Estimated maximum at the stored level, not current HP or MP.', 'Uses the source default server HP/MP multipliers. Private server setting overrides are unknown.', 'Encounter setup or participant scaling can change these base estimates.', 'Scripts, jobs or battle state can change the maximum; this is a stored baseline.' }, hp = { [65] = 7362 }, mp = { [65] = 0 }, uncertain = true, hp_uncertain = true, mp_uncertain = true, hp_unknown = false, mp_unknown = false },
                 movement = { value = 'Base speed 40', notes = { 'Source base speed is 40; the ordinary monster default is 40. Animation speed is 40.', 'Chase speed, Gravity, movement modifiers and scripts can change actual movement.', 'The default server run multiplier is 2.5; this is not a safe kiting prediction.' } },
                 pursuit = { value = 'No base scent tracking', notes = { 'Scent is a pursuit rule, separate from initial aggro.', 'Losing scent alone does not guarantee immediate deaggro; other detection and fight state still matter.' } },
                 crystal = { value = 'Crystal reward disabled', notes = { 'Source crystal element: Water.', 'Crystals use separate reward rolls. Their drop chance is not part of the normal Treasure Hunter loot table.', 'Crystal drops depend on the zone, battle, EXP rules, and whether a player with Signet or Sanction can receive one.', 'Stored encounter, zone or no-drops rules block the ordinary crystal reward.' } },
@@ -1837,7 +1837,7 @@ return {
             nm     = true,
             job    = 'blm/war',
             levels = {
-                [65] = { acc = 272, eva = 259, agi = 90, int = 93, mnd = 78, chr = 83, dex = 90, def = 270,
+                [65] = { acc = 272, eva = 259, agi = 90, int = 93, mnd = 78, chr = 83, dex = 90, def = 359,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -1899,7 +1899,7 @@ return {
             nm     = true,
             job    = 'thf/war',
             levels = {
-                [65] = { acc = 276, eva = 309, agi = 93, int = 85, mnd = 70, chr = 72, dex = 98, def = 274,
+                [65] = { acc = 276, eva = 309, agi = 93, int = 85, mnd = 70, chr = 72, dex = 98, def = 364,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -1961,7 +1961,7 @@ return {
             nm     = true,
             job    = 'drk/war',
             levels = {
-                [65] = { acc = 272, eva = 257, agi = 86, int = 85, mnd = 70, chr = 72, dex = 90, def = 276,
+                [65] = { acc = 272, eva = 257, agi = 86, int = 85, mnd = 70, chr = 72, dex = 90, def = 367,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -2023,7 +2023,7 @@ return {
             nm     = true,
             job    = 'pld/war',
             levels = {
-                [65] = { acc = 268, eva = 251, agi = 75, int = 70, mnd = 85, chr = 87, dex = 83, def = 305,
+                [65] = { acc = 268, eva = 251, agi = 75, int = 70, mnd = 85, chr = 87, dex = 83, def = 405,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -2085,7 +2085,7 @@ return {
             nm     = true,
             job    = 'brd/war',
             levels = {
-                [65] = { acc = 270, eva = 253, agi = 79, int = 81, mnd = 81, chr = 90, dex = 86, def = 274,
+                [65] = { acc = 270, eva = 253, agi = 79, int = 81, mnd = 81, chr = 90, dex = 86, def = 364,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -2147,7 +2147,7 @@ return {
             nm     = true,
             job    = 'nin/war',
             levels = {
-                [65] = { acc = 273, eva = 274, agi = 93, int = 81, mnd = 70, chr = 76, dex = 93, def = 276,
+                [65] = { acc = 273, eva = 274, agi = 93, int = 81, mnd = 70, chr = 76, dex = 93, def = 367,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -2209,7 +2209,7 @@ return {
             nm     = true,
             job    = 'sam/war',
             levels = {
-                [65] = { acc = 272, eva = 263, agi = 86, int = 78, mnd = 78, chr = 83, dex = 90, def = 276,
+                [65] = { acc = 272, eva = 263, agi = 86, int = 78, mnd = 78, chr = 83, dex = 90, def = 367,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -2271,7 +2271,7 @@ return {
             nm     = true,
             job    = 'rng/war',
             levels = {
-                [65] = { acc = 305, eva = 263, agi = 98, int = 78, mnd = 81, chr = 80, dex = 86, def = 274,
+                [65] = { acc = 305, eva = 263, agi = 98, int = 78, mnd = 81, chr = 80, dex = 86, def = 364,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -2333,7 +2333,7 @@ return {
             nm     = true,
             job    = 'smn/war',
             levels = {
-                [65] = { acc = 268, eva = 257, agi = 86, int = 88, mnd = 88, chr = 90, dex = 83, def = 270,
+                [65] = { acc = 268, eva = 257, agi = 86, int = 88, mnd = 88, chr = 90, dex = 83, def = 359,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -2395,7 +2395,7 @@ return {
             nm     = true,
             job    = 'rdm/war',
             levels = {
-                [65] = { acc = 270, eva = 255, agi = 83, int = 85, mnd = 85, chr = 83, dex = 86, def = 272,
+                [65] = { acc = 270, eva = 255, agi = 83, int = 85, mnd = 85, chr = 83, dex = 86, def = 361,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -2457,7 +2457,7 @@ return {
             nm     = true,
             job    = 'drg/war',
             levels = {
-                [65] = { acc = 292, eva = 263, agi = 86, int = 74, mnd = 78, chr = 87, dex = 86, def = 276,
+                [65] = { acc = 292, eva = 263, agi = 86, int = 74, mnd = 78, chr = 87, dex = 86, def = 367,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,
@@ -2519,7 +2519,7 @@ return {
             nm     = true,
             job    = 'bst/war',
             levels = {
-                [65] = { acc = 272, eva = 253, agi = 79, int = 78, mnd = 78, chr = 95, dex = 90, def = 274,
+                [65] = { acc = 272, eva = 253, agi = 79, int = 78, mnd = 78, chr = 95, dex = 90, def = 364,
                          attack_skill = 214 },
             },
             ranks  = { fire = 1, ice = -1, wind = -1, earth = -1, thunder = -2, water = 1, light = -1, dark = -1,

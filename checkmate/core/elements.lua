@@ -7,8 +7,8 @@
     through, from the monster's damage taken for that element and the half that rank 4 and up costs.
     95% or less resists, and 105% or more is weak. After that, the element with the monster's lowest
     rank is weak when that rank is below 0 and the elements don't all share it. Rank -2 is the usual,
-    so only the lowest counts. Last, extra magic evasion for the element resists, since spells land
-    less often.
+    so only the lowest counts. Last, extra magic evasion for the element counts as resistance.
+    Status spells tied to a resist trait skip this bonus.
     Magic damage taken from every element is the same for all eight, so it's a note of its own.
 ]]
 

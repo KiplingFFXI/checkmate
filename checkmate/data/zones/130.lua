@@ -1,5 +1,5 @@
 -- RuAun Gardens (zone 130).
--- Built by tools\export_data.py from phoenix/live 9785020970.
+-- Built by tools\export_data.py from phoenix/live bad97fd681.
 -- It assumes RESTRICT_CONTENT on, rotz cop toau on, the rest off.
 -- Don't edit this file by hand.
 -- Identical tables are shared within this file.
@@ -97,7 +97,7 @@ danger[90] = { 'Only effects allowed by the move\'s dispel checks can be removed
 danger[91] = { 'Normal activation range: 15 yalms. This is the move selection limit, not its affected area.', 'Area: 15 yalms radius, area around the monster.', 'These source distances do not establish a safe place to stand.', 'The damage step removes Utsusemi and Blink without letting them absorb it.', 'Area and cone damage removes Blink. Physical and ranged area checks can consume fewer Utsusemi images through mitigation.', 'The damage shadow rule does not establish whether every additional effect is blocked.' };
 danger[92] = { notes = danger[91], unknown = {  }, activation_range = 15.0, shape = 'area around the monster', effect_radius = 15.0, shadows = { { mode = 'wipe', per_hit = false } } };
 return {
-    built   = 'phoenix/live 9785020970',
+    built   = 'phoenix/live bad97fd681',
     content = 'RESTRICT_CONTENT on, rotz cop toau on, the rest off',
     link_lists = {},
     monsters = {
@@ -683,7 +683,6 @@ return {
             drops  = {
                 { rate = 1000, item = 1404 },  -- seal of genbu
                 { rate = 1000, item = 18161 },  -- arctic wind
-                { rate = 150, item = 1404 },  -- seal of genbu
                 { rate = 150, item = 12296 },  -- genbus shield
                 { rate = 150, item = 12434 },  -- genbus kabuto
                 { rate = 10, item = 1110 },  -- vial of black beetle blood
@@ -741,7 +740,6 @@ return {
             immune = { 'dark_sleep', 'light_sleep', 'terror', 'plague' },
             drops  = {
                 { rate = 1000, item = 1405 },  -- seal of seiryu
-                { rate = 150, item = 1405 },  -- seal of seiryu
                 { rate = 1000, item = 18162 },  -- east wind
                 { rate = 150, item = 17659 },  -- seiryus sword
                 { rate = 150, item = 12690 },  -- seiryus kote
@@ -773,7 +771,7 @@ return {
                 vitals = { value = 'Estimated maximum HP / MP', notes = { 'Estimated maximum at the stored level, not current HP or MP.', 'Uses the source default server HP/MP multipliers. Private server setting overrides are unknown.' }, hp = { [88] = 22000, [89] = 22000, [90] = 22000 }, mp = { [88] = 22000, [89] = 22000, [90] = 22000 }, uncertain = false, hp_uncertain = false, mp_uncertain = false, hp_unknown = false, mp_unknown = false },
                 movement = { value = 'Base speed 75', notes = { 'Source base speed is 75; the ordinary monster default is 40. Animation speed is 75.', 'Chase speed, Gravity, movement modifiers and scripts can change actual movement.', 'The default server run multiplier is 2.5; this is not a safe kiting prediction.' } },
                 pursuit = { value = 'No base scent tracking', notes = { 'Scent is a pursuit rule, separate from initial aggro.', 'Losing scent alone does not guarantee immediate deaggro; other detection and fight state still matter.' } },
-                crystal = { value = 'Water crystal (conditional)', notes = { 'Source crystal element: Water.', 'Crystals use separate reward rolls. Their drop chance is not part of the normal Treasure Hunter loot table.', 'Crystal drops depend on the zone, battle, EXP rules, and whether a player with Signet or Sanction can receive one.', 'No-drops settings, region control and party conditions can prevent the reward.' } },
+                crystal = { value = 'Wind crystal (conditional)', notes = { 'Source crystal element: Wind.', 'Crystals use separate reward rolls. Their drop chance is not part of the normal Treasure Hunter loot table.', 'Crystal drops depend on the zone, battle, EXP rules, and whether a player with Signet or Sanction can receive one.', 'No-drops settings, region control and party conditions can prevent the reward.' } },
                 rewards = { value = 'Base gil 18000; Mug purse set at spawn', notes = { 'Actual EXP depends on level, party, claim, who qualifies for the reward, and server settings.', 'Notorious monsters do not give the ordinary seal reward; the NM flag alone does not block crystals.', 'Gil can drop when the kill meets the reward rules and Call for Help was not used. Server settings can stop it from dropping. Party size and player bonuses affect the amount.', 'Mug uses the unknown remaining purse; your modifiers can change the payout. This is not a guaranteed amount.' } },
                 traits = { value = 'Double Attack 10; Regain 450', notes = { 'Base attack delay 240 (source delay units), before haste, slows and fight changes.', 'Multi-attacks and counters can depend on conditions. These values do not tell you exactly when the monster will attack.', 'Store TP changes the monster\'s TP gain, not the player\'s TP feed.', 'These are the job traits and fixed bonuses listed in the source. Buffs and scripts may add others.', 'Scripts or loaded overrides can change attack traits during the fight.' } },
                 fight = { value = 'Idle despawn 5 minutes', notes = { 'Source idle-despawn delay: 5 minutes. This is not its remaining lifetime.' } },
@@ -802,7 +800,6 @@ return {
             drops  = {
                 { rate = 1000, item = 1406 },  -- seal of byakko
                 { rate = 1000, item = 18163 },  -- zephyr
-                { rate = 150, item = 1406 },  -- seal of byakko
                 { rate = 150, item = 18198 },  -- byakkos axe
                 { rate = 100, item = 722 },  -- divine log
                 { rate = 100, item = 837 },  -- spool of malboro fiber
@@ -861,7 +858,6 @@ return {
             immune = { 'dark_sleep', 'light_sleep', 'terror', 'plague' },
             drops  = {
                 { rate = 1000, item = 1407 },  -- seal of suzaku
-                { rate = 150, item = 1407 },  -- seal of suzaku
                 { rate = 1000, item = 18164 },  -- antarctic wind
                 { rate = 150, item = 12946 },  -- suzakus sune-ate
                 { rate = 150, item = 18043 },  -- suzakus scythe
